@@ -303,6 +303,33 @@ Planets as **geodesics** of the Sun's emergent metric. **One** frozen constant K
   > claim.** This file's own 21 August note flagged the same hazard about this route (*"it would fix
   > these tests by being GR"*), and that flag still applies.
   >
+  > ### ⚠ 5 September 2026 — "gravity is emergent geometry" does NOT survive
+  >
+  > **The metric cannot be a functional of ψ.** Two independent reasons:
+  >
+  > **(1) Weinberg–Witten.** A theory with a Lorentz-covariant conserved stress tensor admits no
+  > massless spin-2 particle as a composite of its fields. This framework's action **is** Lorentz
+  > invariant, so it has such a tensor. Its field content is two real scalars (ρ, θ) — **helicity 0**
+  > — and under a rotation φ about the propagation axis a field of helicity h picks up e^{ihφ}. **No
+  > local combination of helicity-0 fields carries helicity ±2.** More scalars do not help; this is
+  > about transformation law, not about counting fields.
+  >
+  > **(2) Binary pulsars.** A metric built from ψ radiates at dipole/scalar order, enhanced over
+  > quadrupole by (c/v)² ≈ 10⁶. PSR B1913+16 matches the pure-quadrupole prediction to
+  > 0.9983 ± 0.0016, leaving 0.0048 at 3σ — so any scalar channel must be suppressed by **4.8×10⁻⁹**,
+  > i.e. be absent.
+  >
+  > **What survives, precisely:** the metric is a Lorentzian metric **on** the base manifold this
+  > framework already posits, and what the framework supplies is its **dynamics** — a Sakharov-induced
+  > Einstein–Hilbert term. **"It supplies the metric's dynamics, not the metric."**
+  >
+  > **⚠ And a correction to the first version of this note (7 Sep 2026).** It said the metric would be
+  > "a second fundamental object, charging monism." **That was wrong and is withdrawn.** The base
+  > manifold is *already* posited here; **a metric is that posit's own structure, and giving it
+  > dynamics adds degrees of freedom, not a substance.** Monism is a claim about substance, so it is
+  > **not** charged by this. *(The distinction matters: a spinor field would be matter **on** the
+  > base and would be new substance; a metric is geometry **of** it and is not.)*
+  >
   > ### The one outstanding structural problem
   >
   > **Neither f·h = 1 nor the contraction form can produce gravitational radiation.** Both are built
@@ -428,7 +455,7 @@ The transferable dictionary — identities that hold across every result above:
 | winding W ∈ ℤ (π₁(S¹)) | **line-defect (vortex) charge, and the self-linking/twist that carries spin-statistics — NOT electric charge.** ⚠ **Corrected twice, 18 Aug 2026 (BMCA0 → CHRG0 → CHRG1).** This row first equated W with *both* baryon number and electric charge. **Neither survives.** Not baryon number: the electron has B=0 but is spin-½, so its self-linking (= W) is *odd*, and 0 is even. Not electric charge: **electric charge is the monopole moment, and a winding configuration has none** — the Gauss flux of a closed vortex loop is zero at every radius (verified to 4×10⁻¹⁸ relative), while a Noether source gives −4πq. Structurally, **π₂(S¹) = 0**: an S¹-valued field on ℝ³ has *no point-like topological charge to have*. **Electric charge is the U(1) Noether charge j⁰ = ρ²ω (§3 above), which is what every derivation in this repo actually uses.** |
 | ∇θ | the EM potential A (Goldstone); B = ∇×∇θ = flux tubes on winding lines, Φ = 2πW |
 | j^μ = ρ²∂^μθ (linear, signed) | electromagnetism (Coulomb, like-repels) |
-| T^μν (quadratic, ≥0) | gravity (universal, emergent geometry; ∇²Φ = energy density → 1/r) |
+| T^μν (quadratic, ≥0) | gravity (universal; ∇²Φ = energy density → 1/r). **⚠ "emergent geometry" withdrawn 5 Sep 2026 — see §5's note: the metric cannot be a functional of ψ.** |
 | mass gap m = √Λ/ℓ₀ | Yukawa range 1/m. Λ~O(1) → microscopic screening; Λ~10⁻¹²² → ultralight (Hubble-scale) |
 | helicity = linking of winding lines | chirality = sign of magnetic helicity. ⚠ *Corrected 18 Aug 2026:* the "= (via anomaly) baryon number — one invariant" clause is **withdrawn** (see §7). |
 | two fundamental rates | Planck/UV → G; Hubble/IR → a₀. 2π = one S¹ cycle in both |

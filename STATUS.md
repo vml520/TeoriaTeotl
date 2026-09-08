@@ -28,7 +28,7 @@ regime-dependent; the teotl-quanta reframing changes none of them.**
 | **Charge quantisation** — integer, from single-valuedness of the phase | §2, §7d |
 | **Number–phase uncertainty** ΔN·Δθ ≥ ½ — a theorem, not a postulate | §7d |
 | **CHSH closure → 2√2**, and the **Born rule** \|c\|² from envariance | §7d |
-| **Spin-statistics** — spin-½ from ℤ₂ self-linking of vortex lines | §7c |
+| **Spin-statistics** — spin-½ from ℤ₂ self-linking of vortex lines *(a within-QM result: the Finkelstein–Rubinstein argument needs a wavefunction, so it cannot be used as a route TO quantisation — scope narrowed 5 Sep 2026, claim itself unaffected)* | §7c |
 | **Gravity's shape and sign** — 1/r, universal attraction, matter and antimatter alike | §4 |
 | **Solar-system reproduction** — Kepler + Mercury's 42.9″, one frozen constant *(⚠ Mercury needs the spatial metric, which costs one **inserted** posit — see the note below)* | §5 |
 | **a₀ ∝ cH₀ *scaling*** — because the field *is* the dark energy, so Λ cancels | §6 |
@@ -71,12 +71,20 @@ Consolidated 1–3 Sep 2026. A dozen previously-declared "floors" reduce to **th
 | number | what it is | status |
 |---|---|---|
 | **Λ** ≈ 8.7×10⁻¹²² | the cosmological constant | **shared with all of physics** — not TFT's alone |
-| **σ** | the soliton-interior shape | the mass hierarchy and the metric coefficient both reduce to it |
+| **σ** | the soliton-interior shape | the mass hierarchy and the metric coefficient both reduce to it — **but see the note below: σ alone is not a physical number** |
 | **Nξ** | the kinetic normalisation | physical but UV-anchored; inert at low energy |
 
 **The cutoff *scale* is not among them** — E₀, ℓ₀, τ₀ follow from measured {ħ, c, G}. What is
 undetermined is σ's *value* at that scale, which is the ordinary effective-field-theory situation.
 
+> **⚠ σ ALONE IS NOT A PHYSICAL NUMBER (5 Sep 2026).** Two studies here quote σ thresholds that
+> look contradictory — **σ ≥ 3/16** and **σ > 1/2** — and are not. For a general
+> V = ½m²ρ² − bρ⁴ + σρ⁶ the Q-ball window opens at **ω_min² = m² − b²/(2σ)**, i.e. **σ > b²/(2m²)**:
+> b = 1 gives 1/2, b = √(3/8) gives 3/16. **Same physical condition, two normalisations of the
+> quartic.** **The invariant is the dimensionless combination b²/(σm²), not σ.** Quoting a numerical
+> value for σ without stating the normalisation is meaningless — and this file, and the "one
+> dimensionless number" framing elsewhere, should name **b²/(σm²)**.
+>
 > **⚠ σ's status is contingent on the particle model (noted 4 Sep 2026).** The sextic term whose
 > coefficient σ is exists for exactly one reason: **Derrick's theorem**, which forces a *static 3-D
 > lump* to carry a stabiliser. That requirement comes from modelling the particle as a **Q-ball /
