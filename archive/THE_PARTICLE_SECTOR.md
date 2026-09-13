@@ -17,8 +17,8 @@
 
 # The particle sector — what particles are in TFT, and how far it goes
 
-*12 July 2026. Third companion to [`GENERATIONS_PROGRAM.md`](GENERATIONS_PROGRAM.md)
-(lepton masses) and [`WHERE_R_LIVES.md`](WHERE_R_LIVES.md) (the soliton interior).*
+*12 July 2026. Third companion to [`GENERATIONS_PROGRAM.md`](../GENERATIONS_PROGRAM.md)
+(lepton masses) and [`WHERE_R_LIVES.md`](../WHERE_R_LIVES.md) (the soliton interior).*
 
 The mass program left a loud gap: it modeled the charged leptons as **Q-balls**,
 which are **spin-0 bosons** — but electrons are **spin-½ fermions**. So the
