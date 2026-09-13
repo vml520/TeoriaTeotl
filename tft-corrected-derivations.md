@@ -1,6 +1,15 @@
 # TFT Core Derivations — Corrected and Verified
 
 **Status:** working draft for the derivation chapter. Every quantitative claim below
+
+> **⚠ PARADIGM UPDATE, 13 September 2026.** This document predates the September 2026 shifts:
+> **time is now DISCRETE** (base ℝ³ × τ₀ℤ, so Lorentz invariance is **emergent**, not exact), **the
+> target is now U(2)** (was ℂ/S¹), and **P5 now admits a four-derivative Skyrme term**. **Most
+> results below are unaffected** — the phase-sector results transfer intact, because the old target
+> survives inside the new one as the determinant. **Where this file conflicts with
+> [`PARADIGM_2026-09.md`](PARADIGM_2026-09.md), that file governs.**
+
+
 is labeled **DERIVED** (follows from the action by calculation, numerically verified
 where applicable), **PROPOSED** (motivated identification, not yet forced), or
 **OPEN** (known gap). Numerical verifications were run against direct simulation of

@@ -1,6 +1,15 @@
 # Teotl Field Theory — current status
 
 *One page. What is claimed, what is open, what was withdrawn. Everything here links to
+
+> **⚠ PARADIGM UPDATE, 13 September 2026.** This document predates the September 2026 shifts:
+> **time is now DISCRETE** (base ℝ³ × τ₀ℤ, so Lorentz invariance is **emergent**, not exact), **the
+> target is now U(2)** (was ℂ/S¹), and **P5 now admits a four-derivative Skyrme term**. **Most
+> results below are unaffected** — the phase-sector results transfer intact, because the old target
+> survives inside the new one as the determinant. **Where this file conflicts with
+> [`PARADIGM_2026-09.md`](PARADIGM_2026-09.md), that file governs.**
+
+
 `DERIVED_SUMMARY.md` for the derivation and to a runnable script for the number.*
 
 **Last audited 4 September 2026.**

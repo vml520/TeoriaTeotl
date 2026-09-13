@@ -1,5 +1,16 @@
 # Teotl Field Theory — Computational Demonstrations
 
+
+> ## → START HERE: [`PARADIGM_2026-09.md`](PARADIGM_2026-09.md)
+>
+> **⚠ PARADIGM UPDATE, 13 September 2026.** This document predates the September 2026 shifts:
+> **time is now DISCRETE** (base ℝ³ × τ₀ℤ, so Lorentz invariance is **emergent**, not exact), **the
+> target is now U(2)** (was ℂ/S¹), and **P5 now admits a four-derivative Skyrme term**. **Most
+> results below are unaffected** — the phase-sector results transfer intact, because the old target
+> survives inside the new one as the determinant. **Where this file conflicts with
+> [`PARADIGM_2026-09.md`](PARADIGM_2026-09.md), that file governs.**
+
+
 Companion code for *The galactic acceleration scale from a compact phase: what the topology fixes, and what it does not* (V. Luna, 2026). Each program is a small, self-contained check
 that anyone can run in a few seconds.
 
@@ -110,7 +121,7 @@ Pre-registrations: `G0_prereg_spectrum.md`, `M0_prereg_mass_interference.md`,
 | `spec_nl3_condensate.py` | a single-mode condensate has a **flat** dial (rotational Goldstone) → r is a **two-sector relative phase** (a flux) — the most protected place, explaining why it survived every earlier method | **derived** |
 
 ### G. The particle sector — what particles are, spin, neutrinos, confinement
-*Full narrative: [`THE_PARTICLE_SECTOR.md`](THE_PARTICLE_SECTOR.md). Pre-registrations:
+*Full narrative: [`archive/THE_PARTICLE_SECTOR.md`](archive/THE_PARTICLE_SECTOR.md) (⚠ archived — superseded, see `PARADIGM_2026-09.md`). Pre-registrations:
 `SPIN0_prereg_statistics.md`, `NU0_prereg_neutrino.md`, `QCD0_prereg_confinement.md`.
 One linking invariant carries spin, statistics, baryon number, and chirality.*
 

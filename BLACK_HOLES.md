@@ -2,6 +2,15 @@
 
 *13 July 2026. A gravity/cosmology companion, alongside the particle-sector docs.*
 
+
+> **⚠ PARADIGM UPDATE, 13 September 2026.** This document predates the September 2026 shifts:
+> **time is now DISCRETE** (base ℝ³ × τ₀ℤ, so Lorentz invariance is **emergent**, not exact), **the
+> target is now U(2)** (was ℂ/S¹), and **P5 now admits a four-derivative Skyrme term**. **Most
+> results below are unaffected** — the phase-sector results transfer intact, because the old target
+> survives inside the new one as the determinant. **Where this file conflicts with
+> [`PARADIGM_2026-09.md`](PARADIGM_2026-09.md), that file governs.**
+
+
 TFT's gravity is emergent geometry sourced by the phase field's energy (the 1/r
 shape and universal sign are derived; the toy solar system and Mercury's 42.9″
 follow). Two further derived facts seed a black hole: **√(2GM/r) is the inflow

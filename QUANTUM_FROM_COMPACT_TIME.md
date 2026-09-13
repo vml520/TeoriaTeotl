@@ -1,6 +1,15 @@
 # Quantum correlations from compact time
 
 *13 July 2026 (CHSH closure); 14 July 2026 (Born rule). A quantum-foundations
+
+> **⚠ PARADIGM UPDATE, 13 September 2026.** This document predates the September 2026 shifts:
+> **time is now DISCRETE** (base ℝ³ × τ₀ℤ, so Lorentz invariance is **emergent**, not exact), **the
+> target is now U(2)** (was ℂ/S¹), and **P5 now admits a four-derivative Skyrme term**. **Most
+> results below are unaffected** — the phase-sector results transfer intact, because the old target
+> survives inside the new one as the determinant. **Where this file conflicts with
+> [`PARADIGM_2026-09.md`](PARADIGM_2026-09.md), that file governs.**
+
+
 companion, extending the CHSH result in `teotl chsh.py`.*
 
 > **Framing superseded, 17 August 2026 — the results are unaffected.** This note (and its title)
@@ -13,6 +22,8 @@ companion, extending the CHSH result in `teotl chsh.py`.*
 > *time*"; see the corrected substrate row in `DERIVED_SUMMARY.md`. **No number, derivation or
 > conclusion in this note changes** — what changes is the attribution. A full retitling is deferred;
 > this note records the correction in the meantime.
+>
+> **⚠ COMPLETED 13 September 2026 — the note above states only HALF the settled position, and the missing half has caused repeated confusion.** Saying S¹ is "not a dimension of spacetime" is correct **and incomplete.** The full position is: **S¹ is wrong as a time DIMENSION** (that would bring ghosts and closed timelike curves) **but RIGHT as a circular time-READING** — a **Page–Wootters clock**, θ = ωt mod 2π, so *t* increases monotonically and without bound while θ recurs. **What is circular is the READING, not the time.** So the original title is not simply an error: there is a defensible sense of "compact time" here — the clock's — and it is the *dimension* reading that is excluded. See `PARADIGM_2026-09.md`.
 
 The qubit emulator (`teotl_qc.py`) reproduces single qubits faithfully — a lone
 qubit is just a phase and an amplitude, which a classical field carries. The

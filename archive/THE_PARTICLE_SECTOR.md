@@ -1,3 +1,20 @@
+> # ⚠ ARCHIVED 13 September 2026 — SUPERSEDED
+>
+> **This document is kept for the record and should not be read as current.** Three of its
+> load-bearing claims have since been withdrawn:
+>
+> 1. **It models charged leptons as Q-balls.** The conserved Noether charge that protected them
+>    **does not exist** — the phase potential explicitly breaks the U(1). **Only topology protects,
+>    and there is no electron-like sector.**
+> 2. **It states that baryon number has no carrier in this framework.** **Now false:** the U(2)
+>    target supplies one, π₃(U(2)) = ℤ.
+> 3. **It draws its boundary "where a U(1) framework stops."** **The framework is no longer U(1).**
+>
+> **What survives, and is carried forward: the spin/statistics core** — fermions from odd
+> self-linking of vortex lines. That mechanism is independent of the target change.
+>
+> Current framework: [`PARADIGM_2026-09.md`](../PARADIGM_2026-09.md).
+
 # The particle sector — what particles are in TFT, and how far it goes
 
 *12 July 2026. Third companion to [`GENERATIONS_PROGRAM.md`](GENERATIONS_PROGRAM.md)

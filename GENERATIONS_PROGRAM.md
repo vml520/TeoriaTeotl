@@ -3,6 +3,15 @@
 *11 July 2026. The complete record of a gated research program on one question:
 **why do the electron, muon, and tau have the masses they do?***
 
+
+> **⚠ PARADIGM UPDATE, 13 September 2026.** This document predates the September 2026 shifts:
+> **time is now DISCRETE** (base ℝ³ × τ₀ℤ, so Lorentz invariance is **emergent**, not exact), **the
+> target is now U(2)** (was ℂ/S¹), and **P5 now admits a four-derivative Skyrme term**. **Most
+> results below are unaffected** — the phase-sector results transfer intact, because the old target
+> survives inside the new one as the determinant. **Where this file conflicts with
+> [`PARADIGM_2026-09.md`](PARADIGM_2026-09.md), that file governs.**
+
+
 Every stage below was run against a pass/fail criterion written down **before**
 computing, with no parameter tuning and no criterion adjusted after the fact.
 Failures are reported with the same care as passes — several of the most useful

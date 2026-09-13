@@ -1,6 +1,15 @@
 # Where a₀ actually stands (status note, 4 September 2026)
 
 **This note supersedes every earlier statement in this repository about a₀ = cH₀/2π, including the
+
+> **⚠ PARADIGM UPDATE, 13 September 2026.** This document predates the September 2026 shifts:
+> **time is now DISCRETE** (base ℝ³ × τ₀ℤ, so Lorentz invariance is **emergent**, not exact), **the
+> target is now U(2)** (was ℂ/S¹), and **P5 now admits a four-derivative Skyrme term**. **Most
+> results below are unaffected** — the phase-sector results transfer intact, because the old target
+> survives inside the new one as the determinant. **Where this file conflicts with
+> [`PARADIGM_2026-09.md`](PARADIGM_2026-09.md), that file governs.**
+
+
 16 August 2026 correction in `PREDICTIONS.md`, which is now itself understated.**
 
 Several documents here still present **a₀ = cH₀/2π** as *derived* and *parameter-free*. **That claim

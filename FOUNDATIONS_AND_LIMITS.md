@@ -1,6 +1,15 @@
 # Foundations and limits: what the field is, and where the picture breaks
 
 *18 July 2026. A foundations companion. It asks what the Teotl field **is** (not
+
+> **⚠ PARADIGM UPDATE, 13 September 2026.** This document predates the September 2026 shifts:
+> **time is now DISCRETE** (base ℝ³ × τ₀ℤ, so Lorentz invariance is **emergent**, not exact), **the
+> target is now U(2)** (was ℂ/S¹), and **P5 now admits a four-derivative Skyrme term**. **Most
+> results below are unaffected** — the phase-sector results transfer intact, because the old target
+> survives inside the new one as the determinant. **Where this file conflicts with
+> [`PARADIGM_2026-09.md`](PARADIGM_2026-09.md), that file governs.**
+
+
 just what it does), and — with equal weight — where the framework **fails or
 bottoms out**. It contains the sharpest honest negative in the program.*
 

@@ -2,6 +2,15 @@
 
 *12 July 2026. A companion to [`GENERATIONS_PROGRAM.md`](GENERATIONS_PROGRAM.md).*
 
+
+> **⚠ PARADIGM UPDATE, 13 September 2026.** This document predates the September 2026 shifts:
+> **time is now DISCRETE** (base ℝ³ × τ₀ℤ, so Lorentz invariance is **emergent**, not exact), **the
+> target is now U(2)** (was ℂ/S¹), and **P5 now admits a four-derivative Skyrme term**. **Most
+> results below are unaffected** — the phase-sector results transfer intact, because the old target
+> survives inside the new one as the determinant. **Where this file conflicts with
+> [`PARADIGM_2026-09.md`](PARADIGM_2026-09.md), that file governs.**
+
+
 The generations program compressed the entire mystery of the three lepton
 masses into a **single continuous number**: r ≈ 0.318, the ratio that fixes
 how far the "generation dial" sits from the point where the electron would be

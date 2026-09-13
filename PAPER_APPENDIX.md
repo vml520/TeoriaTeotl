@@ -2,6 +2,15 @@
 
 *Companion code for *The galactic acceleration scale from a compact phase: what the topology fixes, and what it does not* (V. Luna, 2026). Each program is standalone (Python 3 + NumPy), prints its own result, and runs in seconds.*
 
+
+> **⚠ PARADIGM UPDATE, 13 September 2026.** This document predates the September 2026 shifts:
+> **time is now DISCRETE** (base ℝ³ × τ₀ℤ, so Lorentz invariance is **emergent**, not exact), **the
+> target is now U(2)** (was ℂ/S¹), and **P5 now admits a four-derivative Skyrme term**. **Most
+> results below are unaffected** — the phase-sector results transfer intact, because the old target
+> survives inside the new one as the determinant. **Where this file conflicts with
+> [`PARADIGM_2026-09.md`](PARADIGM_2026-09.md), that file governs.**
+
+
 > **What these are.** Demonstrations and consistency checks — **not proofs.** Labels: **[derived]** follows from the framework · **[consistency]** reproduces known physics, not a unique prediction · **[input]** a value the framework does not fix · **[open]** attempted, not solved. Nothing here claims uniqueness or proves the theory; that is what experiment is for. The framework is **in progress** — this is what it does so far. Together the programs span **five orders of magnitude — particle → planet → galaxy → cosmos — from one field and one set of equations.**
 
 **Repository:** `https://github.com/vml520/TeoriaTeotl` · **Archived (cite this):** `https://doi.org/10.5281/zenodo.22101610` (concept DOI, always the latest release; v1.0.0 is `10.5281/zenodo.22101611`)

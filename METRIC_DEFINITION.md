@@ -2,6 +2,15 @@
 
 **Date:** 2026-09-07. **Status: DRAFT specification — published for reference, not yet author-approved.**
 *The spec is the author's to revise; this file records what the gates settled, in one place.*
+
+> **⚠ PARADIGM UPDATE, 13 September 2026.** This document predates the September 2026 shifts:
+> **time is now DISCRETE** (base ℝ³ × τ₀ℤ, so Lorentz invariance is **emergent**, not exact), **the
+> target is now U(2)** (was ℂ/S¹), and **P5 now admits a four-derivative Skyrme term**. **Most
+> results below are unaffected** — the phase-sector results transfer intact, because the old target
+> survives inside the new one as the determinant. **Where this file conflicts with
+> [`PARADIGM_2026-09.md`](PARADIGM_2026-09.md), that file governs.**
+
+
 Consolidates GIJ0, GOI0, P6R0, MDYN0, CONT0, RAD2 and the 2026-09-07 correction. **No new physics is
 claimed here; this states what the metric *is*, given what those gates settled.**
 

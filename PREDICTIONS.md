@@ -2,6 +2,15 @@
 
 *Labels: **[prediction]** forced & testable · **[consistency]** reproduces known physics, not unique · **[open]** connection identified, derivation unfinished · **[candidate]** predicted, needs development.*
 
+
+> **⚠ PARADIGM UPDATE, 13 September 2026.** This document predates the September 2026 shifts:
+> **time is now DISCRETE** (base ℝ³ × τ₀ℤ, so Lorentz invariance is **emergent**, not exact), **the
+> target is now U(2)** (was ℂ/S¹), and **P5 now admits a four-derivative Skyrme term**. **Most
+> results below are unaffected** — the phase-sector results transfer intact, because the old target
+> survives inside the new one as the determinant. **Where this file conflicts with
+> [`PARADIGM_2026-09.md`](PARADIGM_2026-09.md), that file governs.**
+
+
 ## Tier 1 — Genuine, distinctive predictions (lead with these)
 
 **1. The galactic acceleration scale is tied to the expansion rate: a₀ ∝ cH₀.**
