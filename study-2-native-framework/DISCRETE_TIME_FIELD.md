@@ -512,16 +512,16 @@ E₀/ℓ₀ = c⁴/G and E₀/M_Pl = √(2π) are identities of that choice. The
 complex matrices. Its potential has an amplitude part built from traces of powers of ΨΨ†, plus the
 selector V_sel = μ⁴ Tr(Ψ_⊥†Ψ_⊥), Ψ_⊥ = Ψ − ½(Tr Ψ)𝟙 — polynomial, exactly invariant under Ψ → e^{iα}Ψ,
 and zero only on multiples of 𝟙 (adopting it requires m² → m² − 2μ⁴). Gravity enters as a flow on flat
-space: in Painlevé–Gullstrand form, ds² = −c²dt² + (dr + v dt)² + r²dΩ² with v = √(2GM/r), the geodesics
-are exactly Schwarzschild's, and Mercury's perihelion advance comes out at 42.992″ per century against
-general relativity's 42.98″ (observation agrees with general relativity to about one part in ten
-thousand; since the paths are the same, the 0.03% difference belongs to the computation). The profile v(r) is matched to observation, not yet derived from the turning. For L = f(X), X = |∇θ|², the field equation gives μ(X) = f′(X); a deep-MOND limit
+space: in Painlevé–Gullstrand form, ds² = −c²dt² + (dr + v dt)² + r²dΩ² with v = √(2GM/r), the geodesics are exactly Schwarzschild's (the flow form is a change of coordinates; the two metrics
+agree to twelve decimals from 2 to 1000 Schwarzschild radii), so Mercury's perihelion advance is general
+relativity's: 42.992″ per century from 6πGM/[c²a(1 − e²)] with the constants used here, against the
+standard 42.98″, and observation agrees with it to about one part in ten thousand. The profile v(r) is matched to observation, not yet derived from the turning. For L = f(X), X = |∇θ|², the field equation gives μ(X) = f′(X); a deep-MOND limit
 needs the non-analytic f ~ X^{3/2}, which no term here supplies, hence no galactic acceleration scale.
 
 **The count, and the absent "now".** N = −i∂_θ has spectrum ℤ by single-valuedness. For any Hermitian θ̂
 the diagonal of [θ̂, N̂] vanishes identically, so [θ̂, N̂] = i is unsatisfiable — violation exactly 1 at
-d = 8, 16, 32, 64. A covariant positive-operator measure over the phase exists and resolves the identity
-to 2.8 × 10⁻¹⁵; Pauli's theorem (1933) forbids only the self-adjoint operator. ΔN·Δθ ≥ ½ is not
+d = 8, 16, 32, 64. A covariant positive-operator measure over the phase exists and resolves the identity to
+machine precision (residual ≤ 6 × 10⁻¹⁵ for d up to 64); Pauli's theorem (1933) forbids only the self-adjoint operator. ΔN·Δθ ≥ ½ is not
 universal: with a Holevo-type circular dispersion, 30 000 random states at each of d = 8, 16, 32 drive
 the product to zero. arg det Ψ winds by 2.000000 per circuit of the overall phase (|det Ψ| = 0.271);
 winding is topological, while the phase-rotation Noether charge is a rate. The discreteness of the tick
