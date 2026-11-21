@@ -1,0 +1,80 @@
+====================================================================================================
+PREDICTIONS (fixed before any measurement -- see the docstring)
+====================================================================================================
+  P1 control A3  lam=0   : 8 gapped (0.125659 x4, 15.099408 x4), max err 0.005%
+  P2 A3R         lam=0   : 1 flat (the global phase) + 7 gapped
+  P3 A3R         lam=0.20: 3 flat + 5 gapped; singular values (0.197354, 1.375030)
+  gapped => omega = sqrt(eig/2) to <= 0.01%;  flat => NO CYCLE
+====================================================================================================
+CLOSED FORMS vs THE MATRIX DEFINITION  (300 random configurations each)
+====================================================================================================
+  A3R: max |closed - matrix| = 1.592e-12      A3: max |closed - matrix| = 1.592e-12
+====================================================================================================
+P1  CONTROL -- A3, lam = 0, symmetric branch.  KNOWN ANSWER: 8 gapped, 0.005%
+====================================================================================================
+  vacuum singular values = (1.545130, 1.545130)   V = -2.208250985   max|grad V| = 8.17e-08
+
+  mode   Hessian eig   class  PREDICTED w   MEASURED w     ratio  swing/amp     sits at  |ovl phase|
+     1      0.125659  GAPPED     0.250658     0.250646   0.99995   2.00e+00   1.660e-05     0.707107
+     2      0.125659  GAPPED     0.250658     0.250646   0.99995   2.00e+00   1.660e-05     0.707107
+     3      0.125659  GAPPED     0.250658     0.250646   0.99995   2.00e+00   1.660e-05     0.000000
+     4      0.125659  GAPPED     0.250658     0.250646   0.99995   2.00e+00   1.660e-05     0.000000
+     5     15.099408  GAPPED     2.747672     2.747678   1.00000   2.00e+00  -1.963e-06     0.000000
+     6     15.099408  GAPPED     2.747672     2.747678   1.00000   2.00e+00  -1.963e-06     0.000000
+     7     15.099409  GAPPED     2.747673     2.747678   1.00000   2.00e+00  -1.963e-06     0.000000
+     8     15.099409  GAPPED     2.747673     2.747678   1.00000   2.00e+00  -3.095e-08     0.000000
+
+  flat directions: 0 (pre-committed 0)  ->  AS PRE-COMMITTED
+  gapped modes: 8,  max |MEASURED/PREDICTED - 1| = 0.0049%  (gate 0.01%)  ->  within gate
+  control eigenvalues match GAP0B's (0.125659 x4, 15.099408 x4): yes
+  CONTROL REPRODUCES GAP0B
+====================================================================================================
+P2  A3R, lam = 0
+====================================================================================================
+  vacuum singular values = (1.600814, 1.600814)   V = -3.694604513   max|grad V| = 5.33e-09
+
+  mode   Hessian eig   class  PREDICTED w   MEASURED w     ratio  swing/amp     sits at  |ovl phase|
+     1     1.011e-06    FLAT     0.000711     NO CYCLE        --   1.61e-04   1.500e-03     1.000000
+     2      0.600001  GAPPED     0.547723     0.547706   0.99997   2.00e+00  -9.021e-06     0.000000
+     3      0.600001  GAPPED     0.547723     0.547706   0.99997   2.00e+00  -9.017e-06     0.000000
+     4      0.600001  GAPPED     0.547723     0.547706   0.99997   2.00e+00  -9.018e-06     0.000000
+     5     18.900850  GAPPED     3.074154     3.074275   1.00004   2.00e+00   3.618e-06     0.000000
+     6     19.500849  GAPPED     3.122567     3.122397   0.99995   2.00e+00   1.822e-06     0.000000
+     7     19.500849  GAPPED     3.122567     3.122397   0.99995   2.00e+00   1.822e-06     0.000000
+     8     19.500850  GAPPED     3.122567     3.122397   0.99995   2.00e+00   1.822e-06     0.000000
+
+  flat directions: 1 (pre-committed 1)  ->  AS PRE-COMMITTED
+  gapped modes: 7,  max |MEASURED/PREDICTED - 1| = 0.0055%  (gate 0.01%)  ->  within gate
+  every flat direction refuses to cycle (swing/amp < 0.05): yes
+  weight of the global phase i*Psi0 inside the flat subspace = 1.000000
+====================================================================================================
+P3  A3R, lam = 0.20   (Q14.16's manifold: S^1 x S^2, dim 3)
+====================================================================================================
+  vacuum singular values = (0.197353, 1.375030)   V = -0.547879800   max|grad V| = 2.78e-10
+
+  mode   Hessian eig   class  PREDICTED w   MEASURED w     ratio  swing/amp     sits at  |ovl phase|
+     1     1.834e-07    FLAT     0.000303     NO CYCLE        --   1.09e-05   1.500e-03     0.985836
+     2     2.555e-07    FLAT     0.000357     NO CYCLE        --   4.73e-06   1.500e-03     0.143168
+     3     4.778e-07    FLAT     0.000489     NO CYCLE        --   2.03e-05   1.500e-03     0.087356
+     4      0.600000  GAPPED     0.547723     0.547706   0.99997   2.00e+00  -9.020e-06     0.000000
+     5      0.600000  GAPPED     0.547723     0.547706   0.99997   2.00e+00  -9.021e-06     0.000000
+     6      1.847653  GAPPED     0.961159     0.961141   0.99998   2.00e+00  -7.038e-06     0.000000
+     7      2.133265  GAPPED     1.032779     1.032772   0.99999   2.00e+00  -5.535e-06     0.000000
+     8      9.393574  GAPPED     2.167207     2.167287   1.00004   2.00e+00  -5.465e-06     0.000000
+
+  flat directions: 3 (pre-committed 3)  ->  AS PRE-COMMITTED
+  gapped modes: 5,  max |MEASURED/PREDICTED - 1| = 0.0037%  (gate 0.01%)  ->  within gate
+  every flat direction refuses to cycle (swing/amp < 0.05): yes
+  weight of the global phase i*Psi0 inside the flat subspace = 1.000000
+  singular values vs Q14.16's c0 -/+ c3 = (0.197354, 1.375030): reproduced
+====================================================================================================
+SUMMARY
+====================================================================================================
+  case            flat  gapped  max err %              count         gate  flat: no cycle
+  A3 control         0       8     0.0049   as pre-committed       within             n/a
+  A3R lam=0          1       7     0.0055   as pre-committed       within             yes
+  A3R lam=0.20       3       5     0.0037   as pre-committed       within             yes
+
+  A3R predictions P2 + P3: ALL AS PRE-COMMITTED
+  reading: under A3R a gapped mode's mass IS its cycling rate, and the global phase -- massive
+  under A3 -- no longer cycles at all. 'All eight modes' was an A3 statement.

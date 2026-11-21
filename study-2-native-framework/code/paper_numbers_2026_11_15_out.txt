@@ -1,0 +1,90 @@
+====================================================================================================
+(A) DECOHERENCE THRESHOLD -- which formula is the cited one?
+====================================================================================================
+  CONTROL  N = 1e23, dx = 1e-6 m, T = 300 K.   published answer: ~1e-03 s
+     mean-energy form   (papers)   : 2.333e-15 s   -> off by 11.6 orders
+     fluctuation form   (Eq. 3)    : 1.043e-03 s   -> off by 0.0 orders
+  control discriminates, and selects the fluctuation form: yes
+
+  N threshold for a target coherence time t:   N = 2 [hbar c^2 / (kB T g dh t)]^2
+    T (K)    dh (m)   t (s)     N (Eq. 3)    N (papers)       ratio
+      300   1.0e-03    1.00     1.088e+11     2.333e+05   4.665e+05
+      300   1.0e-03    0.10     1.088e+13     2.333e+06   4.665e+06
+      100   1.0e-03    1.00     9.794e+11     6.998e+05   1.400e+06
+      300   1.0e-04    1.00     1.088e+13     2.333e+06   4.665e+06
+
+  headline row: N = 1.088e+11 atoms (was 2.33e+05 with N kB T, 1.56e+05 with 3/2 N kB T)
+  largest molecules interfered to date: ~2e3 atoms (~2.5e4 amu)  =>  the threshold sits 7.7 orders above them in atom number
+====================================================================================================
+(B) PHOTON-DECAY THRESHOLD on R^3 x tau0*Z -- arcsin dispersions, 60 digits
+====================================================================================================
+  E0 = 3.060318e+19 GeV     M_Pl = 1.220890e+19 GeV     E0/M_Pl = 2.506628
+
+  CONTROL  electron term DROPPED (ordinary relativistic electrons), x = 1/2
+     threshold = 1.313148e+08 GeV     recorded Q17.6 = 1.313148e+08 GeV     ratio = 1.000000101
+     control reproduces the recorded 131.3 PeV: yes
+
+  CONSISTENT  electrons on the SAME stencil, x = 1/2
+     threshold = 1.411069e+08 GeV     pre-committed (2/sqrt(pi)) sqrt(m_e E0) = 1.411069e+08 GeV     ratio = 1.000000000000
+     ratio to the recorded figure = 1.074570     (4/3)^(1/4) = 1.074570
+     in native form: E_th = 1.128379 sqrt(m_e E0) = 1.786488 sqrt(m_e M_Pl)
+
+  is x = 1/2 the true threshold?  threshold energy vs momentum fraction (must be MINIMAL at 1/2):
+       x   E_th (PeV)
+    0.30     153.9603
+    0.40     144.0167
+    0.45     141.8178
+    0.50     141.1069
+    0.55     141.8178
+    0.60     144.0167
+    0.70     153.9603
+  minimum at x = 1/2: yes
+
+  consistent-kinematics threshold = 141.1 PeV = 1.4111e+17 eV   -> AS PRE-COMMITTED
+  margins: above the 1.4 PeV record by 100.8x (recorded figure: 93.8x);  below Auger's 2e17 eV search floor by 1.417x (recorded: 1.523x)
+  the test band (>= 3e18 eV, Q17.7) is 21.3x above the consistent figure -- unaffected.
+
+  sensitivity to A2's O(1) coefficient kappa (G = kappa * l0 c^4 / E0):  E_th ~ kappa^(1/4)
+     kappa =  0.159   E_th =    89.1 PeV
+     kappa =  0.500   E_th =   118.7 PeV
+     kappa =  1.000   E_th =   141.1 PeV
+     kappa =  2.000   E_th =   167.8 PeV
+     kappa =  6.283   E_th =   223.4 PeV
+====================================================================================================
+(C) THE SAME DISPERSION ON MASSIVE PARTICLES -- vacuum Cherenkov  (Q17.9, NOT in the record before today)
+====================================================================================================
+  electron  v = c at E_c = 7.055346e+16 eV    closed form sqrt(m E0/pi) = 7.055346e+16 eV    ratio = 1.000000000000
+  proton    v = c at E_c = 3.023241e+18 eV    closed form sqrt(m E0/pi) = 3.023241e+18 eV    ratio = 1.000000000000
+  closed form reproduced: yes     electron E_c = half the photon threshold: yes  (the pair is produced exactly at v = c)
+
+  eta = pi/6 = 0.523599      computed  a * M_Pl^2 = 0.523599   (differs only by tau0's quoted digits)
+
+  maximum energy of a nucleus of A nucleons = A x 3.023 EeV   (nucleon taking the ELEMENTARY coefficient)
+   species    A  E_max (EeV)  x1.78 (s=0.1)  x2.24 (s=0.04)
+         p    1          3.0            5.4             6.8
+        He    4         12.1           21.5            27.0
+         N   14         42.3           75.3            94.6
+         O   16         48.4           86.0           108.2
+        Si   28         84.7          150.5           189.3
+        Fe   56        169.3          301.1           378.6
+  (s = suppression of a COMPOSITE nucleon's coefficient; thresholds scale as s^(-1/4). s is NOT derived here.)
+
+  PUBLISHED bounds on eta > 0 (vacuum Cherenkov), against this base's eta = pi/6 = 0.524:
+                 if observed      bound  own formula               0.524 is
+    protons, >1e19.95 eV [A]      1e-06     6.93e-07    EXCLUDED (x7.6e+05)
+        4He at 1e20 eV   [B]      1e-04     1.12e-04    EXCLUDED (x4.7e+03)
+        16O at 1e20 eV   [B]      3e-02     2.87e-02    EXCLUDED (x1.8e+01)
+        56Fe at 1e20 eV  [B]      4e+00     4.30e+00     ALLOWED (x8.2e+00)
+        4He at 1e19.6 eV [B]      4e-03     4.46e-03    EXCLUDED (x1.2e+02)
+        16O at 1e19.6 eV [B]      1e+00     1.14e+00     ALLOWED (x2.2e+00)
+        56Fe at 1e19.6 eV[B]      2e+02     1.71e+02     ALLOWED (x3.3e+02)
+  [A] Maccione, Taylor, Mattingly, Liberati, arXiv:0902.1756 -- pure-proton flux ASSUMED; quoted 'at the level of
+      1e-6' from a spectrum fit, reference energy 10^19.95 eV.   [B] Saveliev, Maccione, Sigl, arXiv:1101.2903, Table 2.
+  => 'own formula' lands on every published row to its quoted one significant figure -- the control for section (C).
+
+  READING: the dispersion is alive only if nothing lighter than A ~ E/(3 EeV) reaches energy E:
+     at   10 EeV  need A >=   3.3
+     at   40 EeV  need A >=  13.2
+     at  100 EeV  need A >=  33.1
+     at  166 EeV  need A >=  54.9
+     at  244 EeV  need A >=  80.7

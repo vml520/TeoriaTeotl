@@ -500,8 +500,8 @@ where they are used.*
 
 **How this was made.** The mathematics was developed with AI assistance and has not been independently
 re-derived. The concepts were developed starting with ChatGPT o3; the mathematical framework was worked
-out through Python code written by Claude Code. The code and the computational records behind these
-numbers are kept with the project and are being added to this folder; they are demonstrations and
+out through Python code written by Claude Code. The code behind these numbers is in [`code/`](code/), with a table
+matching each number to its script, and the pre-registrations are in [`preregs/`](preregs/); they are demonstrations and
 consistency checks, not proofs. The
 empirical tests rest on published bounds and can be checked against the cited sources independently of
 the AI-assisted derivations.
@@ -519,8 +519,9 @@ standard 42.98″, and observation agrees with it to about one part in ten thous
 needs the non-analytic f ~ X^{3/2}, which no term here supplies, hence no galactic acceleration scale.
 
 **The count, and the absent "now".** N = −i∂_θ has spectrum ℤ by single-valuedness. For any Hermitian θ̂
-the diagonal of [θ̂, N̂] vanishes identically, so [θ̂, N̂] = i is unsatisfiable — violation exactly 1 at
-d = 8, 16, 32, 64. A covariant positive-operator measure over the phase exists and resolves the identity to
+the diagonal of [θ̂, N̂] vanishes identically, so [θ̂, N̂] = i is unsatisfiable in every dimension: the
+relation demands i on a diagonal that is always zero, so the violation is exactly 1 (a theorem, not a
+measurement). A covariant positive-operator measure over the phase exists and resolves the identity to
 machine precision (residual ≤ 6 × 10⁻¹⁵ for d up to 64); Pauli's theorem (1933) forbids only the self-adjoint operator. ΔN·Δθ ≥ ½ is not
 universal: with a Holevo-type circular dispersion, 30 000 random states at each of d = 8, 16, 32 drive
 the product to zero. arg det Ψ winds by 2.000000 per circuit of the overall phase (|det Ψ| = 0.271);
@@ -546,10 +547,11 @@ domain |P₀| ≤ 2ħ/τ₀; P₀ is odd in E. The one-tick transfer operator an
 Ten qubits under a real symmetric H from a product state: S(+t) = S(−t) exactly, with S(0) the global
 minimum. Time reversal keeps q and E and reverses p and B, so for any time-symmetric law the trajectory
 before a state (q, p) is the trajectory after (q, −p): the past is the future of the motion-reversed
-present. The flip (free rigid body, moments 1 : 2 : 3, started 10⁻⁹ off the separatrix): space-frame
-angular momentum constant to 5.2 × 10⁻¹³ through the flip; the body's middle axis goes from +1.0000 to
+present. The flip (free rigid body, moments 1 : 2 : 3, |L| = 1, energy 10⁻⁹ (relative) above the separatrix):
+space-frame angular momentum constant to 1.3 × 10⁻¹³ through the flip; the body's middle axis goes from +1.0000 to
 −1.0000 along it; about the flip instant the middle reading is odd, following ±tanh(λ(t − t₀)) with
-λ = √((1/I₁ − 1/I₂)(1/I₂ − 1/I₃)) to 3 × 10⁻⁴, and the other two are even (the separatrix's sech).
+λ = √((1/I₁ − 1/I₂)(1/I₂ − 1/I₃)) to 6 × 10⁻¹⁰, and the other two are even (the separatrix's sech);
+oddness and evenness hold to ~10⁻¹².
 
 **The age.** t₀ = 13.787 Gyr = 4.351 × 10¹⁷ s, so N = t₀/τ₀ = 3.22 × 10⁶⁰; the Hubble time 1/H₀ (H₀ = 67.66
 km s⁻¹ Mpc⁻¹) is 14.45 Gyr = 3.37 × 10⁶⁰ τ₀, and (τ₀H₀)² = 8.78 × 10⁻¹²². The cosmological constant in

@@ -54,8 +54,10 @@ see the [root README](../README.md).)
   ceiling, mass as a rate, one present, why probabilities add up, what is still open, and where the sky
   can say no. Its appendix states each result compactly, with the numbers obtained.
 
+- [`code/`](code/) — the scripts behind the essay's numbers, with a table matching each number to its
+  script; [`preregs/`](preregs/) — what each computation predicted before it ran.
+
 ## Planned contents
 
 - The axioms, each labelled as assumed, derived, or matched to observation.
-- The scripts and pre-registrations behind each number.
 - The open questions, stated in the framework's own terms.
