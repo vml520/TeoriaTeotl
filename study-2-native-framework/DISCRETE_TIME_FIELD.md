@@ -22,7 +22,7 @@ no decision at all.
 Look at what it left behind. Einstein's relativity bent Newton's time together with space into a single
 fabric, but kept it as a stage on which events are laid out. Quantum mechanics kept it as an external
 clock ticking for the whole universe at once, and refused it the standing of an observable like
-position. Wolfgang Pauli showed why, in his 1933 handbook article on wave mechanics: a self-adjoint
+position. Wolfgang Pauli gave the standard reason, in his 1933 handbook article on wave mechanics: a self-adjoint
 quantum operator for time would require a system's energy to have no lowest value, and every real system has one. And
 when Bryce DeWitt applied the quantum rules to the universe as a whole in 1967, the equation that came
 out had no time in it at all. Time is the exception in physics — a parameter rather than a property —
@@ -43,7 +43,8 @@ sources by Miguel León-Portilla in *La filosofía náhuatl* (1956), and read as
 James Maffie in *Aztec Philosophy: Understanding a World in Motion* (2014). On Maffie's reading, reality
 is *teotl*. Teotl is not a god and not a thing. It is a single process — reality as becoming, continually generating itself,
 with nothing outside it. Time was kept not as a line but as counts: the *tonalpohualli*, the count of
-days, and the *xiuhpohualli*, the count of years. The two counts turned together and came back to their
+days, and the *xiuhpohualli*, the count of the
+365-day year. The two counts turned together and came back to their
 common beginning once every fifty-two years, in the *Toxiuh Molpilia* — the binding of the years — when
 the New Fire was kindled.
 
@@ -91,10 +92,10 @@ moment of the cycle is now. The mathematics agrees here too, and exactly: the re
 such a measurement cannot be satisfied at all, for a cycle of any size. What exists instead is a blurred
 reading, a spread of probability around the cycle, and nothing sharper.
 
-This is Pauli's puzzle seen from the other side. Pauli showed there can be no self-adjoint operator for
-time, and physics has carried that as an embarrassment for ninety years. (His theorem forbids that
+This is Pauli's puzzle seen from the other side. Pauli argued there can be no self-adjoint operator for
+time, and physics has carried that as an embarrassment for ninety years. (His argument rules out that
 operator, not every measurement of time; a blurred reading of the kind just described is allowed.) But
-the operator he showed to be impossible was one that says *where on the line* a system is. If there is no line — only the present,
+the operator he argued was impossible was one that says *where on the line* a system is. If there is no line — only the present,
 turning — there is no "where" to say, and the impossibility is not an embarrassment. It is what the
 present looks like from inside physics.
 
@@ -260,7 +261,7 @@ eight billion years is a property of now.
 Quantum experiments are often described as retrocausal. In the delayed-choice experiment John Wheeler
 proposed in 1978, and which Vincent Jacques and colleagues carried out in 2007, whether a particle of
 light behaves as a wave or as a particle appears to be settled by a choice made after it has already
-passed through the apparatus. In the "quantum eraser" of Yoon-Ho Kim and colleagues in 2000, information
+entered the apparatus. In the "quantum eraser" of Yoon-Ho Kim and colleagues in 2000, information
 erased later seems to restore a pattern recorded earlier. And the correlations John Bell showed in 1964
 that no local account can explain hold however the two measurements are ordered in time. Inside the line
 it is natural to say that the later choice reached back.
@@ -302,8 +303,11 @@ with the wrong picture of time. Rotating time requires time to be a continuous l
 ticks there is no continuous line to rotate, and the ticks do not need one. What takes its place is a property of how each tick
 connects to the next, called *reflection positivity* — roughly, that mirroring the history of the field
 at any moment never produces a negative weight. The mathematical physicists Konrad Osterwalder and
-Robert Schrader showed in the 1970s that when this property holds, it guarantees by itself that
-probabilities add up. No rotation is needed.
+Robert Schrader showed in the 1970s that this property is what allows an imaginary-time calculation to
+be turned back into a theory whose probabilities add up. On a lattice of ticks the property does that
+work directly: it makes each step from one tick to the next a proper quantum step, with no continuous
+time to rotate. Physicists who compute on lattices have used this route since the 1970s; what is new
+here is that the lattice is taken to be real.
 
 So a philosophical claim becomes a question that can be checked: does this field have the property? It
 does. Its interactions cannot spoil it, because they act within a single tick and never reach across
@@ -328,8 +332,8 @@ force and not a curvature. It is the rate at which time dilates and space contra
 concentration of turning: clocks run slower further in, and the change in that slowing from place to
 place is what moves things. No curved geometry is needed for this. Space can be left flat, with
 everything carried along by an inward flow, and the paths that result are the same paths general
-relativity draws with its curved geometry. Mercury's orbit turns by 43 seconds of arc a century; the flow
-reproduces that to three parts in ten thousand. What is still open is the shape and strength of the flow
+relativity draws with its curved geometry. Mercury's orbit turns by 43 seconds of arc a century, and the flow, drawing the same
+paths, gives the same turning. What is still open is the shape and strength of the flow
 itself: for now it is taken from what we observe — the strength of gravity — rather than worked out from
 the field's own turning. (An earlier version of this work claimed a special scale for the motion of stars
 in galaxies. The field's own equation rules it out, and the claim is withdrawn.)
@@ -382,8 +386,9 @@ adds — that time ticks — has consequences that can be checked, and one of th
 The refuted one first. A field of this kind has limited room for the peculiarly quantum correlations
 called entanglement, so it predicts a ceiling: entanglement between the parts of a system should stop
 growing once that room is used up. Experiments with ultracold atoms in Markus Greiner's laboratory at
-Harvard (Adam Kaufman and colleagues, 2016) have measured the opposite: after the system is disturbed,
-the entanglement of a part grows in proportion to the part's size, with no ceiling in sight. We decline
+Harvard (Adam Kaufman and colleagues, 2016) have measured the opposite in a chain of six atoms: after
+the system is disturbed, the entanglement of a part rises and settles at a level that grows with the
+part's size, nearly in proportion to it, rather than at one fixed ceiling. We decline
 the easy escapes. To say the framework was only ever
 meant for weakly entangled systems is to restate what the experiment tests. To turn the field into an
 ordinary quantum field theory would save nothing, since a framework that has to become the standard
@@ -393,8 +398,8 @@ The second is still standing. If time ticks, the fastest ripples travel very sli
 light, and by how much is fixed by the size of the tick: there is no dial to turn. At any energy reached
 on Earth the effect is far too small to see. At the top of the energy scale it is not. Above about
 1.4 × 10¹⁷ electron-volts a particle of light can split of its own accord into an electron and its
-antiparticle, so there should be no light above that energy; the most energetic light ever detected, by
-the LHAASO observatory in China in 2021, sits a hundred times below it. And a particle with mass that
+antiparticle, so there should be no light above that energy; the most energetic light yet detected, about 2.5 × 10¹⁵
+electron-volts, reported by the LHAASO observatory in China in 2024, sits more than fifty times below it. And a particle with mass that
 outruns light sheds energy, as a boat moving faster than its own waves leaves a wake. On ticking time, a
 proton above about 3 × 10¹⁸ electron-volts would do this in empty space until it slowed. A heavier
 nucleus shares its energy among its protons and neutrons, so it can carry more: a nucleus of iron, with
@@ -409,12 +414,13 @@ highest energies, it is ruled out too. If they are iron, it is allowed. **So tic
 if the top of the cosmic-ray spectrum is made of heavy nuclei. A single proton or helium nucleus
 confirmed near 10²⁰ electron-volts would refute it.**
 
-We do not know that the data allow this. The great cosmic-ray observatories — the Pierre Auger
-Observatory in Argentina and the Telescope Array in Utah — find the mix growing heavier as the energy
-rises, which is the direction this needs. But reading composition from the showers cosmic rays make in
-the atmosphere depends on models of particle collisions, some readings keep lighter nuclei where this
-picture forbids them, and single particles have been recorded above 2 × 10²⁰ electron-volts — the Fly's
-Eye event of 1991, and the Telescope Array's event of 2021 — more than this picture allows even for iron.
+We do not know that the data allow this. The Pierre Auger Observatory in Argentina finds the
+mix growing heavier as the energy rises, which is the direction this needs; the Telescope Array in Utah
+reads its own highest-energy data as light, though from few events. Reading composition from the
+showers cosmic rays make in the atmosphere depends on models of particle collisions, and single
+particles have been recorded above 2 × 10²⁰ electron-volts — the Fly's Eye event of 1991, and the
+Telescope Array's event of 2021 — more than this picture allows even for iron, unless their energies sit
+at the low end of what the measurements allow.
 We have not yet made the detailed comparison. It may already go against us.
 
 Three things temper the test, and they must be said. The amount is fixed only almost: it depends on how
@@ -437,9 +443,9 @@ superposition fades. Igor Pikovski and his colleagues worked this out from gener
 quantum mechanics in 2015. This picture cannot switch it off: gravity as a difference in rates, mass as
 a rate, and rates that differ ceasing to act together are one statement. So if an object of more than
 about a hundred billion atoms were held in two places a millimetre apart for a second at room
-temperature, the picture would be wrong. The largest objects yet put into superposition, by Markus
-Arndt's group in Vienna in 2019, contain about two thousand atoms. It is a real exposure, and a distant
-one. Two caveats belong with it. The effect has been challenged: Gabriel Bonder, Elias Okon and Daniel
+temperature, the picture would be wrong. The largest objects yet sent through a matter-wave
+interferometer, by Markus Arndt's group in Vienna in 2026, contain a little over seven thousand atoms. It is a real exposure, and a distant
+one. Two caveats belong with it. The effect has been challenged: Yuri Bonder, Elias Okon and Daniel
 Sudarsky argued in *Nature Physics* in 2016 that the decoherence depends on a choice of reference frame
 and is not physically observable, and the debate is not settled. And the effect is a consequence of
 ordinary quantum mechanics and gravity, not a signature of ticking time; what this picture adds is only
@@ -508,7 +514,8 @@ selector V_sel = μ⁴ Tr(Ψ_⊥†Ψ_⊥), Ψ_⊥ = Ψ − ½(Tr Ψ)𝟙 — po
 and zero only on multiples of 𝟙 (adopting it requires m² → m² − 2μ⁴). Gravity enters as a flow on flat
 space: in Painlevé–Gullstrand form, ds² = −c²dt² + (dr + v dt)² + r²dΩ² with v = √(2GM/r), the geodesics
 are exactly Schwarzschild's, and Mercury's perihelion advance comes out at 42.992″ per century against
-42.98″ measured. The profile v(r) is matched to observation, not yet derived from the turning. For L = f(X), X = |∇θ|², the field equation gives μ(X) = f′(X); a deep-MOND limit
+general relativity's 42.98″ (observation agrees with general relativity to about one part in ten
+thousand; since the paths are the same, the 0.03% difference belongs to the computation). The profile v(r) is matched to observation, not yet derived from the turning. For L = f(X), X = |∇θ|², the field equation gives μ(X) = f′(X); a deep-MOND limit
 needs the non-analytic f ~ X^{3/2}, which no term here supplies, hence no galactic acceleration scale.
 
 **The count, and the absent "now".** N = −i∂_θ has spectrum ℤ by single-valuedness. For any Hermitian θ̂
@@ -544,9 +551,10 @@ angular momentum constant to 5.2 × 10⁻¹³ through the flip; the body's middl
 −1.0000 along it; about the flip instant the middle reading is odd, following ±tanh(λ(t − t₀)) with
 λ = √((1/I₁ − 1/I₂)(1/I₂ − 1/I₃)) to 3 × 10⁻⁴, and the other two are even (the separatrix's sech).
 
-**The age.** t₀ = 13.787 Gyr = 4.351 × 10¹⁷ s, so N = t₀/τ₀ = 3.22 × 10⁶⁰; the Hubble time 1/H₀ (H₀ = 67.4
-km s⁻¹ Mpc⁻¹) is 14.51 Gyr = 3.39 × 10⁶⁰ τ₀, and (τ₀H₀)² = 8.71 × 10⁻¹²². The cosmological constant in
-Planck units, Λℓ_P² = 3Ω_Λ(H₀t_P)² = 2.87 × 10⁻¹²² (Ω_Λ = 0.689), equals 0.30/N². A homogeneous
+**The age.** t₀ = 13.787 Gyr = 4.351 × 10¹⁷ s, so N = t₀/τ₀ = 3.22 × 10⁶⁰; the Hubble time 1/H₀ (H₀ = 67.66
+km s⁻¹ Mpc⁻¹) is 14.45 Gyr = 3.37 × 10⁶⁰ τ₀, and (τ₀H₀)² = 8.78 × 10⁻¹²². The cosmological constant in
+Planck units, Λℓ_P² = 3Ω_Λ(H₀t_P)² = 2.89 × 10⁻¹²² (Ω_Λ = 0.6889), equals 0.30/N². (t₀, H₀ and Ω_Λ all
+from one column of Planck 2018: TT,TE,EE+lowE+lensing+BAO.) A homogeneous
 universe of uniformly slowing clocks maps onto the expanding (FRW) one with zero discrepancy over
 z = 0.1–14, so t₀ = ∫₀^∞ dz/[(1 + z)H(z)] is unchanged; it uses only present-day parameters (H₀, Ω_m, Ω_Λ).
 
@@ -562,7 +570,7 @@ four-derivative terms (s = 4 sinh²(Eτ₀/2)/τ₀², scanned to k_max = 2/ℓ�
 admitted at every magnitude tested; the mixed −κ_m k² s requires κ_m > −ℓ₀²/4 (measured −0.249 against
 −0.250); any (∂_t)⁴ piece is excluded — a complex pole pair for one sign, a negative-residue ghost for
 the other. H = −ln(T)/τ₀ is self-adjoint and e^{−iHt} unitary. This is the standard transfer-matrix
-construction of lattice field theory, on the Euclidean form of the stencil (hence the arcsinh); what
+construction of lattice field theory (Lüscher 1977; Osterwalder and Seiler 1978), on the Euclidean form of the stencil (hence the arcsinh); what
 differs is that the lattice is taken as physical, not as a regulator to be removed, so no continuum
 rotation of a time parameter is invoked. Under the separate coherence (settling) principle the norm
 falls 1.000 → 0.894.
@@ -606,9 +614,9 @@ Liberati (arXiv:0902.1756) and by Saveliev, Maccione and Sigl (arXiv:1101.2903).
 **Gravitational decoherence.** From Pikovski, Zych, Costa and Brukner (*Nature Physics* 11, 668, 2015,
 Eq. 3): τ_dec = √(2/N) · ħc²/(k_B T g Δh), from the internal-energy fluctuation ΔE ≈ √N k_B T. Threshold
 N = 2[ħc²/(k_B T g Δh t)]²: 1.1 × 10¹¹ at 300 K, 1 mm, 1 s; 1.1 × 10¹³ at 0.1 s or 0.1 mm; 9.8 × 10¹¹ at
-100 K. Their worked example (N ~ 10²³, Δx = 1 μm) is reproduced as 1.04 ms against their ~1 ms. The
-interference record is Fein et al., *Nature Physics* 15, 1242 (2019), beyond 25 kDa. **Caveat:** Bonder,
-Okon and Sudarsky (*Nature Physics* 12, 2016) argue that the decoherence is frame-dependent and not
+100 K. Their worked example (N ~ 10²³, Δx = 1 μm) is reproduced as 1.04 ms against their ~1 ms. The interference record was Fein et al., *Nature Physics* 15, 1242 (2019), beyond 25 kDa; it is now
+Pedalino et al., *Nature* 649, 866 (2026), sodium clusters above 170 kDa (more than 7000 atoms). **Caveat:** Bonder,
+Okon and Sudarsky (*Nature Physics* 12, 2, 2016) argue that the decoherence is frame-dependent and not
 physically observable; the test is conditional on that dispute.
 
 **What is open, in symbols.** Quantisation postulated. Dynamics from two variational principles — the
