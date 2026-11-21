@@ -522,7 +522,7 @@ needs the non-analytic f ~ X^{3/2}, which no term here supplies, hence no galact
 the diagonal of [θ̂, N̂] vanishes identically, so [θ̂, N̂] = i is unsatisfiable in every dimension: the
 relation demands i on a diagonal that is always zero, so the violation is exactly 1 (a theorem, not a
 measurement). A covariant positive-operator measure over the phase exists and resolves the identity to
-machine precision (residual ≤ 6 × 10⁻¹⁵ for d up to 64); Pauli's theorem (1933) forbids only the self-adjoint operator. ΔN·Δθ ≥ ½ is not
+machine precision (residual ≤ 6 × 10⁻¹⁵ for d up to 64); Pauli's argument (1933) rules out only the self-adjoint operator. ΔN·Δθ ≥ ½ is not
 universal: with a Holevo-type circular dispersion, 30 000 random states at each of d = 8, 16, 32 drive
 the product to zero. arg det Ψ winds by 2.000000 per circuit of the overall phase (|det Ψ| = 0.271);
 winding is topological, while the phase-rotation Noether charge is a rate. The discreteness of the tick
