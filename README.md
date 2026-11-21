@@ -43,7 +43,8 @@ Study II's own terms.**
   claim. Start with [its README](study-1-modified-theories/README.md). Every script there runs
   standalone from inside that folder. The project's early phase-solver and quantum-emulator code also
   lives there.
-- **Study II** is being added piece by piece. Start with [its README](study-2-native-framework/README.md).
+- **Study II** is being added piece by piece. Start with [its README](study-2-native-framework/README.md);
+  its first piece is [*A discrete-time field*](study-2-native-framework/DISCRETE_TIME_FIELD.md).
 
 ## Convocatoria
 

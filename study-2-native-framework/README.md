@@ -47,10 +47,15 @@ see the [root README](../README.md).)
   rates at which packets of matter turn — is listed as open work, never as missing from nature.
 - **Nothing is inherited from Study I** without being re-derived here first.
 
+## Contents
+
+- [*A discrete-time field: what it supplies, and what it does not*](DISCRETE_TIME_FIELD.md) — the
+  mathematical companion to the essay *Teotl and Ticking Time*: time as a count, the tick and its energy
+  ceiling, mass as a rate, one present, why probabilities add up, what is still open, and where the sky
+  can say no. Its appendix states each result compactly, with the numbers obtained.
+
 ## Planned contents
 
-- *A discrete-time field: what it supplies, and what it does not* — the mathematical companion to the
-  essay *Teotl and Ticking Time*.
 - The axioms, each labelled as assumed, derived, or matched to observation.
 - The scripts and pre-registrations behind each number.
 - The open questions, stated in the framework's own terms.
