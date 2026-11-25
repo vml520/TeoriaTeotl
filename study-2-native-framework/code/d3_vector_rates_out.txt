@@ -1,0 +1,22 @@
+D3 route 17 -- frame clocks with vector rates.  Prereg: preregs/D3_routes17_19_prereg.md
+
+====================================================================================================
+ARM V  vector rates (angular velocities in a ball of radius 0.03)
+====================================================================================================
+  J = 0.1: G1 mean overlap 0.954;  G2 rank 199 (top six 0.253, 0.188, 0.158, 0.0477, 0.0476, 0.0474); correlation dimension [0.299, 0.307]: 42.01; persistence 0.002
+  J = 0.2: G1 mean overlap 0.974;  G2 rank 199 (top six 0.0471, 0.0453, 0.0413, 0.0275, 0.0275, 0.0275); correlation dimension [0.226, 0.227]: 180.44; persistence 0.001
+  J = 0.4: G1 mean overlap 0.981;  G2 rank 199 (top six 0.0211, 0.021, 0.021, 0.021, 0.0209, 0.0209); correlation dimension [0.197, 0.198]: 385.85; persistence 0.001
+
+====================================================================================================
+ARM S  scalar control (all turn about one axis, rates over +-0.03)
+====================================================================================================
+  J = 0.1: G1 mean overlap 0.955;  G2 rank 199 (top six 0.326, 0.0475, 0.0474, 0.0473, 0.0472, 0.0471); correlation dimension [0.296, 0.302]: 40.76; persistence 0.002
+  J = 0.2: G1 mean overlap 0.975;  G2 rank 199 (top six 0.0596, 0.0276, 0.0276, 0.0275, 0.0274, 0.0274); correlation dimension [0.226, 0.227]: 198.69; persistence 0.001
+  J = 0.4: G1 mean overlap 0.981;  G2 rank 199 (top six 0.0212, 0.0211, 0.021, 0.021, 0.021, 0.0209); correlation dimension [0.197, 0.198]: 391.00; persistence 0.001
+
+====================================================================================================
+VERDICT route 17: FAIL
+  J = 0.1: vector (rank 199, cd 42.01, pers 0.002, overlap 0.95)  |  scalar (rank 199, cd 40.76, pers 0.002, overlap 0.96)
+  J = 0.2: vector (rank 199, cd 180.44, pers 0.001, overlap 0.97)  |  scalar (rank 199, cd 198.69, pers 0.001, overlap 0.97)
+  J = 0.4: vector (rank 199, cd 385.85, pers 0.001, overlap 0.98)  |  scalar (rank 199, cd 391.00, pers 0.001, overlap 0.98)
+[d3_vector_rates exit 0]

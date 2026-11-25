@@ -73,3 +73,38 @@ first-order stencil's factor of four; the absence of a deep-MOND term f ~ X^{3/2
 
 The two recorded outputs (`gap0b_a3r_out.txt`, `paper_numbers_2026_11_15_out.txt`) were re-run on
 21 November 2026 and match byte for byte.
+
+## Study II derivations
+
+| open question | script | pre-registration | output | run time |
+|---|---|---|---|---|
+| S1: both bridges against Auger's composition data (P2 refuted at stated values; P2′ survives) | `s1_comparison.py` | `S1_comparison_prereg.md` | `s1_comparison_out.txt` | seconds |
+| S1 under bridge P2: break-up ceilings of nuclei and the photopion threshold | `s1_p2_thresholds.py` | `S1_P2_thresholds_prereg.md` | `s1_p2_thresholds_out.txt` | seconds |
+| D3, routes 33–34: wander test with a moving axis — MECHANISM CONFIRMED (still → vacuum dimension); native body: discreteness effect without jitter, wander with it; three holds at the finest step | `d3_frames5.py` (`33s`, `33u`, `33p`, `34`) | `D3_routes33_34_prereg.md` | `d3_frames5_r{33s,33u,33p,34}_out.txt` | 15–40 min each |
+| D3, route 36: the present form at its own f = 0.359 — GIVES THREE (no trap 8/8; three at zero wander; three from random starts after settling); G0: f = 0 (circle-only vacuum) at 6 of 12 couplings | `d3_present.py` (`36f`, `36t`, `36w`, `36r`) | `D3_route36_prereg.md` | `d3_present_r{36f,36t,36w,36r}_out.txt` | 5–40 min each |
+| D3, route 35: the frame variant under its OWN overlap (Tr(RᵢᵀR_j) − n̂ᵢ·n̂_j)/2 — rigid body 6/6 clean 3, continuum 4/4 clean 3 (SURVIVES); skeleton → two antipodal corners, rank 1, 12/12 | `d3_frames6.py` (`35a`, `35b`, `35c`) | `D3_route35_prereg.md` | `d3_frames6_r{35a,35b,35c}_out.txt` | 15–40 min each |
+| D3, routes 31–32: wander test (REFUTED by rule — manipulation failed: populations align with the turning axis); native rigid body ROBUST, 18/18 clean 3 | `d3_frames4.py` (`31s`, `31u`, `31p`, `31n`, `32a`–`32d`) | `D3_routes31_32_prereg.md` | `d3_frames4_r{31s,31u,31p,31n,32a,32b,32c,32d}_out.txt` | 15–40 min each |
+| D3, route 31 diagnostics (post hoc): the untwisted mean axis swings onto the turning axis (90° → 5.5° by t = 5,000); the native body's aligned state is unstable under jitter | `d3_frames4_diag31.py` | — | `d3_frames4_diag31_out.txt` | ~2 min |
+| D3, routes 28–30: native rigid body 3/3; frame with independent spin moving 4, still 4/3; untwisted still 4; route 30 jitter-driven ×2, undecided ×1 (in-R label mismatch noted); neither rule | `d3_frames3.py` (`28I`, `28N`, `29a`, `29b`, `30p`, `30f`, `30u`) | `D3_routes28_30_prereg.md` | `d3_frames3_r{28I,28N,29a,29b,30p,30f,30u}_out.txt` | 10–30 min each |
+| D3, routes 25–27: frame control 3/3; no selector 6 still and moving (hypothesis refuted); untwisted f = 0.4 → 4; double flip TRAP CONFIRMED | `d3_frames2.py` (`25a`, `25b`, `25c`, `26m`, `26s`, `27`) | `D3_routes25_27_prereg.md` | `d3_frames2_r{25a,25b,25c,26m,26s,27}_out.txt` | 10–25 min each |
+| D3, routes 22–24: what the frames are — native frame motion (3); the untwisted clock (unresolved: double-flip trap); no selector (unresolved; post hoc > 3) | `d3_frames.py` (`22`, `23` or `24`) | `D3_routes22_24_prereg.md` | `d3_frames_r22_out.txt`, `d3_frames_r23_out.txt`, `d3_frames_r24_out.txt` | ~10 min each |
+| D3, route 23 diagnostic (post hoc): the floor control's two groups are the double flip (overlap +0.49) | `d3_frames_diag23.py` | — | `d3_frames_diag23_out.txt` | ~2 min |
+| D3, routes 20 and 21: vector rates with the jitter floor removed (PASS, tied: a 3D graded continuum); frames + vector rates + grown links (SKELETON) | `d3_vector_floor.py` (`20` or `21`) | `D3_routes20_21_prereg.md` | `d3_vector_floor_r20_out.txt`, `d3_vector_floor_r21_out.txt` | ~10 min each |
+| D3, route 17: frame clocks with vector rates (FAIL by rule; post hoc 3 vs 1 above the jitter floor) | `d3_vector_rates.py` | `D3_routes17_19_prereg.md` | `d3_vector_rates_out.txt` | ~8 min |
+| D3, routes 18 and 19: the tetrahedron forms in 6 of 12 random histories; stacked sheets are graded but do not hold | `d3_basin_stack.py` | `D3_routes17_19_prereg.md` | `d3_basin_stack_out.txt` | ~10 min |
+| D3, routes 15 and 16: graded relations (a 1D continuum: the rate line) and Klein stability (stable at J = 0.3, rank 3) | `d3_graded_klein.py` | `D3_routes15_16_prereg.md` | `d3_graded_klein_out.txt` | ~5 min |
+| D3, route 14: gravitational depth (FAIL: depth is one level per group; no continuum) | `d3_gravity.py`, `d3_gravity_check.py` | `D3_route14_prereg.md` | `d3_gravity_out.txt`, `d3_gravity_check_out.txt` | ~5 min |
+| D3, routes 12 and 13: a third polarity — frames (Klein relation forms, rank ≤ 2) and the full matrix | `d3_third_polarity.py` | `D3_routes12_13_prereg.md` | `d3_third_polarity_out.txt` | ~5 min |
+| D3, route 10: polarity on phase and orientation (FAIL: one axis; two independent polarities give 2D at f = 0.75) | `d3_handedness.py`, `d3_handedness_check.py` | `D3_routes10_11_prereg.md` | `d3_handedness_out.txt`, `d3_handedness_check_out.txt` | ~3 min, ~2 min |
+| D3, route 11: the surviving amplitude window (FAIL: alive as predicted, no resonance) | `d3_window2.py` | `D3_routes10_11_prereg.md` | `d3_window2_out.txt` | ~4 min |
+| D3, routes 7 and 9: identical clocks with grown relations; polarity (two groups in anti-step, persistent) | `d3_polarity.py` | `D3_routes789_prereg.md` | `d3_polarity_out.txt` | ~5 min |
+| D3, route 8: the amplitude window (FAIL: amplitude death; survival needs λ > K) | `d3_window.py` | `D3_routes789_prereg.md` | `d3_window_out.txt` | ~4 min |
+| D3, route 4: resonance from the field's amplitude (FAIL: amplitude death or phase-like) | `d3_amplitude.py` | `D3_routes456_prereg.md` | `d3_amplitude_out.txt` | ~4 min |
+| D3, route 5: the threshold where turning shows up as points (threshold real; one point) | `d3_threshold.py` | `D3_routes456_prereg.md` | `d3_threshold_out.txt` | ~3 min |
+| D3, route 6: relations grown from history (not 3D; its point count was an artefact, corrected) | `d3_relational.py`, `d3_relational_twin_check.py` | `D3_routes456_prereg.md` | `d3_relational_out.txt`, `d3_relational_twin_check_out.txt` | ~4 min |
+| D3, route 2: orientation as a second difference, free and pinned (FAIL) | `d3_orientation.py` | `D3_route2_prereg.md` | `d3_orientation_out.txt` | ~4 min |
+| D3, route 3: resonance p:q with the native coupling (FAIL: no resonance) | `d3_resonance.py`, `d3_twin_check.py`, `d3_twin_estimator_check.py` | `D3_route3_prereg.md` | `d3_resonance_out.txt`, `d3_twin_check_out.txt`, `d3_twin_estimator_check_out.txt` | ~4 min each |
+| D3, route 1: space from syncing among clocks with no prior relations (FAIL at G4: a hub, not a space) | `d3_syncing.py`, `d3_g3_floor_check.py` | `D3_prereg.md` | `d3_syncing_out.txt`, `d3_g3_floor_check_out.txt` | ~2 min, ~3 min |
+| D2, route 2: one stencil, two readings (REDUCED to P2′ and P3, "only what turns is present") | `d2_two_readings.py` | `D2_route2_prereg.md` | `d2_two_readings_out.txt` | ~3 min |
+| D2, route 1: settling as the moving stencil's beyond-edge regime (FAIL at G4; yields a minimum length πℓ₀) | `d2_one_law.py`, `d2_g2_precision_check.py` | `D2_prereg.md` | `d2_one_law_out.txt`, `d2_g2_precision_check_out.txt` | seconds |
+| D1, route 1: the quantum rules from a turning that jitters at each tick | `d1_jitter.py` | `D1_prereg.md` | `d1_jitter_out.txt` (run 2, PASS); `d1_jitter_out_run1.txt` (run 1, FAIL from script errors, kept) | ~6 min |

@@ -28,9 +28,9 @@ see the [root README](../README.md).)
 
 ## How it reads gravity and matter — open work
 
-- **Gravity is a rate:** the rate at which time dilates and space contracts toward a concentration of
-  turning — a flow on flat space, not a curved geometry. The flow's shape is still taken from
-  observation rather than drawn from the turning.
+- **Gravity is a rate:** the rate of dilation and contraction toward a concentration of turning. The
+  contraction is an inward flow on flat space, not a shrinking of lengths or a curved geometry. The
+  flow's shape is still taken from observation rather than drawn from the turning.
 - **Matter is persistent packets of turning, with no intrinsic properties.** What makes a packet
   last, and which kinds can, is not yet settled.
 
@@ -46,6 +46,9 @@ see the [root README](../README.md).)
 - **Unsolved, not absent.** What the framework has not yet derived — light, the quantum rules, the
   rates at which packets of matter turn — is listed as open work, never as missing from nature.
 - **Nothing is inherited from Study I** without being re-derived here first.
+- **One test at a time.** Each open question is taken by one route with one pre-registration. If the
+  test fails, the failure is recorded and a different path is taken; a question is not split into
+  sub-questions.
 
 ## Contents
 
@@ -57,7 +60,10 @@ see the [root README](../README.md).)
 - [`code/`](code/) — the scripts behind the essay's numbers, with a table matching each number to its
   script; [`preregs/`](preregs/) — what each computation predicted before it ran.
 
+- [Open questions](OPEN_QUESTIONS.md) — the work the framework still owes, stated in its own terms:
+  three the sky can answer and eleven derivations, most fundamental first, with what each would take to
+  settle. The first derivation's pre-registration is [`preregs/D1_prereg.md`](preregs/D1_prereg.md).
+
 ## Planned contents
 
 - The axioms, each labelled as assumed, derived, or matched to observation.
-- The open questions, stated in the framework's own terms.

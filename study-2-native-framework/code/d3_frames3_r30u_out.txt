@@ -1,0 +1,14 @@
+D3 route 30u.  Prereg: preregs/D3_routes28_30_prereg.md
+
+ROUTE 30 subject u: untwisted clock (f = 0.75, synchronised start), still; vacuum dimension d = 3; rho = e_(d+1) / mean(e_1..e_d)
+
+   floor sigma = 0.01: 0.00179 (one cloud: yes)
+   floor sigma = 0.02: 0.00716 (one cloud: yes)
+   R = 0.015, sigma = 0.01: mean overlap 0.982; rate-driven eigenvalues 0.812, 0.582, 0.552, 0.0055; e_(d+1) = 0.0055 = 3.08 x floor; rho = 0.0085
+   R = 0.03, sigma = 0.01: mean overlap 0.925; rate-driven eigenvalues 3.55, 2.52, 2.3, 0.00155; e_(d+1) = 0.00155 = 0.87 x floor; rho = 0.0006
+   R = 0.03, sigma = 0.02: mean overlap 0.920; rate-driven eigenvalues 3.58, 2.53, 2.31, 0.00259; e_(d+1) = 0.00259 = 0.36 x floor; rho = 0.0009
+
+   in R: FIRST ORDER (growth 0.07)
+   in sigma: UNCLEAR (growth 1.66)
+VERDICT route 30 subject u: linear theory UNDECIDED
+[exit 0]

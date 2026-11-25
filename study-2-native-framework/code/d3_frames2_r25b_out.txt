@@ -1,0 +1,20 @@
+D3 route 25b.  Prereg: preregs/D3_routes25_27_prereg.md
+
+calibration (uniform balls, N = 120): 1D 0.85, 2D 1.46, 3D 1.97, 4D 2.48, 5D 2.80, 6D 3.22
+
+ARM b  untwisted clock, f = 0.4, random start (no trap)
+ J = 0.1, R = 0.02, sigma = 0.02
+   moving: floor 0.0074 (control one cloud: yes); mean overlap 0.939; mean direction: path 90.9 rad, alignment 0.019
+      signal rank 10 (top 2.2, 1.9, 1.3, 0.873, 0.0787, 0.0694, 0.0417, 0.0373)
+      rates explain 0.942 of the signal; rate-driven eigenvalues 2.19, 1.87, 1.27, 0.825, 8.2e-17, 4.44e-19, 7.79e-20, -5.43e-19 -> k = 4; nonlinear residual directions 8
+      old measure: correlation dimension 2.44 (nearest calibrated 4D)
+      -> rate-driven dimension 4
+ J = 0.1, R = 0.02, sigma = 0.05
+   moving: floor 0.0466 (control one cloud: yes); mean overlap 0.896; mean direction: path 105.5 rad, alignment 0.627
+      signal rank 7 (top 2.28, 1.87, 1.72, 1.06, 0.13, 0.109, 0.0968, 0.0866)
+      rates explain 0.948 of the signal; rate-driven eigenvalues 2.27, 1.85, 1.72, 1.06, 3.92e-16, 1.87e-16, -3.69e-18 -> k = 4; nonlinear residual directions 3
+      old measure: correlation dimension 2.47 (nearest calibrated 4D)
+      -> rate-driven dimension 4
+   ==> arm b moving: 4  (per setting [4, 4])
+
+[exit 0]

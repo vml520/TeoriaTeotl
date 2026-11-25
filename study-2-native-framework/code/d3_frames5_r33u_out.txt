@@ -1,0 +1,15 @@
+D3 route 33u.  Prereg: preregs/D3_routes33_34_prereg.md
+
+ROUTE 33 clock u: untwisted clock, f = 0.75; d = 3; the turning axis moves: e(t) = (sin b cos Wt, sin b sin Wt, cos b), W = 2 pi / 20000
+
+   beta =    0: measured wander 0.002; floor 0.0072 (one cloud yes); mean overlap 0.980; explained 1.000; k = 3
+      rate-driven eigenvalues 1.4, 0.154, 0.146, 0.0103; e_(d+1) = 1.44 x floor; rho = 0.0182
+   beta =   15: measured wander 0.036; floor 0.0071 (one cloud yes); mean overlap 0.980; explained 1.000; k = 4
+      rate-driven eigenvalues 1.4, 0.149, 0.141, 0.0186; e_(d+1) = 2.61 x floor; rho = 0.0330
+   beta =   45: measured wander 0.295; floor 0.0071 (one cloud yes); mean overlap 0.980; explained 1.000; k = 4
+      rate-driven eigenvalues 1.4, 0.118, 0.113, 0.0716; e_(d+1) = 10.03 x floor; rho = 0.1315
+   beta =   90: measured wander 0.998; floor 0.0072 (one cloud yes); mean overlap 0.980; explained 1.000; k = 4
+      rate-driven eigenvalues 1.4, 0.137, 0.0822, 0.0773; e_(d+1) = 10.76 x floor; rho = 0.1433
+
+RESULT clock u: manipulation check passes (wander 0.002, 0.036, 0.295, 0.998); rho(largest wander)/rho(smallest) = 7.9; k at largest wander = 4 (d + 1 = 4) -> CONFIRMED
+[exit 0]

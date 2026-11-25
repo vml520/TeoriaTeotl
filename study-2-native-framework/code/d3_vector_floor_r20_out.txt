@@ -1,0 +1,24 @@
+D3 routes 20 and 21.  Prereg: preregs/D3_routes20_21_prereg.md
+
+====================================================================================================
+ROUTE 20  vector rates, floor removed
+====================================================================================================
+calibration (N = 120): segment 0.87, disk 1.45, ball 1.96
+
+J = 0.1, R = 0.05, sigma = 0.05: floor 0.0472
+   vector: signal rank 3, signal-subspace dimension 1.92  (top five 0.39, 0.333, 0.219, 0.0477, 0.0475)
+   scalar: signal rank 1, signal-subspace dimension 0.83  (top five 0.593, 0.0475, 0.0473, 0.0472, 0.0471)
+   -> vector 3 / scalar 1
+
+J = 0.15, R = 0.06, sigma = 0.05: floor 0.0337
+   vector: signal rank 3, signal-subspace dimension 1.98  (top five 0.173, 0.153, 0.135, 0.0337, 0.0337)
+   scalar: signal rank 1, signal-subspace dimension 0.88  (top five 0.252, 0.0337, 0.0336, 0.0336, 0.0336)
+   -> vector 3 / scalar 1
+
+J = 0.1, R = 0.05, sigma = 0.02: floor 0.0075
+   vector: signal rank 3, signal-subspace dimension 1.99  (top five 0.292, 0.246, 0.227, 0.0076, 0.00757)
+   scalar: signal rank 1, signal-subspace dimension 0.85  (top five 0.496, 0.00777, 0.00757, 0.00756, 0.00752)
+   -> vector 3 / scalar 1
+
+VERDICT route 20: PASS (TIED to SO(3) generators)
+[exit 0]

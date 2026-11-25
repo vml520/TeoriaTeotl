@@ -1,0 +1,5 @@
+route 23 floor control, setting 1: groups (O > 0.9): [75, 45]  total groups 2
+mean overlap between the large groups (expected for the double flip at f = 0.75: 2f - 1 = +0.50):
+   +0.99  +0.49
+   +0.49  +0.99
+[exit 0]

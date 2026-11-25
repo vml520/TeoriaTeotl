@@ -1,0 +1,15 @@
+D3 route 31s.  Prereg: preregs/D3_routes31_32_prereg.md
+
+ROUTE 31 clock s: frame with an independent spin; d = 3; synchronised start; common turning 0.2 about (sin b, 0, cos b)
+
+   beta =    0: set wander 0.000, measured wander 0.025; floor 0.0075 (one cloud yes); mean overlap 0.983; explained 0.997; k = 4
+      rate-driven eigenvalues 0.713, 0.256, 0.228, 0.017; e_(d+1) = 2.26 x floor; rho = 0.0426
+   beta =   15: set wander 0.034, measured wander 0.028; floor 0.0075 (one cloud yes); mean overlap 0.983; explained 0.997; k = 4
+      rate-driven eigenvalues 0.729, 0.255, 0.219, 0.0183; e_(d+1) = 2.42 x floor; rho = 0.0456
+   beta =   45: set wander 0.293, measured wander 0.038; floor 0.0075 (one cloud yes); mean overlap 0.983; explained 0.997; k = 4
+      rate-driven eigenvalues 0.787, 0.252, 0.195, 0.0231; e_(d+1) = 3.06 x floor; rho = 0.0561
+   beta =   90: set wander 1.000, measured wander 0.887; floor 0.0075 (one cloud yes); mean overlap 0.982; explained 1.000; k = 4
+      rate-driven eigenvalues 0.558, 0.334, 0.241, 0.193; e_(d+1) = 25.76 x floor; rho = 0.5122
+
+RESULT clock s: rho non-decreasing in beta: yes; rho(90)/rho(0) = 12.0; k(90) = 4 (d + 1 = 4) -> meets the confirmation clause
+[exit 0]

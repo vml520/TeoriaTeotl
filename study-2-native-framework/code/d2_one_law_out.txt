@@ -1,0 +1,60 @@
+D2 route 1 -- the moving stencil's two regimes.  Prereg: preregs/D2_prereg.md
+
+================================================================================================
+G1  control: per-tick factor of the moving stencil (eigenvalues of the one-tick map; direct evolution)
+================================================================================================
+  k=0.50 below: | |z|-1 | = 2.2e-16   omega = 0.505361 (2 asin(k/2) = 0.505361)   40-tick drift 1.1e-14  ok
+  k=1.00 below: | |z|-1 | = 0.0e+00   omega = 1.047198 (2 asin(k/2) = 1.047198)   40-tick drift 6.9e-15  ok
+  k=1.50 below: | |z|-1 | = 0.0e+00   omega = 1.696124 (2 asin(k/2) = 1.696124)   40-tick drift 2.8e-15  ok
+  k=1.90 below: | |z|-1 | = 0.0e+00   omega = 2.506472 (2 asin(k/2) = 2.506472)   40-tick drift 1.8e-15  ok
+  k=2.50 beyond: phase 3.141593 (pi)   |z| = e^(+-1.386294) (acosh(k^2/2-1) = 1.386294)   z1 z2 - 1 = 0.0e+00  ok
+  k=3.00 beyond: phase 3.141593 (pi)   |z| = e^(+-1.924847) (acosh(k^2/2-1) = 1.924847)   z1 z2 - 1 = 0.0e+00  ok
+  k=4.00 beyond: phase 3.141593 (pi)   |z| = e^(+-2.633916) (acosh(k^2/2-1) = 2.633916)   z1 z2 - 1 = 0.0e+00  ok
+  G1: PASS
+
+================================================================================================
+G2  settling's signatures beyond the edge (decaying branch chosen at the start; 5 ticks)
+================================================================================================
+  (a) smoothing: decay rate rises monotonically with k beyond the edge: True; max |E_meas - acosh(k^2/2-1)| = 1.3e-03
+  (b) information loss: two fields differing only beyond the edge; difference vs sum e^(-2En)|d_k|^2, max rel dev over n=1..5 = 6.2e-02
+  (c) norm: below-edge part conserved to 2.2e-16; beyond-edge part 1.00e+00 -> 2.75e-02 -> 4.42e-03 -> 1.09e-03 -> 3.27e-04 -> 1.12e-04
+  note: run on without re-selection, rounding error re-excites the growing branch; the beyond-edge norm
+        stops falling at tick 5 (min 1.1e-04) and then grows -- the decaying branch must be
+        re-chosen every tick to persist.
+  G2: FAIL
+
+================================================================================================
+G3  the recorded long-wavelength settling: tftq1's Gaussian (width 2 l0) under the moving stencil
+================================================================================================
+  spectral weight beyond the edge on this grid: 1.13e-08 (registered: erfc(4) = 1.5e-8)
+  norm under the stencil (beyond-edge modes kept on their decaying branch): n=1: 0.999999993, n=10: 0.999999989, n=100: 0.999999989, n=1000: 0.999999989
+  norm under heat flow (tftq1 B, D = 1/2, t = 1): 0.894427
+  reproduces 0.894 within 1%: False   (registered prediction: not reproduced)
+
+================================================================================================
+G4  what chooses the branch   [DECIDES]
+================================================================================================
+  generic data at k = 3: |phi_n| grows at 1.924847 per tick (E = 1.924847) -- the growing branch dominates
+  forward-bounded selection: the decaying branch exists (|phi| falls by e^-1.9248 per tick) -- but
+     choosing it means bounding toward the future only: an arrow, put in by hand (the turning has none, D10)
+  two-sided bounded (D1's present): the forward-decaying solution, run backward, grows at 1.924847 per tick;
+     the general solution A z_d^n + B z_g^n is bounded both ways only for A = B = 0 => EXCLUDED, not settled
+  by-product: under the two-sided present, no mode beyond k = 2/l0 can be present at all --
+     the shortest wavelength the one law allows is 2 pi / k_edge = pi l0 = 3.1416 l0 (the minimum length, D6)
+  G4: FAIL (as registered)
+
+================================================================================================
+G5  audit: Study II results that use the settling principle at wavelengths above l0 (grep of the folder)
+================================================================================================
+  statements of the principle: DISCRETE_TIME_FIELD.md 319-322, 369-372, 577, 625; code/README.md 53
+  illustration: tftq1_derive_q.py (settling alone does not conserve probability) -- not a result that needs it
+  structural citation: disct0_discrete_time.py / DISCT0_prereg.md -- 'Lorentz cost already paid by coherence
+     pressure' uses the principle's preferred SLICE, not its long-wavelength dynamics; the ticks supply the slice
+  D1 (d1_jitter.py) uses the stencil's settling READING (weights), not heat flow
+  => no Study II result needs long-wavelength settling dynamics
+
+================================================================================================
+VERDICT: FAIL   G1 PASS  G2 FAIL  G3 not reproduced  G4 FAIL  G5 none needed
+  Route 1 fails as stated: under the framework's two-sided present the one law has NO settling; structure
+  finer than the edge is excluded instead (a minimum length). Long-wavelength settling is not reproduced,
+  and no Study II result needs it. Next path for D2: chosen now (candidate on record: D1's jitter relaxation).

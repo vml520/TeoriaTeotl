@@ -1,0 +1,32 @@
+D3 route 28N.  Prereg: preregs/D3_routes28_30_prereg.md
+
+calibration (uniform balls, N = 120): 1D 0.84, 2D 1.42, 3D 1.95, 4D 2.45, 5D 2.92, 6D 3.22
+
+ARM N  the native rigid body (flat disk, spin tied to L; rate numbers: dL)
+ J = 0.1, R = 0.05, sigma = 0.02
+   still: floor 0.0075 (control one cloud: yes); mean overlap 0.988; mean axis: path 47.1 rad, alignment 0.952
+      signal rank 3 (top 0.297, 0.26, 0.128, 0.00762, 0.00759, 0.00758, 0.00752, 0.00751)
+      rates explain 0.999 of the signal; rate-driven eigenvalues 0.297, 0.26, 0.128 -> k = 3; nonlinear residual directions 0
+      old measure: correlation dimension 1.95 (nearest calibrated 3D)
+      -> rate-driven dimension 3
+   moving: floor 0.0076 (control one cloud: yes); mean overlap 0.988; mean axis: path 874.8 rad, alignment 0.002
+      signal rank 3 (top 0.331, 0.164, 0.159, 0.00762, 0.00761, 0.00758, 0.00755, 0.00754)
+      rates explain 1.000 of the signal; rate-driven eigenvalues 0.331, 0.164, 0.159 -> k = 3; nonlinear residual directions 0
+      old measure: correlation dimension 1.92 (nearest calibrated 3D)
+      -> rate-driven dimension 3
+ J = 0.1, R = 0.05, sigma = 0.05
+   still: floor 0.0473 (control one cloud: yes); mean overlap 0.950; mean axis: path 114.6 rad, alignment 0.374
+      signal rank 3 (top 0.331, 0.278, 0.269, 0.0477, 0.0476, 0.0473, 0.0471, 0.0471)
+      rates explain 0.999 of the signal; rate-driven eigenvalues 0.331, 0.277, 0.269 -> k = 3; nonlinear residual directions 0
+      old measure: correlation dimension 1.98 (nearest calibrated 3D)
+      -> rate-driven dimension 3
+   moving: floor 0.0476 (control one cloud: yes); mean overlap 0.951; mean axis: path 592.3 rad, alignment 0.011
+      signal rank 3 (top 0.404, 0.216, 0.19, 0.048, 0.0479, 0.0478, 0.0476, 0.0474)
+      rates explain 0.999 of the signal; rate-driven eigenvalues 0.404, 0.216, 0.19 -> k = 3; nonlinear residual directions 0
+      old measure: correlation dimension 1.93 (nearest calibrated 3D)
+      -> rate-driven dimension 3
+   ==> arm N still: 3  (per setting [3, 3]; linear theory predicts 3, rate-number rule 3)
+
+   ==> arm N moving: 3  (per setting [3, 3]; linear theory predicts 3, rate-number rule 3)
+
+[exit 0]

@@ -1,0 +1,13 @@
+D3 route 22.  Prereg: preregs/D3_routes22_24_prereg.md
+calibration (uniform balls, N = 120): 1D 0.82, 2D 1.45, 3D 1.98, 4D 2.47, 5D 2.89, 6D 3.25
+
+J = 0.1, R = 0.05, sigma = 0.02: floor 0.0076; mean overlap 0.988
+   signal rank 3; signal-subspace dimension 1.91 (nearest calibrated: 3D); top seven 0.339, 0.146, 0.141, 0.00763, 0.00759, 0.00758, 0.00757
+   -> continuum dimension 3
+
+J = 0.1, R = 0.05, sigma = 0.05: floor 0.0476; mean overlap 0.951
+   signal rank 3; signal-subspace dimension 1.96 (nearest calibrated: 3D); top seven 0.369, 0.233, 0.18, 0.0478, 0.0476, 0.0476, 0.0475
+   -> continuum dimension 3
+
+RESULT route 22: continuum dimension 3  (per setting [3, 3])
+[exit 0]

@@ -1,0 +1,13 @@
+(1) untwisted clock, common precession 0.2 about x (beta = 90), synchronised start along z
+   t =      0: angle between mean direction and turning axis  90.00 deg
+   t =    100: angle between mean direction and turning axis  88.28 deg
+   t =   1000: angle between mean direction and turning axis  76.19 deg
+   t =   5000: angle between mean direction and turning axis   5.50 deg
+   t =  10000: angle between mean direction and turning axis   4.62 deg
+   t =  20000: angle between mean direction and turning axis   1.32 deg
+   t =  30000: angle between mean direction and turning axis   2.00 deg
+
+(2) native rigid body, L = 0.2 z (beta = 0), synchronised start, 2,000 ticks
+   jitter 0.0: axis wander 0.0000
+   jitter 0.02: axis wander 0.7373
+[exit 0]

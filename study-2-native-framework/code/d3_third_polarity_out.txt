@@ -1,0 +1,37 @@
+D3 routes 12 and 13 -- a third independent polarity.  Prereg: preregs/D3_routes12_13_prereg.md
+
+====================================================================================================
+ROUTE 12  frames (SO(3)); predicted from algebra: four equidistant groups (Klein four-group), rank 3
+====================================================================================================
+  J = 0.1, eps_w = 0.05
+    G1 groups (O > 0.9): 40, sizes [np.int64(81), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1)];  most common pair overlaps (value x pairs): +0.9 x3981, -0.3 x3159
+    G2 embedding rank 1 (top six 64, 0.137, 0.135, 0.134, 0.133, 0.133);  persistence max |O_first - O_second| = 0.008
+    G3 correlation dimension [0.356, 1.618]: 0.26
+  J = 0.1, eps_w = 0.01
+    G1 groups (O > 0.9): 120, sizes [np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1), np.int64(1)];  most common pair overlaps (value x pairs): -0.3 x4725, +0.9 x2150, +0.8 x265
+    G2 embedding rank 2 (top six 54, 39.2, 0.161, 0.158, 0.157, 0.157);  persistence max |O_first - O_second| = 0.009
+    G3 correlation dimension [0.459, 1.614]: 0.23
+  J = 0.3, eps_w = 0.05
+    G1 groups (O > 0.9): 6, sizes [np.int64(41), np.int64(41), np.int64(35), np.int64(1), np.int64(1), np.int64(1)];  most common pair overlaps (value x pairs): -0.3 x4785, +1.0 x2235, +0.8 x82, +0.7 x35, -0.2 x2, -0.1 x1
+    G2 embedding rank 2 (top six 53.7, 48.1, 0.659, 0.246, 0.191, 0.0429);  persistence max |O_first - O_second| = 0.460
+    G3 correlation dimension [0.288, 1.625]: 0.17
+
+====================================================================================================
+ROUTE 13  the full 2x2 matrix (quaternion form), J = 0.1, eps_w = 0.05
+====================================================================================================
+  13a nothing pinned (S^3, isotropic)  [native case; expected rank 1]
+    G1 groups (O > 0.9): 2, sizes [np.int64(65), np.int64(55)];  most common pair overlaps (value x pairs): -1.0 x3575, +1.0 x3565
+    G2 embedding rank 1 (top six 114, 0.0457, 0.0455, 0.0453, 0.0453, 0.045);  persistence max |O_first - O_second| = 0.002
+    G3 correlation dimension [0.288, 1.979]: 0.16
+  13b traceless, |x_k| pinned at unequal values (stated anisotropic potential)  [predicted rank 3]
+    G1 groups (O > 0.9): 44, sizes [np.int64(13), np.int64(11), np.int64(11), np.int64(10), np.int64(8), np.int64(8), np.int64(5), np.int64(5), np.int64(4), np.int64(4)];  most common pair overlaps (value x pairs): -0.0 x814, +0.3 x513, -0.3 x495, -0.4 x492, +0.4 x475, +0.1 x442
+    G2 embedding rank 5 (top six 40.2, 33.8, 24.3, 9.34, 3.24, 1.85);  persistence max |O_first - O_second| = 0.941
+    G3 correlation dimension [1.128, 1.653]: 2.93
+  13c all four pinned (stated anisotropic potential)  [predicted rank 4]
+    G1 groups (O > 0.9): 9, sizes [np.int64(18), np.int64(18), np.int64(16), np.int64(16), np.int64(14), np.int64(13), np.int64(12), np.int64(12), np.int64(1)];  most common pair overlaps (value x pairs): +0.0 x1740, -0.4 x905, +0.4 x900, -1.0 x896, +0.6 x880, -0.6 x878
+    G2 embedding rank 3 (top six 60.8, 34.8, 22.7, 0.321, 0.0141, 0.013);  persistence max |O_first - O_second| = 0.403
+    G3 correlation dimension [1.091, 1.788]: 1.98
+
+====================================================================================================
+VERDICT route 12: FAIL   ranks [1, 2, 2], persistence [0.008, 0.009, 0.46]
+VERDICT route 13: 13a rank 1 (native) | 13b rank 5 (predicted 3; TIED if 3) | 13c rank 3 (predicted 4)

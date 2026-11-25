@@ -1,0 +1,17 @@
+D3 routes 20 and 21.  Prereg: preregs/D3_routes20_21_prereg.md
+
+====================================================================================================
+ROUTE 21  frames with vector rates and grown links
+====================================================================================================
+calibration for a corner-sized set (N = 40): segment 0.77, disk 1.51, ball 1.94
+
+seed 0: floor run (R = 0): corners [42, 42, 21, 15]; largest-corner floor 0.0388
+   R = 0.01: G1 corners [44, 42, 19, 15], global rank 3; largest corner (44 clocks): signal rank 0, signal-subspace dimension nan; rate explains offsets R^2 = 0.87, 0.71, 0.58
+   R = 0.02: G1 corners [51, 48, 21], global rank 2; largest corner (51 clocks): signal rank 0, signal-subspace dimension nan; rate explains offsets R^2 = 0.98, 0.98, 0.98
+
+seed 1: floor run (R = 0): corners [43, 37, 36]; largest-corner floor 0.0385
+   R = 0.01: G1 corners [38, 36, 33, 13], global rank 3; largest corner (38 clocks): signal rank 0, signal-subspace dimension nan; rate explains offsets R^2 = 0.91, 0.92, 0.53
+   R = 0.02: G1 corners [36, 36, 35, 13], global rank 3; largest corner (36 clocks): signal rank 0, signal-subspace dimension nan; rate explains offsets R^2 = 0.99, 0.99, 0.99
+
+VERDICT route 21: SKELETON
+[exit 0]

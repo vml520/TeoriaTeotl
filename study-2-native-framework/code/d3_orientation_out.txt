@@ -1,0 +1,43 @@
+D3 route 2 -- the clock's orientation as a second difference.  Prereg: preregs/D3_route2_prereg.md
+
+====================================================================================================
+ARM (a): orientation FREE (dynamical)
+====================================================================================================
+  J = 0.03, sigma = 0.05:  phase sync |mean e^(ia)| = 0.102
+    G1 orientation: time-averaged |<n_i>| median 0.039 (fraction > 0.5: 0.00); population alignment |mean n| = 0.086  -> does NOT persist as a difference
+    distances: min 2.318  median 5.137  max 8.031
+    G2 triangle: violations beyond 5 sigma 0 (worst -0.4)   G3 twins: beyond 5 sigma 0 (worst 3.8)
+    G4 MDS eigenvalues above 5%: 30 (top five 416, 189, 99.9, 77.6, 49.8);  correlation dimension on [4.34, 5.65]: 4.23
+  J = 0.06, sigma = 0.05:  phase sync |mean e^(ia)| = 0.133
+    G1 orientation: time-averaged |<n_i>| median 0.033 (fraction > 0.5: 0.00); population alignment |mean n| = 0.095  -> does NOT persist as a difference
+    distances: min 1.611  median 3.892  max 5.240
+    G2 triangle: violations beyond 5 sigma 0 (worst -6.8)   G3 twins: beyond 5 sigma 0 (worst 3.5)
+    G4 MDS eigenvalues above 5%: 8 (top five 297, 128, 59.9, 44.8, 25.8);  correlation dimension on [3.17, 4.44]: 3.32
+  J = 0.03, sigma = 0.1:  phase sync |mean e^(ia)| = 0.097
+    G1 orientation: time-averaged |<n_i>| median 0.021 (fraction > 0.5: 0.00); population alignment |mean n| = 0.084  -> does NOT persist as a difference
+    distances: min 3.271  median 5.286  max 9.486
+    G2 triangle: violations beyond 5 sigma 0 (worst +0.0)   G3 twins: beyond 5 sigma 0 (worst 3.1)
+    G4 MDS eigenvalues above 5%: 52 (top five 339, 135, 89.4, 77.4, 72.7);  correlation dimension on [4.70, 5.81]: 5.17
+
+====================================================================================================
+ARM (b): orientation PINNED (an intrinsic difference, given)
+====================================================================================================
+  J = 0.03, sigma = 0.05:  phase sync |mean e^(ia)| = 0.103
+    distances: min 1.482  median 5.689  max 16.752
+    G2 triangle: violations beyond 5 sigma 439 (worst +12.7)   G3 twins: beyond 5 sigma 0 (worst 4.4)
+    G4 MDS eigenvalues above 5%: 33 (top five 738, 631, 492, 391, 249);  correlation dimension on [4.79, 6.83]: 3.09
+  J = 0.06, sigma = 0.05:  phase sync |mean e^(ia)| = 0.134
+    distances: min 0.797  median 4.484  max 15.435
+    G2 triangle: violations beyond 5 sigma 5822 (worst +42.5)   G3 twins: beyond 5 sigma 0 (worst 3.7)
+    G4 MDS eigenvalues above 5%: 23 (top five 543, 472, 364, 285, 175);  correlation dimension on [3.62, 5.50]: 2.68
+  J = 0.03, sigma = 0.1:  phase sync |mean e^(ia)| = 0.097
+    distances: min 2.731  median 5.718  max 17.108
+    G2 triangle: violations beyond 5 sigma 72 (worst +11.2)   G3 twins: beyond 5 sigma 0 (worst 3.6)
+    G4 MDS eigenvalues above 5%: 43 (top five 619, 523, 409, 336, 197);  correlation dimension on [4.89, 6.77]: 3.32
+
+====================================================================================================
+VERDICT: FAIL
+  G1 orientation persists as a difference (arm a), per setting: [False, False, False]
+  G2 metric (all runs): False   G3 lemma (all runs): True
+  G4 three at all settings -- arm (a): False   arm (b): False
+orientation exit 0

@@ -1,0 +1,64 @@
+D2 route 2 -- one stencil, two readings.  Prereg: preregs/D2_route2_prereg.md
+
+================================================================================================
+G1  settling rates of the weight reading (kernel of the settling form), every k   [check]
+================================================================================================
+  k=0.5 below : E_w = 0.494932923   2 asinh(k/2) = 0.494932923   rel err 3.4e-16   registered 0.494933
+  k=1.0 below : E_w = 0.962423650   2 asinh(k/2) = 0.962423650   rel err 0.0e+00   registered 0.962424
+  k=1.9 below : E_w = 1.691145394   2 asinh(k/2) = 1.691145394   rel err 0.0e+00   registered 1.691145
+  k=2.5 beyond: E_w = 2.095186025   2 asinh(k/2) = 2.095186025   rel err 4.2e-16   registered 2.095186
+  k=3.0 beyond: E_w = 2.389526435   2 asinh(k/2) = 2.389526435   rel err 5.6e-16   registered 2.389526
+  k=4.0 beyond: E_w = 2.887270950   2 asinh(k/2) = 2.887270950   rel err 9.2e-16   registered 2.887271
+  G1: PASS
+
+================================================================================================
+G2  settling's signatures from the jitter   [check]
+================================================================================================
+  (a) smoothing: E_w rises monotonically over k = 0.2 .. 6 (both sides of the edge): True
+  (b) information loss, k = 1.0 (below the edge): two histories held at x0 = +-3.0 at tick 0;
+      the gap between their means closes at 0.9626 +- 0.0001 per tick (ticks 1-8); E_w = 0.9624; pull +2.18  ok
+  (b) information loss, k = 3.0 (beyond the edge): two histories held at x0 = +-3.0 at tick 0;
+      the gap between their means closes at 2.3897 +- 0.0001 per tick (ticks 1-3); E_w = 2.3895; pull +1.08  ok
+  G2: PASS
+
+================================================================================================
+G3  the readings agree below the edge through P2'   [identity]
+================================================================================================
+  k=0.5: P2'(E_w) = 0.505360510284   moving 2 asin(k/2) = 0.505360510284   |diff| 1.1e-16
+  k=1.0: P2'(E_w) = 1.047197551197   moving 2 asin(k/2) = 1.047197551197   |diff| 0.0e+00
+  k=1.9: P2'(E_w) = 2.506471795007   moving 2 asin(k/2) = 2.506471795007   |diff| 0.0e+00
+  G3: PASS  (could not have come out otherwise)
+
+================================================================================================
+G4  do the readings agree beyond the edge?   [DECIDES]
+================================================================================================
+  weight reading: stationary variance of a mode beyond the edge
+    k=2.5: kernel 0.124939   formula 1/(2k sqrt(1+k^2/4)) = 0.124939
+    k=3.0: kernel 0.092450   formula 1/(2k sqrt(1+k^2/4)) = 0.092450
+    k=4.0: kernel 0.055902   formula 1/(2k sqrt(1+k^2/4)) = 0.055902
+    k=3, sampled from S alone (heat-bath, 1500000 draws): 0.092356 +- 0.000107  -> present
+  moving reading: per-tick factors at k=3 are -0.145898 and -6.854102; a solution bounded both ways has
+    both amplitudes zero (route 1, G4) -> variance 0
+  three dimensions, fluctuation at a point from modes beyond the edge:
+    weight reading, cutoff K =   10: 0.3733        moving reading: 0
+    weight reading, cutoff K =  100: 4.9238        moving reading: 0
+    weight reading, cutoff K = 1000: 50.5174        moving reading: 0
+  => the readings DISAGREE beyond the edge; nothing in the weight reading removes those modes.
+
+  P3 ('only what turns is present') -- consistency with what is established:
+    D1 G1/G3 harmonic mode Omega = 0.5: settling rate 0.4949 <= 1.7627 -> turns, kept
+    D1 G1/G3 harmonic mode Omega = 1.0: settling rate 0.9624 <= 1.7627 -> turns, kept
+    D1 G1/G3 harmonic mode Omega = 1.9: settling rate 1.6911 <= 1.7627 -> turns, kept
+    D1 G2 clock I =  0.5: modes |l| <= 1 turn; measured l = 1..3 -> l > 1 absent under P3 (their rates stay true of the weight reading)
+    D1 G2 clock I =  2.0: modes |l| <= 2 turn; measured l = 1..3 -> l > 2 absent under P3 (their rates stay true of the weight reading)
+    D1 G2 clock I =  8.0: modes |l| <= 5 turn; measured l = 1..3 -> all kept
+    D1 G2 clock I = 32.0: modes |l| <= 10 turn; measured l = 1..3 -> all kept
+    D1's conclusions (steps; the rotor's l^2/2I at large I; squares for gapped modes) hold on the turning modes
+    S1/S2: thresholds at E tau0 ~ 1e-11 .. 1e-9 -> k << 2/l0 -> unaffected; S3: low energy -> unaffected
+    with P3, the weight reading's 3D point fluctuation is finite: 0.0420 (modes k <= 2 only)
+
+================================================================================================
+VERDICT: REDUCED   G1 yes  G2 yes  G3 yes  G4 (agree) no  P3 consistent yes
+  Settling and moving are one stencil read two ways, linked by P2', PROVIDED P3: only what turns is present.
+  D2 is reduced to two posits (P2', P3). The published heat-flow settling principle is replaced by the
+  weight reading (rates ~ |k|, not k^2) -- V. Luna's decision.

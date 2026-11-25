@@ -1,0 +1,2 @@
+seed 101: clusters (>= 3 clocks): 13; twin pairs placed in DIFFERENT clusters: 0 of 20; twin pairs with a link difference > 5 sigma that keeps its sign in all 20 batches: 0
+seed 202: clusters (>= 3 clocks): 18; twin pairs placed in DIFFERENT clusters: 0 of 20; twin pairs with a link difference > 5 sigma that keeps its sign in all 20 batches: 0

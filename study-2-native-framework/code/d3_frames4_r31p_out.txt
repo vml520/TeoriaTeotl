@@ -1,0 +1,15 @@
+D3 route 31p.  Prereg: preregs/D3_routes31_32_prereg.md
+
+ROUTE 31 clock p: no selector; d = 5; synchronised start; common turning 0.2 about (sin b, 0, cos b)
+
+   beta =    0: set wander 0.000, measured wander 0.003; floor 0.0058 (one cloud yes); mean overlap 0.967; explained 0.981; k = 6
+      rate-driven eigenvalues 1.31, 0.945, 0.533, 0.266, 0.228, 0.0122; e_(d+1) = 2.10 x floor; rho = 0.0185
+   beta =   15: set wander 0.034, measured wander 0.005; floor 0.0058 (one cloud yes); mean overlap 0.967; explained 0.981; k = 6
+      rate-driven eigenvalues 1.31, 0.95, 0.527, 0.264, 0.228, 0.0143; e_(d+1) = 2.46 x floor; rho = 0.0217
+   beta =   45: set wander 0.293, measured wander 0.004; floor 0.0058 (one cloud yes); mean overlap 0.967; explained 0.980; k = 6
+      rate-driven eigenvalues 1.32, 0.97, 0.513, 0.26, 0.227, 0.013; e_(d+1) = 2.24 x floor; rho = 0.0198
+   beta =   90: set wander 1.000, measured wander 0.004; floor 0.0058 (one cloud yes); mean overlap 0.966; explained 0.982; k = 5
+      rate-driven eigenvalues 1.3, 1, 0.518, 0.276, 0.225, 0.0126; e_(d+1) = 2.17 x floor; rho = 0.0190
+
+RESULT clock p: rho non-decreasing in beta: NO; rho(90)/rho(0) = 1.0; k(90) = 5 (d + 1 = 6) -> REFUTES the confirmation clause
+[exit 0]

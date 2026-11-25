@@ -1,0 +1,21 @@
+D3 route 26m.  Prereg: preregs/D3_routes25_27_prereg.md
+
+calibration (uniform balls, N = 120): 1D 0.84, 2D 1.44, 3D 1.97, 4D 2.45, 5D 2.84, 6D 3.23
+
+ J = 0.1, R = 0.05, sigma = 0.02
+   reproduces route 24 (floor 0.0058 vs 0.0058, top 1.08 vs 1.08): yes
+   moving: floor 0.0058 (control one cloud: yes); mean overlap 0.964; mean state: u-axis path 61.3 rad, alignment 0.999; v-axis path 564.0 rad, alignment 0.588
+      signal rank 9 (top 1.08, 0.989, 0.855, 0.289, 0.225, 0.212, 0.022, 0.0138)
+      rates explain 0.982 of the signal; rate-driven eigenvalues 1.07, 0.984, 0.853, 0.288, 0.224, 0.211, 1.98e-16, -7.75e-20 -> k = 6; nonlinear residual directions 3
+      old measure: correlation dimension 2.63 (nearest calibrated 4D)
+      -> rate-driven dimension 6
+ J = 0.1, R = 0.05, sigma = 0.05
+   reproduces route 24 (floor 0.0365 vs 0.0365, top 1.27 vs 1.27): yes
+   moving: floor 0.0365 (control one cloud: yes); mean overlap 0.938; mean state: u-axis path 157.3 rad, alignment 0.991; v-axis path 168.0 rad, alignment 0.958
+      signal rank 6 (top 1.27, 1.13, 0.444, 0.28, 0.235, 0.1, 0.0432, 0.0406)
+      rates explain 0.985 of the signal; rate-driven eigenvalues 1.25, 1.1, 0.443, 0.278, 0.233, 0.0994 -> k = 6; nonlinear residual directions 0
+      old measure: correlation dimension 2.35 (nearest calibrated 4D)
+      -> rate-driven dimension 6
+   ==> route 26 moving: 6  (per setting [6, 6])
+
+[exit 0]

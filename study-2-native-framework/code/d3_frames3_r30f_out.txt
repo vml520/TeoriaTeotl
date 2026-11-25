@@ -1,0 +1,14 @@
+D3 route 30f.  Prereg: preregs/D3_routes28_30_prereg.md
+
+ROUTE 30 subject f: frame with an independent spin, still; vacuum dimension d = 3; rho = e_(d+1) / mean(e_1..e_d)
+
+   floor sigma = 0.01: 0.00187 (one cloud: yes)
+   floor sigma = 0.02: 0.00750 (one cloud: yes)
+   R = 0.03, sigma = 0.01: mean overlap 0.994; rate-driven eigenvalues 0.267, 0.117, 0.0999, 0.00412; e_(d+1) = 0.00412 = 2.20 x floor; rho = 0.0255
+   R = 0.06, sigma = 0.01: mean overlap 0.981; rate-driven eigenvalues 1.12, 0.482, 0.402, 0.00377; e_(d+1) = 0.00377 = 2.01 x floor; rho = 0.0056
+   R = 0.06, sigma = 0.02: mean overlap 0.976; rate-driven eigenvalues 1.13, 0.491, 0.41, 0.0162; e_(d+1) = 0.0162 = 2.16 x floor; rho = 0.0240
+
+   in R: FIRST ORDER (growth 0.22)
+   in sigma: JITTER-DRIVEN (growth 4.25)
+VERDICT route 30 subject f: linear theory SURVIVES
+[exit 0]

@@ -1,0 +1,9 @@
+D3 route 36r.  Prereg: preregs/D3_route36_prereg.md
+
+G3  random start at f = 0.359, R = 0.02 (means removed), common precession 0.2 about z
+
+   sigma = 0.02: floor 0.0074 (one cloud yes); mean overlap 0.981; explained 1.000; wander 0.001; k = 3; rate-driven eigenvalues 1.4, 0.0905, 0.0815, 0.00934; e_4 = 1.26 x floor
+   sigma = 0.05: floor 0.0467 (one cloud yes); mean overlap 0.949; explained 0.999; wander 0.006; k = 3; rate-driven eigenvalues 1.23, 0.12, 0.104, 0.0575; e_4 = 1.23 x floor
+
+RESULT G3: k = 3, locked and still, at both sigma
+[exit 0]

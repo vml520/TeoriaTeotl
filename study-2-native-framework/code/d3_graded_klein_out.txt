@@ -1,0 +1,41 @@
+D3 routes 15 and 16.  Prereg: preregs/D3_routes15_16_prereg.md
+
+====================================================================================================
+ROUTE 15  graded depth from graded relations (partial sync just above the threshold; kappa = 0 are controls)
+====================================================================================================
+  K = 0.07, kappa = 0.0
+    G1 locking strength a: range 0.911 .. 0.989, std 0.009, distinct levels at 0.005: 10;  depth Phi range 0.000 .. 0.000
+    rank 2 (top six 51, 4.21, 0.164, 0.143, 0.122, 0.095); correlation dimension [0.349, 0.959]: 1.04; persistence 0.033
+  K = 0.07, kappa = 0.5
+    G1 locking strength a: range 0.990 .. 0.991, std 0.000, distinct levels at 0.005: 1;  depth Phi range 0.495 .. 0.495
+    rank 1 (top six 8.53, 0.104, 0.0244, 0.0243, 0.0241, 0.024); correlation dimension [0.220, 0.405]: 1.64; persistence 0.009
+  K = 0.1, kappa = 0.0
+    G1 locking strength a: range 0.992 .. 0.993, std 0.000, distinct levels at 0.005: 2;  depth Phi range 0.000 .. 0.000
+    rank 1 (top six 19.8, 0.434, 0.0182, 0.018, 0.0179, 0.0178); correlation dimension [0.229, 0.585]: 1.10; persistence 0.010
+  K = 0.1, kappa = 0.5
+    G1 locking strength a: range 0.993 .. 0.993, std 0.000, distinct levels at 0.005: 1;  depth Phi range 0.497 .. 0.497
+    rank 1 (top six 5.19, 0.0378, 0.0164, 0.0163, 0.0162, 0.0162); correlation dimension [0.180, 0.325]: 1.70; persistence 0.005
+
+  G3 does gravity add anything?  (rank, correlation dimension) with kappa = 0.5 vs kappa = 0:
+    K = 0.07: kappa 0 -> (2, np.float64(1.03948131120703))   kappa 0.5 -> (1, np.float64(1.6412417918770326))
+    K = 0.1: kappa 0 -> (1, np.float64(1.1007517964235423))   kappa 0.5 -> (1, np.float64(1.6960791662864778))
+
+====================================================================================================
+ROUTE 16  is the Klein tetrahedron stable once reached?  (started at the four Klein frames: put in by hand)
+====================================================================================================
+  arm (i) links start at the state, J = 0.1, eps_w = 0.05
+    G1 groups (>= 10 clocks): first half [], second half []
+    rank 4 (top six 41.7, 40.2, 9, 2.91, 1.33, 0.567); correlation dimension [0.955, 1.607]: 0.74; persistence 0.723
+  arm (i) links start at the state, J = 0.3, eps_w = 0.05
+    G1 groups (>= 10 clocks): first half [np.int64(30), np.int64(30), np.int64(30), np.int64(30)], second half [np.int64(30), np.int64(30), np.int64(30), np.int64(30)]
+    rank 3 (top six 38.2, 38.2, 38.2, 0.0475, 0.0474, 0.0473); correlation dimension [1.623, 1.623]: 10503.04; persistence 0.001
+  arm (ii) links start at 0, J = 0.1, eps_w = 0.05
+    G1 groups (>= 10 clocks): first half [], second half []
+    rank 3 (top six 45.5, 41.9, 5.27, 1.35, 1.25, 0.368); correlation dimension [0.789, 1.609]: 0.41; persistence 0.432
+  arm (ii) links start at 0, J = 0.3, eps_w = 0.05
+    G1 groups (>= 10 clocks): first half [np.int64(30), np.int64(30), np.int64(30), np.int64(30)], second half [np.int64(30), np.int64(30), np.int64(30), np.int64(30)]
+    rank 3 (top six 38.2, 38.2, 38.2, 0.0475, 0.0475, 0.0473); correlation dimension [1.623, 1.623]: 9745.12; persistence 0.001
+
+====================================================================================================
+VERDICT route 15: CONTINUUM   (K=0.07,kappa=0.0): rank 2, cd 1.04, pers 0.033  (K=0.07,kappa=0.5): rank 1, cd 1.64, pers 0.009  (K=0.1,kappa=0.0): rank 1, cd 1.10, pers 0.010  (K=0.1,kappa=0.5): rank 1, cd 1.70, pers 0.005
+VERDICT route 16: UNSTABLE   per setting: [False, True, False, True]

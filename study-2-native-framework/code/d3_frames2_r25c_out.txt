@@ -1,0 +1,33 @@
+D3 route 25c.  Prereg: preregs/D3_routes25_27_prereg.md
+
+calibration (uniform balls, N = 120): 1D 0.85, 2D 1.46, 3D 1.97, 4D 2.48, 5D 2.80, 6D 3.22
+
+ARM c  CONTROL with a known answer: frames
+ J = 0.1, R = 0.05, sigma = 0.02
+   still: floor 0.0075 (control one cloud: yes); mean overlap 0.985; mean frame: path 56.9 rad
+      signal rank 3 (top 0.374, 0.318, 0.274, 0.00769, 0.00763, 0.00759, 0.00757, 0.00755)
+      rates explain 1.000 of the signal; rate-driven eigenvalues 0.374, 0.318, 0.274 -> k = 3; nonlinear residual directions 0
+      old measure: correlation dimension 1.97 (nearest calibrated 3D)
+      -> rate-driven dimension 3
+   moving: floor 0.0075 (control one cloud: yes); mean overlap 0.987; mean frame: path 1345.6 rad
+      signal rank 3 (top 0.354, 0.229, 0.195, 0.00765, 0.00757, 0.00755, 0.00752, 0.00751)
+      rates explain 1.000 of the signal; rate-driven eigenvalues 0.354, 0.229, 0.195 -> k = 3; nonlinear residual directions 0
+      old measure: correlation dimension 1.92 (nearest calibrated 3D)
+      -> rate-driven dimension 3
+ J = 0.1, R = 0.05, sigma = 0.05
+   still: floor 0.0474 (control one cloud: yes); mean overlap 0.948; mean frame: path 149.3 rad
+      signal rank 3 (top 0.418, 0.362, 0.317, 0.0481, 0.0477, 0.0476, 0.0475, 0.0474)
+      rates explain 1.000 of the signal; rate-driven eigenvalues 0.417, 0.362, 0.317 -> k = 3; nonlinear residual directions 0
+      old measure: correlation dimension 1.96 (nearest calibrated 3D)
+      -> rate-driven dimension 3
+   moving: floor 0.0474 (control one cloud: yes); mean overlap 0.950; mean frame: path 1315.8 rad
+      signal rank 3 (top 0.371, 0.287, 0.23, 0.0478, 0.0476, 0.0474, 0.0473, 0.0473)
+      rates explain 0.999 of the signal; rate-driven eigenvalues 0.371, 0.287, 0.23 -> k = 3; nonlinear residual directions 0
+      old measure: correlation dimension 1.94 (nearest calibrated 3D)
+      -> rate-driven dimension 3
+   ==> arm c still: 3  (per setting [3, 3])
+
+   ==> arm c moving: 3  (per setting [3, 3])
+
+CONTROL: PASSES (3 and 3)
+[exit 0]

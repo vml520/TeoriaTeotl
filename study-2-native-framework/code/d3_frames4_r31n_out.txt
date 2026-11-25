@@ -1,0 +1,15 @@
+D3 route 31n.  Prereg: preregs/D3_routes31_32_prereg.md
+
+ROUTE 31 clock n: native rigid body; d = 3; synchronised start; common turning 0.2 about (sin b, 0, cos b)
+
+   beta =    0: set wander 0.000, measured wander 0.998; floor 0.0076 (one cloud yes); mean overlap 0.988; explained 1.000; k = 3
+      rate-driven eigenvalues 0.33, 0.149, 0.145; e_(d+1) = 1.00 x floor; rho = 0.0367
+   beta =   15: set wander 0.034, measured wander 0.999; floor 0.0076 (one cloud yes); mean overlap 0.988; explained 1.000; k = 3
+      rate-driven eigenvalues 0.342, 0.145, 0.143; e_(d+1) = 1.01 x floor; rho = 0.0363
+   beta =   45: set wander 0.293, measured wander 0.998; floor 0.0075 (one cloud yes); mean overlap 0.988; explained 1.000; k = 3
+      rate-driven eigenvalues 0.344, 0.147, 0.14; e_(d+1) = 1.01 x floor; rho = 0.0363
+   beta =   90: set wander 1.000, measured wander 0.997; floor 0.0076 (one cloud yes); mean overlap 0.988; explained 1.000; k = 3
+      rate-driven eigenvalues 0.299, 0.166, 0.142; e_(d+1) = 1.01 x floor; rho = 0.0377
+
+RESULT clock n: k = 3 and e_4 <= 2 x floor at every beta: YES; k = 4 at some beta: no
+[exit 0]

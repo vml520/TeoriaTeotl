@@ -1,0 +1,32 @@
+D3 route 6 -- relations grown from history.  Prereg: preregs/D3_routes456_prereg.md
+
+====================================================================================================
+Setting eps_w = 0.001  (K = 0.1, sigma = 0.05, N = 120, 20 twin pairs; links start equal at 1)
+====================================================================================================
+  G1 relations: spread of links over pairs 0.181 (> 0.1: True); links range -0.339 .. 0.932
+     twins' link rows differ beyond 5 sigma in 0 comparisons (worst 4.0) -> relations follow the labels
+  G2 points: 14 clusters, sizes [27, 12, 9, 8, 6, 5, 5, 5]; drifting 22
+  G3 triangle beyond 5 sigma: 0 (worst +2.6)
+  G4 MDS above 5%: 39 (top five 612, 296, 160, 112, 93.6);  correlation dimension on [4.92, 6.42]: 4.25
+
+====================================================================================================
+Setting eps_w = 0.01  (K = 0.1, sigma = 0.05, N = 120, 20 twin pairs; links start equal at 1)
+====================================================================================================
+  G1 relations: spread of links over pairs 0.042 (> 0.1: False); links range -0.471 .. 0.902
+     twins' link rows differ beyond 5 sigma in 4 comparisons (worst 6.2) -> relations go BEYOND the labels
+  G2 points: 13 clusters, sizes [27, 21, 13, 8, 7, 6, 6, 5]; drifting 9
+  G3 triangle beyond 5 sigma: 0 (worst +1.8)
+  G4 MDS above 5%: 42 (top five 544, 271, 158, 103, 92.2);  correlation dimension on [4.75, 6.27]: 4.06
+
+====================================================================================================
+Setting eps_w = 0.05  (K = 0.1, sigma = 0.05, N = 120, 20 twin pairs; links start equal at 1)
+====================================================================================================
+  G1 relations: spread of links over pairs 0.019 (> 0.1: False); links range -0.252 .. 0.260
+     twins' link rows differ beyond 5 sigma in 0 comparisons (worst 3.9) -> relations follow the labels
+  G2 points: 13 clusters, sizes [23, 22, 14, 8, 8, 8, 7, 6]; drifting 3
+  G3 triangle beyond 5 sigma: 0 (worst +0.8)
+  G4 MDS above 5%: 46 (top five 466, 229, 148, 107, 89.6);  correlation dimension on [4.66, 6.08]: 4.18
+
+====================================================================================================
+VERDICT: FAIL   relations differentiated (some setting): False   three at all settings: False
+[d3_relational exit 0]

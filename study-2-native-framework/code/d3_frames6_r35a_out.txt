@@ -1,0 +1,15 @@
+D3 route 35a.  Prereg: preregs/D3_route35_prereg.md
+
+G0 harness: overlap vs Re Tr(Psi_i^+ Psi_j)/Tr(Psi^+ Psi): max error 7.77e-16; force vs finite differences: max relative error 2.72e-10 -> PASSES
+
+35a  the native rigid body under A3A's own coupling
+
+   seed 4901, sigma 0.02, still: floor 0.0076 (one cloud yes); mean overlap 0.985; explained 0.998; wander 0.015; k = 3; rate-driven eigenvalues 0.543, 0.408, 0.0714; e_4 = 1.16 x floor -> 3, clean
+   seed 4901, sigma 0.02, moving: floor 0.0076 (one cloud yes); mean overlap 0.986; explained 0.999; wander 0.999; k = 3; rate-driven eigenvalues 0.514, 0.215, 0.156; e_4 = 1.12 x floor -> 3, clean
+   seed 4902, sigma 0.02, still: floor 0.0076 (one cloud yes); mean overlap 0.985; explained 0.999; wander 0.037; k = 3; rate-driven eigenvalues 0.482, 0.411, 0.0803; e_4 = 1.14 x floor -> 3, clean
+   seed 4902, sigma 0.02, moving: floor 0.0076 (one cloud yes); mean overlap 0.986; explained 0.999; wander 0.997; k = 3; rate-driven eigenvalues 0.466, 0.183, 0.157; e_4 = 1.10 x floor -> 3, clean
+   seed 4903, sigma 0.05, still: floor 0.0474 (one cloud yes); mean overlap 0.948; explained 0.999; wander 0.942; k = 3; rate-driven eigenvalues 0.438, 0.426, 0.281; e_4 = 1.02 x floor -> 3, clean
+   seed 4903, sigma 0.05, moving: floor 0.0475 (one cloud yes); mean overlap 0.949; explained 0.999; wander 0.996; k = 3; rate-driven eigenvalues 0.57, 0.209, 0.199; e_4 = 1.01 x floor -> 3, clean
+
+RESULT 35a: 6 of 6 runs lock; 6 give a clean 3 -> SURVIVES
+[exit 0]

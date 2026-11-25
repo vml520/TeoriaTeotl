@@ -1,0 +1,53 @@
+S1 under bridge P2 -- thresholds.  Prereg: preregs/S1_P2_thresholds_prereg.md
+E0 = h/tau0 = 3.060318e+28 eV;  a = pi^2/(3 E0^2) = 3.512735e-57 eV^-2;  eta = -a MPL^2 = -0.523599  (-pi/6 = -0.523599)
+
+================================================================================================
+C1  control: Saveliev et al. negative-eta bounds for a nucleus present at E (same code, their eta, MPL)
+================================================================================================
+  nucleus channel      x* |  eta_min at 1e20    paper  ratio | eta_min at 10^19.6  summary  ratio
+      4He       n  0.5972 |        -6.76e-05   -7e-05   0.97 |          -2.69e-03   -3e-03   0.90
+      16O       p  0.6461 |        -1.86e-03   -2e-03   0.93 |          -7.39e-02   -7e-02   1.06
+     56Fe       n  0.6607 |        -2.60e-02   -3e-02   0.87 |          -1.03e+00   -1e+00   1.03
+  C1: PASS (each 1e20 eV bound within a factor 1.5; the 10^19.6 column is printed only)
+
+================================================================================================
+C2  control: Lorentz-invariant photopion threshold, eps * E = [(m_p + m_pi)^2 - m_p^2]/4
+================================================================================================
+  eps*E = 6.787727e+16 eV^2   analytic 6.787727e+16   rel err 3.5e-16   (pion fraction 0.1258, m_pi/(m_p+m_pi) = 0.1258)
+  for a typical microwave photon (2.7 kT = 6.34e-04 eV): E_th = 1.07e+20 eV -- the GZK cut
+  C2: PASS
+
+================================================================================================
+N   P2's ceiling for each nucleus (spontaneous single-nucleon emission), beside P2-prime's
+================================================================================================
+  nucleus   A channel      x* |  P2 ceiling (eV)  registered | P2-prime ceiling P2/P2-prime
+      4He   4       n  0.5972 |        1.066e+19     1.1e+19 |        1.209e+19        0.88
+      12C  12       p  0.6395 |        2.082e+19             |        3.628e+19        0.57
+      14N  14       p  0.6429 |        2.267e+19             |        4.233e+19        0.54
+      16O  16       p  0.6461 |        2.440e+19     2.5e+19 |        4.837e+19        0.50
+     28Si  28       p  0.6549 |        3.293e+19             |        8.465e+19        0.39
+     56Fe  56       n  0.6607 |        4.719e+19     4.9e+19 |        1.693e+20        0.28
+  P2: every nucleus up to iron breaks up below 1e20 eV; P2-prime: iron carries up to 1.7e20 eV.
+  (Imported assumption, as in Saveliev et al.: above threshold the break-up is fast. Rate not computed.)
+
+================================================================================================
+P   protons under P2: smallest head-on photon energy that can make a pion, vs proton energy
+================================================================================================
+      E (eV)  eps_min (eV)  eps/kT_cmb  pion fraction
+     1.0e+17     6.788e-01      2890.1         0.1258
+     1.0e+18     6.817e-02       290.2         0.1254
+     3.0e+18     2.973e-02       126.6         0.1014
+     1.0e+19     6.912e-02       294.3         0.0133
+     4.0e+19     2.770e-01      1179.5         0.0008
+     1.0e+20     6.928e-01      2949.6         0.0001
+     1.0e+21     6.928e+00     29498.1         0.0000
+  smallest over all E: eps = 2.962e-02 eV = 126 kT at E = 3.16e+18 eV  (registered: ~0.03 eV, ~130 kT, near 3e18 eV)
+  a microwave photon that energetic is suppressed by about exp(-126).
+  => under P2, photopion production on the microwave background never opens: no GZK cut for protons.
+
+================================================================================================
+Sensitivities (from D9; every P2 ceiling moves together)
+================================================================================================
+  kappa in G = kappa l0 c^4/E0, from 1/2pi to 2pi: ceilings x 0.63 .. 1.58
+  fermion first-order stencil (a x 4): ceilings x 0.707
+  compositeness s <= 1 (a x s): ceilings x s^(-1/4)

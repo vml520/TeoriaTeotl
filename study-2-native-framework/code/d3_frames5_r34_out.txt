@@ -1,0 +1,24 @@
+D3 route 34.  Prereg: preregs/D3_routes33_34_prereg.md
+
+ROUTE 34: the native rigid body (flat disk, I = 1:1:2) at a finer step; m sub-steps of the free-top turning per tick
+
+G1  stability without jitter: synchronised start + 1e-3 tilt per frame, L = |L| z, 5,000 ticks
+   m =  1, |L| = 0.2: largest tilt of the mean axis from L 1.57080 rad -> GROWS
+   m =  4, |L| = 0.2: largest tilt of the mean axis from L 1.54598 rad -> GROWS
+   m = 16, |L| = 0.2: largest tilt of the mean axis from L 0.00377 rad -> STAYS
+   m =  1, |L| = 0.05: largest tilt of the mean axis from L 0.00376 rad -> STAYS
+
+G2  wander under jitter (sigma = 0.02): synchronised start, L = |L| z, 20,000 ticks
+   m =  1, |L| = 0.2: axis wander 0.9698
+   m =  4, |L| = 0.2: axis wander 0.9313
+   m = 16, |L| = 0.2: axis wander 0.7818
+   m =  1, |L| = 0.05: axis wander 0.8613
+   m =  1, |L| = 0.02: axis wander 0.2996
+
+   -> AN INSTABILITY OF THE MOTION ITSELF
+
+G3  the count at m = 16: route 32a's configuration (N = 120, R = 0.05, sigma = 0.02, seed 4501)
+   still: floor 0.0075 (one cloud yes); explained 0.999; wander 0.032; k = 3; rate-driven eigenvalues 0.302, 0.238, 0.111; e_4 = 1.01 x floor -> 3, clean
+   moving: floor 0.0076 (one cloud yes); explained 1.000; wander 0.939; k = 3; rate-driven eigenvalues 0.298, 0.17, 0.147; e_4 = 1.01 x floor -> 3, clean
+   -> THE THREE HOLDS AT THE FINEST STEP
+[exit 0]

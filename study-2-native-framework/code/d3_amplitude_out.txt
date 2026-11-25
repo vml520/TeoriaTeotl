@@ -1,0 +1,37 @@
+D3 route 4 -- resonance from the field's nonlinear potential.  Prereg: preregs/D3_routes456_prereg.md
+
+====================================================================================================
+G1  control: amplitude held at 1 (lam -> infinity), two clocks vs this update's phase-difference chain
+====================================================================================================
+  simulated 0.98482 +- 0.00009   chain 0.98504   pull -2.42   (route 3's phase-model value 0.98465)   PASS
+
+====================================================================================================
+Setting lam = 0.05, K = 0.3, sigma = 0.05   (amplitude soft)
+====================================================================================================
+  mean amplitude 0.096
+  G2 resonance: pairs locked at p:q != 1:1 above 10 sigma: 0  (1:1: 6076) of 7140
+  distances: min 3.138 median 3.577 max 4.856
+  G3 triangle beyond 5 sigma: 0 (worst -10.6)   G4 twins ((1,1) coherence) beyond 5 sigma: 0 (worst 4.4)
+  G5 MDS above 5%: 106 (top five 38.6, 15, 14.1, 13.9, 13.7);  correlation dimension on [3.43, 3.76]: 11.18
+
+====================================================================================================
+Setting lam = 0.5, K = 0.3, sigma = 0.05   (amplitude stiff)
+====================================================================================================
+  mean amplitude 0.637
+  G2 resonance: pairs locked at p:q != 1:1 above 10 sigma: 0  (1:1: 7130) of 7140
+  distances: min 0.132 median 2.744 max 4.770
+  G3 triangle beyond 5 sigma: 6 (worst +6.1)   G4 twins ((1,1) coherence) beyond 5 sigma: 0 (worst 3.6)
+  G5 MDS above 5%: 11 (top five 127, 76.8, 57, 41.1, 30.4);  correlation dimension on [1.95, 3.30]: 2.15
+
+====================================================================================================
+Setting lam = 0.05, K = 0.1, sigma = 0.05   (amplitude soft)
+====================================================================================================
+  mean amplitude 0.196
+  G2 resonance: pairs locked at p:q != 1:1 above 10 sigma: 0  (1:1: 69) of 7140
+  distances: min 3.345 median 4.735 max 5.845
+  G3 triangle beyond 5 sigma: 0 (worst -3.2)   G4 twins ((1,1) coherence) beyond 5 sigma: 0 (worst 4.3)
+  G5 MDS above 5%: 60 (top five 170, 125, 59.8, 41.3, 29.8);  correlation dimension on [4.24, 5.07]: 6.01
+
+====================================================================================================
+VERDICT: FAIL   G1 True   resonance present: False   three at all settings: False
+[d3_amplitude exit 0]

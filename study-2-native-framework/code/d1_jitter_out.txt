@@ -1,0 +1,104 @@
+D1 route 1 -- a turning that jitters at each tick.  Prereg: preregs/D1_prereg.md
+units tau0 = 1, EPS = 1.0 (one radian of turning), seed 20261122
+
+====================================================================================================
+G1  control (known answer): settling rate of a harmonic mode vs 2 arcsinh(Omega/2)   [check]
+====================================================================================================
+   Omega    kernel rate   2 arcsinh(W/2)    rel err   2 arcsin(W/2) [P2-prime]   |K-K^T|
+    0.50    0.494932923      0.494932923    3.4e-16                0.505360510   0.0e+00
+    1.00    0.962423650      0.962423650    0.0e+00                1.047197551   0.0e+00
+    1.90    1.691145394      1.691145394    0.0e+00                2.506471795   0.0e+00
+  registered: 0.494933 (0.5), 0.962424 (1.0); P2-prime 0.505361, 1.047198
+  G1: PASS (rel err <= 1e-10 at all three)
+
+====================================================================================================
+G2  steps: rates of the simulated free-clock jitter vs -ln[I_l(I)/I_0(I)]   [check]
+====================================================================================================
+  R1 (no gate registered; printed): the clock kernel exp(-S/EPS) is symmetric and positive
+    I =  0.5: |K - K^T| = 0.0e+00, min/max eigenvalue = -2.844e-16
+    I =  2.0: |K - K^T| = 0.0e+00, min/max eigenvalue = -2.133e-16
+    I =  8.0: |K - K^T| = 0.0e+00, min/max eigenvalue = -2.783e-16
+
+  forward walk, von Mises steps of concentration I/EPS; 20 batches, jackknife errors;
+  fit window: ticks n >= 1 with C_l(n) > 10 sigma.  I = 32 is an addition for the classical limit.
+
+      I  l         N    window   E measured        +-  E predicted   pull  EPS l^2/2I
+    0.5  1  40000000    1-4        1.417113  0.000366     1.416755   0.98    1.000000
+    0.5  2  40000000    1-1        3.508715  0.003510     3.506506   0.63    4.000000
+    0.5  3  40000000    1-1        5.966857  0.051267     5.996592  -0.58    9.000000
+        (42 s)
+    2.0  1   4000000    1-15       0.360263  0.000210     0.359859   1.92    0.250000
+    2.0  2   4000000    1-4        1.196770  0.001291     1.196582   0.15    1.000000
+    2.0  3   4000000    1-2        2.371238  0.005301     2.371678  -0.08    2.250000
+        (53 s)
+    8.0  1   2000000    1-79       0.067050  0.000062     0.066957   1.51    0.062500
+    8.0  2   2000000    1-20       0.266190  0.000177     0.266324  -0.76    0.250000
+    8.0  3   2000000    1-8        0.593335  0.000482     0.593954  -1.28    0.562500
+        (76 s)
+   32.0  1   1000000    1-311      0.015881  0.000024     0.015876   0.18    0.015625
+   32.0  2   1000000    1-78       0.063530  0.000071     0.063489   0.58    0.062500
+   32.0  3   1000000    1-34       0.143011  0.000124     0.142787   1.80    0.140625
+        (125 s)
+
+  classical limit: E_1 * I/EPS should approach 1/2 (spacing EPS/2I -> 0 as EPS -> 0)
+    I =   0.5: measured 0.7086 +- 0.0002   predicted 0.7084   |m - 1/2| = 0.2086
+    I =   2.0: measured 0.7205 +- 0.0004   predicted 0.7197   |m - 1/2| = 0.2205
+    I =   8.0: measured 0.5364 +- 0.0005   predicted 0.5357   |m - 1/2| = 0.0364
+    I =  32.0: measured 0.5082 +- 0.0008   predicted 0.5080   |m - 1/2| = 0.0082
+    operationalised at run time: |E_1 I - 1/2| falls monotonically over I = 2, 8, 32 -> True
+    (closed form only) I =   128: E_1 * I = 0.50197
+    (closed form only) I =   512: E_1 * I = 0.50049
+  G2: PASS (all registered |pull| <= 3, and the approach to 1/2)
+
+====================================================================================================
+G3  squares: displacement at a middle tick of simulated histories vs psi0^2 and psi0   [check]
+====================================================================================================
+  Omega = 0.5: tau_int = 2.38 sweeps, thinned every 24 -> 630000 samples (10000 independent chains, L = 64)
+    sample variance 0.969545 +- 0.001727   | psi0^2: 0.970143 (closed form 0.970143)   | psi0: 1.940285
+    KS vs psi0^2: p = 0.143    KS vs psi0: p = 0.0e+00    -> PASS
+        (242 s)
+  Omega = 1.0: tau_int = 0.90 sweeps, thinned every 9 -> 1670000 samples (10000 independent chains, L = 64)
+    sample variance 0.447157 +- 0.000489   | psi0^2: 0.447214 (closed form 0.447214)   | psi0: 0.894427
+    KS vs psi0^2: p = 0.588    KS vs psi0: p = 0.0e+00    -> PASS
+        (384 s)
+  G3: PASS
+
+====================================================================================================
+G4  audit: is any quantum rule used before it is obtained?   [DECIDES]
+====================================================================================================
+  sampler clock_walk            : forbidden identifiers none; complex numbers False; draws from S_clock -> clean
+  sampler heatbath_middle_tick  : forbidden identifiers none; complex numbers False; draws from S_mode -> clean
+  inputs, gate by gate:
+    G1  S_mode -> kernel exp(-S/EPS) on a grid; its top two eigenvalues (comparison column = the gate's
+        own subject: a known closed form); no sampler.
+    G2  S_clock -> von Mises concentration read from S; random steps; cos(l * displacement) averaged.
+        Bessel ratios appear only as the prediction column.
+    G3  S_mode -> Gaussian conditionals read from S at three points; random draws; the displacement
+        at tick L/2 recorded.  psi0 (from diagonalisation) appears only inside the KS comparison.
+    No wavefunction, operator spectrum, squared amplitude or second time enters any sampler.
+    The heat-bath's sweep index counts sampler iterations; it is not a time in the model. G3 measures
+    a property of P1's weights over a stretch of ticks, which does not depend on the sampler.
+    Note for R3: the square arises at a tick weighted from BOTH sides of the stretch. A forward-only
+    weighting, read at its latest tick, gives psi0 -- G3's control column, which measurement rejects.
+    The bridge (P2 or P2') is not used by G1-G4.
+  G4 (automated part): PASS  -- the full read of this file is recorded with the results
+
+====================================================================================================
+G5  the two bridges, side by side (printed; measurement decides between them)
+====================================================================================================
+   w_k tau0 |  P2: rad/tick   v_g/c |  P2-prime: rad/tick   v_g/c
+       0.10 |      0.099958  0.9988 |            0.100042  1.0013
+       0.50 |      0.494933  0.9701 |            0.505361  1.0328
+       1.00 |      0.962424  0.8944 |            1.047198  1.1547
+       1.50 |      1.386294  0.8000 |            1.696124  1.5119
+       1.90 |      1.691145  0.7250 |            2.506472  3.2026
+       2.00 |      1.762747  0.7071 |            3.141593     inf
+       2.50 |      2.095186  0.6247 |        no real rate       -
+  P2 : slower than light at high energy, a real rate at every k.
+  P2': faster than light, the ceiling pi per tick at w_k tau0 = 2, no real rate beyond k = 2/l0.
+
+====================================================================================================
+VERDICT: PASS   G1 PASS  G2 PASS  G3 PASS  G4 PASS
+  D1 by route 1 is REDUCED TO TWO POSITS: P1 (the jitter) and a bridge (P2 or P2', both in play).
+  R1, R2 and R3 (one tick, slowest mode) obtained from P1; R4 enters through the bridge. Not 'derived'.
+  (384 s)

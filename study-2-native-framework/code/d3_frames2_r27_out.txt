@@ -1,0 +1,26 @@
+D3 route 27.  Prereg: preregs/D3_routes25_27_prereg.md
+
+G1  stability: from an exact 60/60 double flip + 1e-3 perturbation, no jitter, 20,000 ticks
+   f = 0.4: mutual overlap +1.0000 (2f-1 = -0.20); within groups 1.0000, 1.0000; flipped fraction 0.000, consistency 1.000 -> LEFT
+   f = 0.6: mutual overlap +0.2000 (2f-1 = +0.20); within groups 1.0000, 1.0000; flipped fraction 0.500, consistency 1.000 -> STAYED
+   f = 0.75: mutual overlap +0.5000 (2f-1 = +0.50); within groups 1.0000, 1.0000; flipped fraction 0.500, consistency 1.000 -> STAYED
+   f = 0.9: mutual overlap +0.8000 (2f-1 = +0.80); within groups 1.0000, 1.0000; flipped fraction 0.500, consistency 1.000 -> STAYED
+   G1 matches the algebra
+
+G2  persistence under jitter, f = 0.75, 60,000 ticks (end values averaged over the last 20,000)
+   sigma = 0.02: double-flip start: flipped fraction 0.500, consistency 0.999, mean overlap 0.744, escape tick None; one-cloud control mean overlap 0.994 -> HELD
+   sigma = 0.05: double-flip start: flipped fraction 0.500, consistency 0.991, mean overlap 0.712, escape tick None; one-cloud control mean overlap 0.961 -> HELD
+   sigma = 0.1: double-flip start: flipped fraction 0.481, consistency 0.955, mean overlap 0.580, escape tick None; one-cloud control mean overlap 0.832 -> HELD
+   sigma = 0.2: double-flip start: flipped fraction 0.463, consistency 0.135, mean overlap 0.021, escape tick None; one-cloud control mean overlap 0.023 -> MELTED
+   G2 held at sigma <= 0.1
+
+G3  how often history falls in: 8 random starts per f, sigma = 0.02, 40,000 ticks
+   f = 0.3: one cloud 8, double flip 0, other 0
+   f = 0.5: one cloud 8, double flip 0, other 0
+   f = 0.6: one cloud 1, double flip 7, other 0
+   f = 0.75: one cloud 0, double flip 8, other 0
+   f = 0.9: one cloud 0, double flip 8, other 0
+   G3 no double flips at f <= 1/2
+
+VERDICT route 27: TRAP CONFIRMED
+[exit 0]

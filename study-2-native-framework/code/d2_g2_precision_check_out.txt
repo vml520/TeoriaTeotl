@@ -1,0 +1,9 @@
+n = 1.. 5, 41 modes beyond the edge (k <= 6), 60 digits:
+   (a) decay rate rises monotonically with k: True;  max |E_meas - acosh(k^2/2 - 1)| = 1.6e-48
+   (b) a difference falls as e^(-2En): max rel dev = 1.6e-47
+n = 1..40, 41 modes beyond the edge (k <= 6), 60 digits:
+   (a) decay rate rises monotonically with k: True;  max |E_meas - acosh(k^2/2 - 1)| = 1.6e-48
+   (b) a difference falls as e^(-2En): max rel dev = 8.8e+119
+=> over the registered 5 ticks the decaying branch carries all three signatures exactly. Over 40 ticks even
+   60 digits lose it: a deviation of 1e-60 grows as e^(2En). The settling branch of the one law is UNSTABLE;
+   it persists only if it is chosen again at every tick (a continual forward selection, i.e. an arrow).

@@ -1,0 +1,35 @@
+D3 routes 18 and 19.  Prereg: preregs/D3_routes17_19_prereg.md
+
+====================================================================================================
+ROUTE 18  the tetrahedron's basin: twelve random starts at J = 0.3 (frames, grown links from 0)
+====================================================================================================
+  seed  0: corners (groups >= 10 clocks) 3, sizes [48, 38, 34]; rank 2
+  seed  1: corners (groups >= 10 clocks) 4, sizes [47, 33, 24, 16]; rank 3
+  seed  2: corners (groups >= 10 clocks) 4, sizes [35, 30, 30, 25]; rank 3
+  seed  3: corners (groups >= 10 clocks) 3, sizes [55, 36, 29]; rank 2
+  seed  4: corners (groups >= 10 clocks) 3, sizes [62, 47, 11]; rank 2
+  seed  5: corners (groups >= 10 clocks) 3, sizes [41, 40, 39]; rank 2
+  seed  6: corners (groups >= 10 clocks) 4, sizes [47, 33, 20, 20]; rank 3
+  seed  7: corners (groups >= 10 clocks) 3, sizes [55, 35, 21]; rank 3
+  seed  8: corners (groups >= 10 clocks) 4, sizes [33, 32, 30, 25]; rank 3
+  seed  9: corners (groups >= 10 clocks) 4, sizes [45, 37, 22, 16]; rank 3
+  seed 10: corners (groups >= 10 clocks) 4, sizes [42, 29, 25, 24]; rank 3
+  seed 11: corners (groups >= 10 clocks) 3, sizes [52, 35, 33]; rank 2
+  => runs reaching 2 / 3 / 4 corners: 0 / 6 / 6 of 12
+
+====================================================================================================
+ROUTE 19  stacked one-dimensional sheets: f = 0.75 clock with spread phase rates (Vic's question)
+====================================================================================================
+  rate spread +-0.01:
+    G1/G2 group (phase sign -1, orientation sign -1):   6 clocks; within-group offset spread 0.0337 rad; corr(rate, offset) +0.271
+    G1/G2 group (phase sign -1, orientation sign +1):  55 clocks; within-group offset spread 0.0659 rad; corr(rate, offset) +0.998
+    G1/G2 group (phase sign +1, orientation sign -1):   7 clocks; within-group offset spread 0.5654 rad; corr(rate, offset) -0.726
+    G1/G2 group (phase sign +1, orientation sign +1):  52 clocks; within-group offset spread 0.0767 rad; corr(rate, offset) +0.963
+    G3 rank 2 (top six 102, 5.53, 2.07, 1.12, 0.846, 0.564); correlation dimension [0.324, 1.974]: 0.44; persistence 1.432  ->  FAIL
+  rate spread +-0.02:
+    G1/G2 group (phase sign -1, orientation sign -1):   4 clocks; within-group offset spread 0.0533 rad; corr(rate, offset) +0.974
+    G1/G2 group (phase sign -1, orientation sign +1):  53 clocks; within-group offset spread 0.1592 rad; corr(rate, offset) +1.000
+    G1/G2 group (phase sign +1, orientation sign +1):  62 clocks; within-group offset spread 0.1411 rad; corr(rate, offset) +0.999
+    G3 rank 1 (top six 106, 2.5, 2.13, 1.17, 0.865, 0.518); correlation dimension [0.366, 1.967]: 0.33; persistence 1.264  ->  FAIL
+
+[d3_basin_stack exit 0]

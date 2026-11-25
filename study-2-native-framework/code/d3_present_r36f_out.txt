@@ -1,0 +1,12 @@
+D3 route 36f.  Prereg: preregs/D3_route36_prereg.md
+
+G0  A3R's direction weight f = 1 - |Tr Psi|^2 / (2 Tr Psi^+ Psi) across the couplings
+
+   control (lam, mu4) = (0.20, 0.30): f = 0.3594 (must be 0.359 +- 0.002) -> PASSES
+
+   mu4 = 0.15: lam 0.0: f = -0.0000, lam 0.1: f = 0.0000, lam 0.2: f = 0.4346, lam 0.3: f = 0.4429
+   mu4 = 0.30: lam 0.0: f = 0.0000, lam 0.1: f = -0.0000, lam 0.2: f = 0.3594, lam 0.3: f = 0.3830
+   mu4 = 0.45: lam 0.0: f = 0.0000, lam 0.1: f = -0.0000, lam 0.2: f = 0.0000, lam 0.3: f = 0.3166
+
+RESULT G0: f ranges -0.0000 - 0.4429; f < 1/2 everywhere scanned: YES
+[exit 0]

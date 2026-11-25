@@ -1,0 +1,26 @@
+D3 route 8 -- the amplitude window.  Prereg: preregs/D3_routes789_prereg.md
+
+====================================================================================================
+lam = 0.3, K = 0.3 (lam/K = 1.00), sigma = 0.05, rates 0.2 .. 1.2 rad/tick
+====================================================================================================
+  G0 survival: mean amplitude 0.276 (median clock 0.272) -> AMPLITUDE DEATH
+  G1 resonance: p:q != 1:1 above 10 sigma: 0 (1:1: 7140) of 7140
+  G2 polarity-aware distance: MDS above 5% 119 (top five 6.59, 5.66, 4.37, 3.24, 2.92); correlation dimension [1.382, 1.422]: 35.81;  anti-step share of locked pairs 0.0%
+
+====================================================================================================
+lam = 0.1, K = 0.1 (lam/K = 1.00), sigma = 0.05, rates 0.2 .. 1.2 rad/tick
+====================================================================================================
+  G0 survival: mean amplitude 0.334 (median clock 0.334) -> AMPLITUDE DEATH
+  G1 resonance: p:q != 1:1 above 10 sigma: 0 (1:1: 486) of 7140
+  G2 polarity-aware distance: MDS above 5% 119 (top five 1.8, 1.68, 1.59, 1.49, 1.36); correlation dimension [1.412, 1.414]: 679.77;  anti-step share of locked pairs 0.0%
+
+====================================================================================================
+lam = 0.2, K = 0.3 (lam/K = 0.67), sigma = 0.05, rates 0.2 .. 1.2 rad/tick
+====================================================================================================
+  G0 survival: mean amplitude 0.145 (median clock 0.145) -> AMPLITUDE DEATH
+  G1 resonance: p:q != 1:1 above 10 sigma: 0 (1:1: 7099) of 7140
+  G2 polarity-aware distance: MDS above 5% 119 (top five 3.48, 2.64, 1.55, 1.21, 1.07); correlation dimension [1.379, 1.412]: 43.28;  anti-step share of locked pairs 0.0%
+
+====================================================================================================
+VERDICT route 8: FAIL   survival [np.False_, np.False_, np.False_]   resonance pairs [0, 0, 0]
+[d3_window exit 0]

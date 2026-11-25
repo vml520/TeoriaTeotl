@@ -1,0 +1,11 @@
+kappa = 0.3:
+   group (phase sign -1, orientation sign -1):  35 clocks; depth 0.1277 +- 0.0002; phase-offset spread within group 1.4572 rad; corr(depth, offset) = +0.070
+   group (phase sign -1, orientation sign +1):  43 clocks; depth 0.1020 +- 0.0000; phase-offset spread within group 0.9465 rad; corr(depth, offset) = +0.000
+   group (phase sign +1, orientation sign +1):  42 clocks; depth 0.1388 +- 0.0000; phase-offset spread within group 0.0018 rad; corr(depth, offset) = -0.103
+   depth differs between groups by up to 0.0367
+kappa = 0.0:
+   group (phase sign -1, orientation sign -1):  15 clocks; depth 0.0000 +- 0.0000; phase-offset spread within group 1.5655 rad; corr(depth, offset) = +nan
+   group (phase sign -1, orientation sign +1):  50 clocks; depth 0.0000 +- 0.0000; phase-offset spread within group 1.8840 rad; corr(depth, offset) = +nan
+   group (phase sign +1, orientation sign -1):   8 clocks; depth 0.0000 +- 0.0000; phase-offset spread within group 0.0030 rad; corr(depth, offset) = +nan
+   group (phase sign +1, orientation sign +1):  47 clocks; depth 0.0000 +- 0.0000; phase-offset spread within group 0.0016 rad; corr(depth, offset) = +nan
+   depth differs between groups by up to 0.0000

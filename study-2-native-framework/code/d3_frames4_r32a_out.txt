@@ -1,0 +1,23 @@
+D3 route 32a.  Prereg: preregs/D3_routes31_32_prereg.md
+
+ROUTE 32 part a: the native rigid body (flat disk, I = 1:1:2), random start
+
+   32a still: N = 120, R = 0.05, sigma = 0.02, seed 4501: floor 0.0075 (one cloud yes); mean overlap 0.988; explained 0.999; wander 0.033
+      k = 3; rate-driven eigenvalues 0.303, 0.238, 0.111; e_4 = 1.01 x floor -> 3, clean
+   32a moving: N = 120, R = 0.05, sigma = 0.02, seed 4501: floor 0.0076 (one cloud yes); mean overlap 0.988; explained 1.000; wander 0.997
+      k = 3; rate-driven eigenvalues 0.301, 0.165, 0.143; e_4 = 1.01 x floor -> 3, clean
+   32a still: N = 120, R = 0.05, sigma = 0.02, seed 4502: floor 0.0075 (one cloud yes); mean overlap 0.988; explained 0.999; wander 0.040
+      k = 3; rate-driven eigenvalues 0.292, 0.229, 0.113; e_4 = 1.01 x floor -> 3, clean
+   32a moving: N = 120, R = 0.05, sigma = 0.02, seed 4502: floor 0.0076 (one cloud yes); mean overlap 0.988; explained 1.000; wander 0.998
+      k = 3; rate-driven eigenvalues 0.277, 0.177, 0.133; e_4 = 1.01 x floor -> 3, clean
+   32a still: N = 120, R = 0.05, sigma = 0.02, seed 4503: floor 0.0075 (one cloud yes); mean overlap 0.988; explained 0.999; wander 0.027
+      k = 3; rate-driven eigenvalues 0.312, 0.263, 0.113; e_4 = 1.02 x floor -> 3, clean
+   32a moving: N = 120, R = 0.05, sigma = 0.02, seed 4503: floor 0.0076 (one cloud yes); mean overlap 0.988; explained 1.000; wander 0.998
+      k = 3; rate-driven eigenvalues 0.289, 0.186, 0.157; e_4 = 1.01 x floor -> 3, clean
+   32a still: N = 120, R = 0.05, sigma = 0.02, seed 4504: floor 0.0075 (one cloud yes); mean overlap 0.988; explained 0.999; wander 0.021
+      k = 3; rate-driven eigenvalues 0.309, 0.26, 0.115; e_4 = 1.01 x floor -> 3, clean
+   32a moving: N = 120, R = 0.05, sigma = 0.02, seed 4504: floor 0.0076 (one cloud yes); mean overlap 0.988; explained 1.000; wander 0.999
+      k = 3; rate-driven eigenvalues 0.331, 0.184, 0.139; e_4 = 1.01 x floor -> 3, clean
+
+RESULT part a: 8 of 8 runs lock; of those, 8 give a clean 3
+[exit 0]

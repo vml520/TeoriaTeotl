@@ -1,0 +1,35 @@
+D3 route 35c.  Prereg: preregs/D3_route35_prereg.md
+
+G0 harness: overlap vs Re Tr(Psi_i^+ Psi_j)/Tr(Psi^+ Psi): max error 7.77e-16; force vs finite differences: max relative error 2.72e-10 -> PASSES
+
+35c  the skeleton (route 18) under A3A's own coupling: 12 random starts, grown links from 0
+
+   seed  0: corners 2 (sizes [61, 59]); rank 1
+      corner overlaps: +0.98 -0.98 | -0.98 +0.98
+   seed  1: corners 2 (sizes [67, 53]); rank 1
+      corner overlaps: +0.98 -0.98 | -0.98 +0.98
+   seed  2: corners 2 (sizes [63, 57]); rank 1
+      corner overlaps: +0.98 -0.98 | -0.98 +0.98
+   seed  3: corners 2 (sizes [61, 59]); rank 1
+      corner overlaps: +0.98 -0.98 | -0.98 +0.98
+   seed  4: corners 2 (sizes [71, 49]); rank 1
+      corner overlaps: +0.98 -0.98 | -0.98 +0.98
+   seed  5: corners 2 (sizes [74, 46]); rank 1
+      corner overlaps: +0.98 -0.98 | -0.98 +0.98
+   seed  6: corners 2 (sizes [61, 59]); rank 1
+      corner overlaps: +0.98 -0.98 | -0.98 +0.98
+   seed  7: corners 2 (sizes [65, 55]); rank 1
+      corner overlaps: +0.98 -0.98 | -0.98 +0.98
+   seed  8: corners 2 (sizes [63, 57]); rank 1
+      corner overlaps: +0.98 -0.98 | -0.98 +0.98
+   seed  9: corners 2 (sizes [62, 58]); rank 1
+      corner overlaps: +0.98 -0.98 | -0.98 +0.98
+   seed 10: corners 2 (sizes [62, 58]); rank 1
+      corner overlaps: +0.98 -0.98 | -0.98 +0.98
+   seed 11: corners 2 (sizes [60, 60]); rank 1
+      corner overlaps: +0.98 -0.98 | -0.98 +0.98
+
+   runs at each rank: rank 1: 12
+   runs with rank >= 3 AND at least four corners: 0
+RESULT 35c: best rank 1 -> SKELETON CHANGES (no run reaches rank 3 with four or more corners)
+[exit 0]

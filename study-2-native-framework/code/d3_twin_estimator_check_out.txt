@@ -1,0 +1,2 @@
+twin comparisons beyond 5 sigma: 8 (worst 6.7 sigma); of these, twins chose DIFFERENT (p,q): 8; at H < 10 sigma_H (noise floor): 8
+same twins with the (1,1) coherence alone (no max over p,q): worst 3.4 sigma

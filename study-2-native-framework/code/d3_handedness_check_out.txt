@@ -1,0 +1,2 @@
+seed 31: pairs with <O> near +1 / +0.5 / 0 / -0.5 / -1: 1905 / 1651 / 0 / 1660 / 1924 (of 7140);  groups by (phase sign, orientation sign) relative to clock 0: {(1, 1): 17, (-1, -1): 39, (-1, 1): 26, (1, -1): 38}
+seed 32: pairs with <O> near +1 / +0.5 / 0 / -0.5 / -1: 2389 / 1152 / 0 / 1152 / 2447 (of 7140);  groups by (phase sign, orientation sign) relative to clock 0: {(1, 1): 49, (-1, -1): 12, (-1, 1): 47, (1, -1): 12}

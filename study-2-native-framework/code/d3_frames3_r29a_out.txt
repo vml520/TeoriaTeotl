@@ -1,0 +1,32 @@
+D3 route 29a.  Prereg: preregs/D3_routes28_30_prereg.md
+
+calibration (uniform balls, N = 120): 1D 0.84, 2D 1.47, 3D 2.00, 4D 2.40, 5D 2.81, 6D 3.24
+
+ARM a  untwisted clock, f = 0.75, synchronised start, R = 0.02
+ J = 0.1, R = 0.02, sigma = 0.02
+   still: floor 0.0071 (control one cloud: yes); mean overlap 0.962; mean direction: path 22.9 rad, alignment 0.996
+      signal rank 6 (top 1.6, 1.12, 1.02, 0.0212, 0.0183, 0.0174, 0.0141, 0.00757)
+      rates explain 0.982 of the signal; rate-driven eigenvalues 1.6, 1.1, 1.01, 0.0166, -8.42e-17, -1.35e-16 -> k = 4; nonlinear residual directions 2
+      old measure: correlation dimension 1.93 (nearest calibrated 3D)
+      -> rate-driven dimension 4
+   moving: floor 0.0071 (control one cloud: yes); mean overlap 0.960; mean direction: path 74.9 rad, alignment 0.558
+      signal rank 7 (top 1.62, 0.919, 0.748, 0.67, 0.0215, 0.017, 0.0152, 0.0138)
+      rates explain 0.986 of the signal; rate-driven eigenvalues 1.62, 0.918, 0.748, 0.67, 2.4e-18, -2.91e-18, -4.82e-17 -> k = 4; nonlinear residual directions 3
+      old measure: correlation dimension 2.37 (nearest calibrated 4D)
+      -> rate-driven dimension 4
+ J = 0.1, R = 0.02, sigma = 0.05
+   still: floor 0.0451 (control one cloud: yes); mean overlap 0.926; mean direction: path 58.8 rad, alignment 0.962
+      signal rank 4 (top 1.68, 1.17, 1.03, 0.143, 0.06, 0.0578, 0.0531, 0.0472)
+      rates explain 0.993 of the signal; rate-driven eigenvalues 1.68, 1.16, 1.02, 0.142 -> k = 4; nonlinear residual directions 0
+      old measure: correlation dimension 2.00 (nearest calibrated 3D)
+      -> rate-driven dimension 4
+   moving: floor 0.0451 (control one cloud: yes); mean overlap 0.926; mean direction: path 65.0 rad, alignment 0.953
+      signal rank 4 (top 1.67, 1.2, 1.02, 0.162, 0.0605, 0.0601, 0.0552, 0.0472)
+      rates explain 0.994 of the signal; rate-driven eigenvalues 1.67, 1.18, 1.01, 0.161 -> k = 4; nonlinear residual directions 0
+      old measure: correlation dimension 2.03 (nearest calibrated 3D)
+      -> rate-driven dimension 4
+   ==> arm a still: 4  (per setting [4, 4]; linear theory predicts 3, rate-number rule 4)
+
+   ==> arm a moving: 4  (per setting [4, 4]; linear theory predicts 4, rate-number rule 4)
+
+[exit 0]

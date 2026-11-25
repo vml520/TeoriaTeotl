@@ -1,0 +1,2 @@
+seed 1: worst twin difference 3.7 sigma, where C/sigma_C = 4.5 and 8.3; comparisons with C within 3 sigma_C of zero: 9 of 2360
+seed 2: worst twin difference 4.1 sigma, where C/sigma_C = 11.0 and 5.5; comparisons with C within 3 sigma_C of zero: 5 of 2360

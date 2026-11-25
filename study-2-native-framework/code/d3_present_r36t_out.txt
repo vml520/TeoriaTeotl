@@ -1,0 +1,8 @@
+D3 route 36t.  Prereg: preregs/D3_route36_prereg.md
+
+G1  the trap at f = 0.359: 8 random starts, sigma = 0.02, 40,000 ticks (route 27's G3 classification)
+
+   one cloud 8, double flip 0, other 0
+
+RESULT G1: one cloud in 8 of 8 -> meets the >= 7 condition
+[exit 0]

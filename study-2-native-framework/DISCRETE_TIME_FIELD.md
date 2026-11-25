@@ -328,10 +328,10 @@ this picture falls short of other theories. It is the work the picture itself st
 own terms.
 
 **Gravity is a rate; the shape of its flow is not yet drawn from the turning.** Gravity, here, is not a
-force and not a curvature. It is the rate at which time dilates and space contracts toward a
-concentration of turning: clocks run slower further in, and the change in that slowing from place to
-place is what moves things. No curved geometry is needed for this. Space can be left flat, with
-everything carried along by an inward flow, and the paths that result are the same paths general
+force and not a curvature. It is the rate of dilation and contraction toward a concentration of
+turning: clocks run slower further in, and the change in that slowing from place to place is what moves
+things. The contraction is not a shrinking of lengths, and no curved geometry is needed for it. Space can
+be left flat, with everything carried along by an inward flow, and the paths that result are the same paths general
 relativity draws with its curved geometry. Mercury's orbit turns by 43 seconds of arc a century, and the flow, drawing the same
 paths, gives the same turning. What is still open is the shape and strength of the flow
 itself: for now it is taken from what we observe — the strength of gravity — rather than worked out from

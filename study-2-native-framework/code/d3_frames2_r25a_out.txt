@@ -1,0 +1,33 @@
+D3 route 25a.  Prereg: preregs/D3_routes25_27_prereg.md
+
+calibration (uniform balls, N = 120): 1D 0.85, 2D 1.46, 3D 1.97, 4D 2.48, 5D 2.80, 6D 3.22
+
+ARM a  untwisted clock, f = 0.75, synchronised start
+ J = 0.1, R = 0.05, sigma = 0.02
+   still: floor 0.0072 (control one cloud: yes); mean overlap 0.654; mean direction: path 59.1 rad, alignment 0.995
+      signal rank 35 (top 12.3, 8.66, 7.61, 3.17, 2.4, 1.7, 0.572, 0.559)
+      rates explain 0.623 of the signal; rate-driven eigenvalues 11.8, 7.3, 6.12, 0.148, 9.16e-16, 2.96e-16, 2.55e-16, 6.42e-17 -> k = 4; nonlinear residual directions 31
+      old measure: correlation dimension 1.93 (nearest calibrated 3D)
+      -> rate-driven dimension UNRESOLVED
+   moving: floor 0.0072 (control one cloud: yes); mean overlap 0.174; mean direction: path 971.8 rad, alignment 0.106
+      signal rank 119 (top 6.44, 5.18, 4.5, 4.12, 3.52, 3.15, 2.69, 2.39)
+      rates explain 0.137 of the signal; rate-driven eigenvalues 5.5, 3.52, 2.88, 1.66, 1.92e-15, 4.29e-16, 2.74e-16, 2.16e-16 -> k = 4; nonlinear residual directions 115
+      old measure: correlation dimension 13.16 (nearest calibrated 6D)
+      -> rate-driven dimension UNRESOLVED
+ J = 0.1, R = 0.05, sigma = 0.05
+   still: floor 0.0455 (control one cloud: yes); mean overlap 0.452; mean direction: path 159.2 rad, alignment 0.940
+      signal rank 91 (top 9.35, 7.48, 6.92, 5.11, 3.13, 2.74, 1.02, 0.88)
+      rates explain 0.321 of the signal; rate-driven eigenvalues 8.11, 6.06, 5.38, 0.896, 2.9e-15, 9.9e-16, 3.25e-16, 1.78e-16 -> k = 4; nonlinear residual directions 87
+      old measure: correlation dimension 3.44 (nearest calibrated 6D)
+      -> rate-driven dimension UNRESOLVED
+   moving: floor 0.0455 (control one cloud: yes); mean overlap 0.127; mean direction: path 1161.2 rad, alignment 0.101
+      signal rank 119 (top 4.55, 3.96, 3.57, 3.34, 2.88, 2.6, 2.23, 1.91)
+      rates explain 0.103 of the signal; rate-driven eigenvalues 3.71, 2.73, 2.47, 1.94, 1.15e-15, 7.58e-16, 3.3e-16, 2.95e-16 -> k = 4; nonlinear residual directions 115
+      old measure: correlation dimension 18.96 (nearest calibrated 6D)
+      -> rate-driven dimension UNRESOLVED
+   ==> arm a still: UNRESOLVED  (per setting [None, None])
+
+   ==> arm a moving: UNRESOLVED  (per setting [None, None])
+
+READING arm a: other (still UNRESOLVED, moving UNRESOLVED)
+[exit 0]

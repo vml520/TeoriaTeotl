@@ -1,0 +1,15 @@
+D3 route 32d.  Prereg: preregs/D3_routes31_32_prereg.md
+
+ROUTE 32 part d: the native rigid body (flat disk, I = 1:1:2), random start
+
+   32d still: N = 120, R = 0.05, sigma = 0.05, seed 4531: floor 0.0474 (one cloud yes); mean overlap 0.951; explained 0.999; wander 0.597
+      k = 3; rate-driven eigenvalues 0.299, 0.287, 0.246; e_4 = 1.01 x floor -> 3, clean
+   32d moving: N = 120, R = 0.05, sigma = 0.05, seed 4531: floor 0.0478 (one cloud yes); mean overlap 0.951; explained 0.999; wander 0.998
+      k = 3; rate-driven eigenvalues 0.383, 0.205, 0.184; e_4 = 1.00 x floor -> 3, clean
+   32d still: N = 120, R = 0.05, sigma = 0.05, seed 4532: floor 0.0474 (one cloud yes); mean overlap 0.951; explained 0.999; wander 0.287
+      k = 3; rate-driven eigenvalues 0.303, 0.267, 0.216; e_4 = 1.01 x floor -> 3, clean
+   32d moving: N = 120, R = 0.05, sigma = 0.05, seed 4532: floor 0.0476 (one cloud yes); mean overlap 0.951; explained 0.999; wander 0.996
+      k = 3; rate-driven eigenvalues 0.356, 0.2, 0.169; e_4 = 1.01 x floor -> 3, clean
+
+RESULT part d: 4 of 4 runs lock; of those, 4 give a clean 3
+[exit 0]
