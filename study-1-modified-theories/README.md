@@ -12,6 +12,15 @@
 > has since begun **Study II, a native framework** built from the theory's own primitives and judged
 > only against measurement — see the [root README](../README.md). Where the two conflict, Study II
 > governs. Scripts run from inside this folder (`cd study-1-modified-theories`).
+>
+> **Note from Study II (25 November 2026).** Study I ends with the field's target enlarged to U(2). Study II
+> has since fixed the term that selects the field's lowest-energy states (the selector, A3). With the present
+> selector, those states form a three-dimensional manifold, S¹ × S², **only when the coupling λ is above a
+> threshold that depends on μ⁴**. At λ = 0.20, μ⁴ = 0.30 the direction carries a share f = 0.359 of the
+> clock; at λ ≤ 0.1 the lowest-energy states are the circle alone. Study II finds that space's three
+> dimensions are the dimension of those states (its question D3, closed), so the three is a condition on
+> λ, which the framework does not yet fix. See Study II's
+> [open questions](../study-2-native-framework/OPEN_QUESTIONS.md), item A3.
 
 ---
 

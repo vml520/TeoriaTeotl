@@ -188,7 +188,8 @@ Each derivation mostly relies on the ones above it.
 |---|---|---|
 | D1 | The quantum rules | Both laws, reflection positivity and the integer count are all stated within them. Everything else is set up inside them. |
 | D2 | Settling and moving: one law | This is what the turning does. Everything below is either a solution of it or a process it drives. |
-| D3 | Space, from the syncing of clocks | Syncing is the dynamics at work. Everything spatial (the flow, the minimum length, wrapping, transverse polarization) is stated on space. |
+| D3 | Space, from the syncing of clocks *(closed 25 November 2026, tied to A3)* | Syncing is the dynamics at work. Everything spatial (the flow, the minimum length, wrapping, transverse polarization) is stated on space. |
+| A3 | The selector: where its vacuum is three-dimensional *(check, added 25 November 2026)* | D3's three is the vacuum's dimension, which the selector sets, so D3 rests on it. D6's wrapping and D8's field strength also depend on which vacuum the selector gives. |
 | D4 | Gravity's flow | Needs space and the law. Its source is any concentration of turning, not necessarily a lasting packet. |
 | D5 | Why the count is so large | The age in ticks and Λ depend on cosmic dynamics and on how the tick ties to gravity. |
 | D6 | What makes a packet last | Needs the law, space and the minimum length. |
@@ -587,6 +588,34 @@ rate, settles toward the others with D2's weight reading, and jitters.
   collapse onto one axis. Candidates are a vacuum with a frame rather than a direction, such as the SO(3)
   of the trace-penalising variant, or the full 2 × 2 matrix. Both are untested.
 - **Next path:** chosen now.
+
+### A3. The selector: for which couplings is its vacuum three-dimensional? *(check — added 25 November 2026)*
+
+**Question.** D3 closed on this answer: space's three dimensions are the vacuum's dimension, and the
+selector A3 cuts the field's five-dimensional vacuum to three. That holds only where the selector's vacuum
+*is* three-dimensional. The field's couplings are not fixed by the spec (λ is free). For which values of
+them does each form of the selector give a three-dimensional vacuum?
+
+**In hand.**
+- **The present form (A3R) at λ = 0.20, μ⁴ = 0.30.** The vacuum is S¹ × S², with three zero modes and a
+  direction weight f = 0.359 (`a3a_run.py`; route 36's G0 control).
+- **The present form at λ = 0.** The vacuum is the circle alone, with one zero mode. *(Working notes: the
+  present form's own study, a pre-committed count.)*
+- **Route 36's scan** (`d3_present.py`, G0). The direction part is absent (f = 0, Ψ ∝ 𝟙) at λ = 0 and 0.1
+  for μ⁴ = 0.15, 0.30 and 0.45, and at (λ, μ⁴) = (0.20, 0.45). Where it is present, f lies between 0.32 and
+  0.44.
+- **The frame variant (A3A) at λ = 0.20.** The vacuum is SO(3), with three zero modes (`a3a_run.py`). Other
+  couplings are not yet mapped.
+- **What follows.** The present form gives three only if λ lies above a threshold that depends on μ⁴, a
+  condition on a free coupling. Below that threshold, a still population would show the circle's single
+  dimension, by route 33's rule. *(That case has not been run.)*
+
+**Would settle it.**
+- For each selector, the vacuum's dimension, read as its zero-mode count, mapped over (λ, μ⁴), with the
+  known controls: no selector gives 5, and the present form at λ = 0 gives 1.
+- The boundary located.
+- If the three holds only inside a region, that region is what D3 asks of the couplings: a range, stated as
+  such, not a fitted value.
 
 ### D4. The shape and strength of gravity's flow *(derivation)*
 
