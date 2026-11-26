@@ -1,6 +1,6 @@
 {
   "title": "TeoriaTeotl: computational records for Teotl Field Theory",
-  "description": "<p>Runnable records of the Teotl Field Theory programme, in two studies.</p><p><strong>Study I</strong> (June&ndash;September 2026) modified existing theories by making time&rsquo;s phase a compact circle, and checked what came back: electromagnetism, gravity, the galactic acceleration scale, quantum-correlation results (CHSH closure, Born rule) and the particle sector. It is kept as a dated record and is no longer updated.</p><p><strong>Study II</strong> (October 2026 onward) builds a native framework from the theory&rsquo;s own primitives &mdash; time as the count of a field&rsquo;s turning, in discrete ticks &mdash; and judges it only against measurement. Its first piece is the essay <em>A discrete-time field: what it supplies, and what it does not</em>, with the scripts and pre-registrations behind each of its numbers, including a test against the composition of the highest-energy cosmic rays.</p><p>Every script is standalone, prints its own result, and states what it establishes. The records are not rewritten: where a printed reading was later corrected, a banner at the top of the file says so. The SPARC galaxy analysis in Study I is reproducible from public data with the code included.</p>",
+  "description": "<p>Runnable records of the Teotl Field Theory programme, in two studies.</p><p><strong>Study I</strong> (June&ndash;September 2026) modified existing theories by making time&rsquo;s phase a compact circle, and checked what came back: electromagnetism, gravity, the galactic acceleration scale, quantum-correlation results (CHSH closure, Born rule) and the particle sector. It is kept as a dated record and is no longer updated.</p><p><strong>Study II</strong> (October 2026 onward) builds a native framework from the theory&rsquo;s own primitives &mdash; time as the count of a field&rsquo;s turning, in discrete ticks &mdash; and judges it only against measurement. It holds the essay <em>A discrete-time field: what it supplies, and what it does not</em>, with the scripts and pre-registrations behind each of its numbers, including a test against the composition of the highest-energy cosmic rays; and a register of the framework&rsquo;s open questions, each taken by one pre-registered route at a time, with failures recorded.</p><p>Among its answers so far: space&rsquo;s three dimensions are drawn from how readily clocks fall into step, tied to the term that selects the field&rsquo;s lowest-energy states (with the present selector, only above a threshold in one of its couplings).</p><p>Every script is standalone, prints its own result, and states what it establishes. The records are not rewritten: where a printed reading was later corrected, a banner at the top of the file says so. The SPARC galaxy analysis in Study I is reproducible from public data with the code included.</p>",
   "notes": "Developed with AI assistance (concepts begun with ChatGPT o3; computations written with Claude Code). The scripts are demonstrations and consistency checks, not proofs; the empirical tests rest on published bounds and can be checked against the cited sources independently.",
   "upload_type": "software",
   "license": "MIT",
@@ -22,7 +22,9 @@
     "Nahua philosophy",
     "quantum foundations",
     "modified Newtonian dynamics",
-    "dark energy"
+    "dark energy",
+    "emergent space",
+    "synchronization"
   ],
   "access_right": "open"
 }

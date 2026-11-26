@@ -10,10 +10,15 @@ abstract: >-
   record and is no longer updated. Study II (October 2026 onward) builds a
   native framework from the theory's own primitives - time as the count of a
   field's turning, in discrete ticks - and judges it only against measurement.
-  Its first piece is the essay "A discrete-time field: what it supplies, and
-  what it does not", with the scripts and pre-registrations behind each of its
-  numbers, including a test against the composition of the highest-energy
-  cosmic rays. Every script is standalone and states what it establishes;
+  It holds the essay "A discrete-time field: what it supplies, and what it
+  does not", with the scripts and pre-registrations behind each of its numbers,
+  including a test against the composition of the highest-energy cosmic rays;
+  and a register of the framework's open questions, each taken by one
+  pre-registered route at a time, with failures recorded. Among its answers so
+  far: space's three dimensions are drawn from how readily clocks fall into
+  step, tied to the term that selects the field's lowest-energy states (with
+  the present selector, only above a threshold in one of its couplings).
+  Every script is standalone and states what it establishes;
   where a printed reading was later corrected, a banner at the top says so.
   Developed with AI assistance; the scripts are demonstrations and
   consistency checks, not proofs.
@@ -26,7 +31,7 @@ authors:
 repository-code: "https://github.com/vml520/TeoriaTeotl"
 license: MIT
 version: 2.0.0
-date-released: 2026-11-21
+date-released: 2026-11-25
 keywords:
   - discrete time
   - time in quantum mechanics
@@ -39,3 +44,5 @@ keywords:
   - quantum foundations
   - modified Newtonian dynamics
   - dark energy
+  - emergent space
+  - synchronization
