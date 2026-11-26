@@ -1,0 +1,7 @@
+The A3 check, post hoc upper edges, part analytic
+
+analytic cross-checks for A3A (b = 1, sigma_A = 0.25, m^2 = 1):
+   upper edge: the rank-1 state's energy drops below zero only if (1 - lam)^2 > 1/2, i.e. lam < 1 - 1/sqrt(2) = 0.2929
+   lower edge (where rank 1 overtakes equal singular values): lam = 0.0845  (measured 0.0852 +- 0.0008)
+   identity behind the tidy energies: V_eq(lam) = 2 V_1(2 lam) exactly; e.g. min V_eq(0.05) = -1.208064, 2 min V_1(0.10) = -1.208064
+[exit 0]

@@ -1,0 +1,18 @@
+The A3 check, part R30.  Prereg: preregs/A3_prereg.md
+
+MAP  selector A3R, mu4 = 0.3
+
+   lam 0.00: V_min -3.694605; zero modes 1; shape circle; singular values 1.60081, 1.60081; |Tr| 3.20e+00; |det| 2.56e+00; f 0.0000
+   lam 0.05: V_min -2.518961; zero modes 1; shape circle; singular values 1.51103, 1.51103; |Tr| 3.02e+00; |det| 2.28e+00; f 0.0000
+   lam 0.10: V_min -1.600000; zero modes 1; shape circle; singular values 1.41421, 1.41421; |Tr| 2.83e+00; |det| 2.00e+00; f -0.0000
+   lam 0.15: V_min -0.909635; zero modes 1; shape circle; singular values 1.30797, 1.30797; |Tr| 2.62e+00; |det| 1.71e+00; f 0.0000
+   lam 0.20: V_min -0.547880; zero modes 3; shape S1 x S2; singular values 1.37503, 0.19735; |Tr| 1.57e+00; |det| 2.71e-01; f 0.3594
+   lam 0.25: V_min -0.377349; zero modes 3; shape S1 x S2; singular values 1.31714, 0.16805; |Tr| 1.49e+00; |det| 2.21e-01; f 0.3745
+   lam 0.30: V_min -0.236132; zero modes 3; shape S1 x S2; singular values 1.25459, 0.14892; |Tr| 1.40e+00; |det| 1.87e-01; f 0.3830
+   lam 0.40: V_min -0.032932; zero modes 3; shape S1 x S2; singular values 1.10600, 0.12669; |Tr| 1.23e+00; |det| 1.40e-01; f 0.3869
+
+   shape changes between grid points: [(0.15, 0.2)]
+   boundary between 0.15 and 0.20: lam = 0.1742 +- 0.0008
+
+RESULT A3R mu4 = 0.3: shapes by lam 0.00:circle, 0.05:circle, 0.10:circle, 0.15:circle, 0.20:S1 x S2, 0.25:S1 x S2, 0.30:S1 x S2, 0.40:S1 x S2
+[exit 0]

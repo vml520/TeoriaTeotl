@@ -1,0 +1,4 @@
+The A3 check, post hoc upper edges, part R30
+
+A3R mu4 = 0.3: upper edge of the broken phase lam = 0.4236 +- 0.0006
+[exit 0]

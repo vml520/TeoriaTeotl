@@ -1,0 +1,18 @@
+The A3 check, part A30.  Prereg: preregs/A3_prereg.md
+
+MAP  selector A3A, mu4 = 0.3
+
+   lam 0.00: V_min -2.208251; zero modes 3; shape e^{ia} n.sigma; singular values 1.54513, 1.54513; |Tr| 5.63e-09; |det| 2.39e+00; f 1.0000
+   lam 0.05: V_min -1.208064; zero modes 3; shape e^{ia} n.sigma; singular values 1.44201, 1.44201; |Tr| 2.80e-08; |det| 2.08e+00; f 1.0000
+   lam 0.10: V_min -0.604032; zero modes 3; shape SO(3); singular values 1.44201, 0.00000; |Tr| 1.73e-08; |det| 1.47e-08; f 1.0000
+   lam 0.15: V_min -0.403968; zero modes 3; shape SO(3); singular values 1.38540, 0.00000; |Tr| 1.70e-08; |det| 1.26e-08; f 1.0000
+   lam 0.20: V_min -0.235161; zero modes 3; shape SO(3); singular values 1.32402, 0.00000; |Tr| 1.93e-08; |det| 1.45e-08; f 1.0000
+   lam 0.25: V_min -0.096225; zero modes 3; shape SO(3); singular values 1.25593, 0.00000; |Tr| 1.43e-09; |det| 8.84e-09; f 1.0000
+   lam 0.30: V_min +0.000000; zero modes 0; shape SO(3); singular values 0.00000, 0.00000; |Tr| 1.14e-12; |det| 4.86e-25; f 0.4967
+   lam 0.40: V_min +0.000000; zero modes 0; shape SO(3); singular values 0.00000, 0.00000; |Tr| 4.75e-13; |det| 1.13e-25; f 0.6927
+
+   shape changes between grid points: [(0.05, 0.1)]
+   boundary between 0.05 and 0.10: lam = 0.0852 +- 0.0008
+
+RESULT A3A mu4 = 0.3: shapes by lam 0.00:e^{ia} n.sigma, 0.05:e^{ia} n.sigma, 0.10:SO(3), 0.15:SO(3), 0.20:SO(3), 0.25:SO(3), 0.30:SO(3), 0.40:SO(3)
+[exit 0]

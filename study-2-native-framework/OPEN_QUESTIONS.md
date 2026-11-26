@@ -617,6 +617,27 @@ them does each form of the selector give a three-dimensional vacuum?
 - If the three holds only inside a region, that region is what D3 asks of the couplings: a range, stated as
   such, not a fitted value.
 
+**Mapped, 26 November 2026** ([prereg](preregs/A3_prereg.md), [`code/a3_check.py`](code/a3_check.py), with the
+upper edges located afterwards in [`code/a3_check_edges.py`](code/a3_check_edges.py)). The four controls
+reproduce the record. Each selector has a **window in λ** where its vacuum is three-dimensional:
+
+| | below the window | the window | above the window |
+|---|---|---|---|
+| present form, μ⁴ = 0.15 / 0.30 / 0.45 | the circle alone (one dimension) below λ = 0.129 / 0.174 / 0.223 | **S¹ × S²** | Ψ = 0 above λ = 0.351 / 0.424 / 0.516 |
+| frame variant, any μ⁴ | a direction with a phase, e^{iα} n̂·σ⃗, below λ = 0.085 (also three-dimensional) | **the disc frame, SO(3)**, up to λ = 0.293 | Ψ = 0 above λ = 0.293 |
+
+- **The frame variant's edges do not depend on μ⁴,** as the algebra said. Neither of its candidate states
+  pays the selector's penalty. Its edges also follow in closed form: the upper one is 1 − 1/√2 = 0.2929, and the
+  lower one is 0.0845, against 0.085 measured.
+- **Above every window, the lowest-energy state is Ψ = 0.** The field does not settle into a turning state,
+  so there is no vacuum clock. The registration had not foreseen this case; its shape labels missed it, and
+  the upper edges were located after the run.
+- **What D3 asks of the couplings.** For three dimensions, λ must sit inside the window of whichever selector
+  the field has. For the frame variant's wander-proof three, it must lie between 0.085 and 0.293. The
+  record's working point, λ = 0.20 and μ⁴ = 0.30, sits inside both windows.
+- *Inference, not run:* below λ = 0.085 the frame variant's vacuum has an inert combination (a turn about its
+  own direction changes nothing), so there its three would depend on stillness, as the present form's does.
+
 ### D4. The shape and strength of gravity's flow *(derivation)*
 
 **Question.** Gravity is a rate: the rate of dilation and contraction toward a concentration of turning.

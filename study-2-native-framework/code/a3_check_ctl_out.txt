@@ -1,0 +1,11 @@
+The A3 check, part ctl.  Prereg: preregs/A3_prereg.md
+
+CONTROLS (decided first; if any fails, nothing is read)
+
+   C1 no selector (lam 0.20): 5 zero modes (must be 5) -> pass
+   C2 A3R (0, 0.30): 1 zero modes (must be 1) -> pass
+   C3 A3R (0.20, 0.30): 3 zero modes, f = 0.3594 (must be 3 and 0.359 +- 0.002) -> pass
+   C4 A3A (0.20, 0.30): 3 zero modes, |Tr| 1.9e-08, |det| 1.4e-08 (must be 3, < 1e-6) -> pass
+
+RESULT controls: ALL PASS
+[exit 0]
