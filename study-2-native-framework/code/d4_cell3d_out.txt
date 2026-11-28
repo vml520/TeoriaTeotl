@@ -1,0 +1,19 @@
+D4 route 6.  Prereg: preregs/D4_route6_prereg.md
+
+C1 vacuum inbound speeds 0.9349, 0.9488, 0.9299 (spread 0.86%), predicted 0.9382 -> pass
+
+U0 = 0.5:
+   delays against vacuum, inbound: 300:+0.0001, 200:+0.0003, 100:-0.0005, 60:-0.0602; outbound: 300:+0.3658, 200:+0.4572, 100:+0.4598, 60:+0.4998
+   space size: core n - 1 = +0.00438 (two-way delay through the centre +0.5601 ticks); shells n - 1: [200,300] +0.000002, [100,200] -0.000007, [60,100] -0.001401
+   time size: clock's rate change at r = 5: -1.95e-05, 30: -1.90e-05, 60: -1.74e-05, 100: -1.40e-05, 300: -9.11e-06; C2 (r = 300 within 1e-5) pass
+   -> space SQUEEZED, LOCAL; V. Luna's identity FAILS
+
+U0 = 1.0:
+   delays against vacuum, inbound: 300:+0.0002, 200:+0.0006, 100:-0.0008, 60:-0.1197; outbound: 300:+0.8996, 200:+1.0901, 100:+1.0910, 60:+1.1403
+   space size: core n - 1 = +0.00985 (two-way delay through the centre +1.2600 ticks); shells n - 1: [200,300] +0.000004, [100,200] -0.000013, [60,100] -0.002786
+   time size: clock's rate change at r = 5: -3.74e-05, 30: -3.62e-05, 60: -3.30e-05, 100: -2.64e-05, 300: -1.77e-05; C2 (r = 300 within 1e-5) FAIL
+   -> space SQUEEZED, LOCAL; V. Luna's identity not testable (C2 failed)
+
+CONTROL C1: pass
+python3 d4_cell3d.py  14.26s user 0.07s system 99% cpu 14.394 total
+[exit 0]

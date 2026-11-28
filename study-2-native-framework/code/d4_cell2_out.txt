@@ -1,0 +1,22 @@
+D4 route 5b.  Prereg: preregs/D4_route5b_prereg.md
+
+C1 vacuum: segment speeds 0.9411, 0.9342, 0.9410 (spread 0.35%), predicted c_s 0.9382 -> pass
+   delay estimator self-check (vacuum against itself): scatter 0.00e+00 ticks
+
+U0 = 0.5: amplitude at the centre 1.48582 (vacuum 1.37622); predicted n inside 0.9771
+   delays against the vacuum at the detectors: -300:+0.774, -100:-0.065, -50:-1.366, -20:+1.898, +20:-0.100, +50:-0.800, +100:-0.791, +300:-0.341
+   index n: slab [-20,+20] 0.9531; [+20,+50] 0.97810; [+50,+100] 1.00016; far [+100,+300] 1.002112; (n_far - 1)/(n_in - 1) = -0.0450
+   total delay across [-300, +300]: -1.115 ticks
+   C2 (far clocks settled within 1e-5): rate at -300 / +300 +4.72e-03 / +4.72e-03 -> FAIL; clock's rate near the slab +5.03e-03 (VOID: background not settled)
+   -> STRETCHED, LOCAL; V. Luna's identity not testable (C2 failed)
+
+U0 = 1.0: amplitude at the centre 1.56949 (vacuum 1.37622); predicted n inside 0.9668
+   delays against the vacuum at the detectors: -300:+1.438, -100:+0.041, -50:-2.297, -20:+3.730, +20:+0.228, +50:-1.007, +100:-0.984, +300:-0.360
+   index n: slab [-20,+20] 0.9178; [+20,+50] 0.96135; [+50,+100] 1.00044; far [+100,+300] 1.002927; (n_far - 1)/(n_in - 1) = -0.0356
+   total delay across [-300, +300]: -1.798 ticks
+   C2 (far clocks settled within 1e-5): rate at -300 / +300 +8.91e-03 / +8.91e-03 -> FAIL; clock's rate near the slab +9.14e-03 (VOID: background not settled)
+   -> STRETCHED, LOCAL; V. Luna's identity not testable (C2 failed)
+
+CONTROL C1: pass
+python3 d4_cell2.py  17.09s user 0.13s system 98% cpu 17.417 total
+[exit 0]

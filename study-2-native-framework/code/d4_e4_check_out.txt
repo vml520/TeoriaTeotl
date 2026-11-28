@@ -1,0 +1,7 @@
+E4 blindness check (a check, not a route)
+
+direction n FIXED, phase (turning, time included) and amplitudes varying: max |[L_mu, L_nu]| = 3.32e-15 (scale of L: 1.63e+00)
+CONTROL, direction n varying in space too:                              max |[L_mu, L_nu]| = 4.38e+00 (scale of L: 8.60e+00)
+
+-> the turning cannot enter E4: its commutators vanish to roundoff, while the control fires
+[exit 0]

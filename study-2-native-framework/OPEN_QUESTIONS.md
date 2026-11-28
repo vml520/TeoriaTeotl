@@ -735,6 +735,36 @@ registered.**
   distance rather than peaking at an edge.
 - This is a heat readout only; no interpretation in terms of electromagnetism is made.
 
+**Routes 5 and 5b, run 28 November 2026: the cell's size near a concentration** ([prereg 5](preregs/D4_route5_prereg.md),
+[prereg 5b](preregs/D4_route5b_prereg.md), [`code/d4_cell2.py`](code/d4_cell2.py)).
+- **Route 5.** Its control failed, because the arrival-time measurement was too coarse, so it was re-run as
+  route 5b.
+- **In space, the cell is stretched, and only locally.** The field's lightest signals, its phase waves (light
+  is not yet derived), cross a concentration *faster* than they cross empty vacuum. They arrive 1.1 and 1.8 ticks
+  early. The effect fades within about 100 ℓ₀. This is the opposite of the squeeze in V. Luna's reading, and it
+  matches the algebra: a concentration raises the field's amplitude, and that speeds its waves.
+- **In time, it could not be read.** In a one-dimensional line, the concentration shifts the whole line's
+  common rate, so the background never settled.
+- **What it means.** The field's own dynamics do not squeeze the cell near a concentration. For the squeeze,
+  something must slow the field's signals where turning is concentrated.
+
+**Route 6, run 28 November 2026: both sizes of the cell, in three dimensions** ([prereg](preregs/D4_route6_prereg.md),
+[`code/d4_cell3d.py`](code/d4_cell3d.py), diagnosed in [`code/d4_cell3d_diag.py`](code/d4_cell3d_diag.py)).
+- **In time, the cell is unchanged.** Near a concentration the clocks keep their rate. Averaged over 16,000
+  ticks the change is one part in 10⁸, and the short-window readings were snapshots of a background
+  oscillation.
+- **In space, there is a small delay, but not a resolved cell size.** A spherical signal passing through a
+  small concentration is delayed about two-thirds of a tick at the centre, and the delay is then carried
+  outward unchanged. But the signal's wavelength is longer than the concentration, so this is a scattering
+  delay, not a reading of the cell inside it. Route 5b's planar crossing, through the same kind of
+  concentration, made signals early.
+- **V. Luna's identity therefore fails in the field as it stands.** The cell's time size does not change, and
+  its space size changes only inside the concentration.
+- **The four-derivative term (E₄) cannot help, by algebra.** It is built from commutators, and the clock's
+  turning lives in the field's central phase, which commutes with everything. The turning drops out of it
+  identically: commutators 3 × 10⁻¹⁵, against 4.4 for a control ([`code/d4_e4_check.py`](code/d4_e4_check.py)).
+  So route 7 was not registered.
+
 ### D5. Why the count is so large *(derivation)*
 
 **Question.** The universe's age is about N = 3.22 × 10⁶⁰ ticks (`age_count.py`). The cosmological

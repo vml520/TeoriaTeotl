@@ -1,0 +1,22 @@
+D4 route 5.  Prereg: preregs/D4_route5_prereg.md
+
+vacuum: x0 = 1.89397; predicted phase-mode speed c_s = 0.9382; measured segment speeds mean 0.9427, spread 4.68% -> C1 FAIL
+vacuum timing scatter per segment: 0.6475 ticks
+
+U0 = 0.5: amplitude at the centre 1.48586 (vacuum 1.37622); predicted c_s inside 0.9602 (n_pred 0.9771)
+   index n by segment (centre, n): -250:0.9998, -160:0.9995, -100:0.9956, -65:0.9704, -40:1.0276, -25:1.0938, -15:1.0513, -5:0.9997, +5:0.9443, +15:0.9229, +25:0.9612, +40:0.9923, +65:1.0013, +100:1.0008, +160:0.9997, +250:0.9999
+   n inside 0.9796; n beyond 48 l0 0.99588; (n_far - 1)/(n_in - 1) = +0.202
+   total delay at x_c + 300: -1.026 ticks (vacuum timing scatter 0.6475)
+   the clock's rate (time size) near the centre: +5.028e-03 relative to the vacuum; at the detectors: +4.3e-03, +4.9e-03, +5.0e-03, +5.0e-03, +5.0e-03, +5.0e-03, +5.0e-03, +5.0e-03, +5.0e-03, +5.0e-03, +5.0e-03, +5.0e-03, +5.0e-03, +5.0e-03, +5.0e-03, +4.9e-03, +4.3e-03
+   -> NONE, LOCAL; V. Luna's identity FAILS
+
+U0 = 1.0: amplitude at the centre 1.56950 (vacuum 1.37622); predicted c_s inside 0.9704 (n_pred 0.9668)
+   index n by segment (centre, n): -250:0.9993, -160:0.9990, -100:0.9926, -65:0.9451, -40:1.0508, -25:1.1734, -15:1.0934, -5:1.0030, +5:0.9049, +15:0.8666, +25:0.9324, +40:0.9860, +65:1.0021, +100:1.0021, +160:1.0002, +250:0.9994
+   n inside 0.9670; n beyond 48 l0 0.99248; (n_far - 1)/(n_in - 1) = +0.228
+   total delay at x_c + 300: -1.623 ticks (vacuum timing scatter 0.6475)
+   the clock's rate (time size) near the centre: +9.140e-03 relative to the vacuum; at the detectors: +8.3e-03, +9.1e-03, +9.2e-03, +9.2e-03, +9.1e-03, +9.1e-03, +9.1e-03, +9.1e-03, +9.1e-03, +9.1e-03, +9.1e-03, +9.1e-03, +9.1e-03, +9.2e-03, +9.2e-03, +9.1e-03, +8.3e-03
+   -> NONE, LOCAL; V. Luna's identity FAILS
+
+CONTROL C1: FAIL -- nothing above is read
+python3 d4_cell.py  3.88s user 0.05s system 98% cpu 3.998 total
+[exit 0]

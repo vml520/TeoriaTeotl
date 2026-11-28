@@ -1,0 +1,21 @@
+D1 -- the space reading, U0 = 0.5
+
+   r = 300 inbound : lag +0.0001, centroid delay +0.0001, shape similarity 1.00000, amplitude ratio 1.0000
+   r = 300 outbound: lag +0.3658, centroid delay +0.6659, shape similarity 0.99984, amplitude ratio 0.9999
+   r = 200 inbound : lag +0.0003, centroid delay +0.0004, shape similarity 1.00000, amplitude ratio 1.0000
+   r = 200 outbound: lag +0.4572, centroid delay +0.6692, shape similarity 0.99984, amplitude ratio 1.0001
+   r = 100 inbound : lag -0.0005, centroid delay -0.0005, shape similarity 1.00000, amplitude ratio 1.0000
+   r = 100 outbound: lag +0.4598, centroid delay +0.6700, shape similarity 0.99984, amplitude ratio 1.0002
+   r =  60 inbound : lag -0.0602, centroid delay -0.0749, shape similarity 1.00000, amplitude ratio 0.9991
+   r =  60 outbound: lag +0.4998, centroid delay +0.6641, shape similarity 0.99984, amplitude ratio 0.9996
+
+D2 -- the time reading, U0 = 0.5: background clock rate change (vs vacuum) in successive windows
+
+   4,000-tick window ending 84000: r = 5 / 60 / 300: +9.00e-07 / +3.44e-07 / -8.63e-07
+   4,000-tick window ending 88000: r = 5 / 60 / 300: -7.38e-07 / -3.71e-07 / +7.52e-07
+   4,000-tick window ending 92000: r = 5 / 60 / 300: +3.25e-07 / +1.83e-07 / -6.48e-07
+   4,000-tick window ending 96000: r = 5 / 60 / 300: -5.33e-07 / -2.55e-07 / +5.47e-07
+
+   800-tick windows, r = 5: -2.0e-05, +1.6e-05, +2.2e-06, -9.8e-06, +1.5e-05, -4.5e-06, +1.4e-05, -1.2e-05, -4.4e-06, +2.9e-06, -1.9e-05, +2.0e-05, -2.7e-06, -1.0e-05, +1.3e-05, -2.8e-06, +1.2e-05, -6.9e-06, -6.2e-06, +9.3e-07
+   sign changes at r = 5 across the 20 windows: 15; mean -1.14e-08, sd 1.15e-05
+[exit 0]
