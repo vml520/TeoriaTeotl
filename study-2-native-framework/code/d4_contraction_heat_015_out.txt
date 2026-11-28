@@ -1,0 +1,20 @@
+J = 0.015.  Preregs: preregs/D4_route4_prereg.md, preregs/heat_prereg.md
+
+control: mean overlap 0.016 (partly locked); population T_slow 4.641e-06, T 4.007e-04
+
+M = 20: concentration-population mean overlap 0.089
+   heat: concentration T_slow 4.043e-06 vs control population 4.641e-06 (H1 holds); near 6.673e-06 vs 4.675e-06 (H2 FAILS); far 7.103e-06 vs 4.540e-06 (H3 holds)
+   heat by tenths of natural-rate distance (with / control): 1.35, 1.53, 1.51, 1.47, 1.51, 1.51, 1.68, 1.57, 1.63, 1.50 -> HOT FAR (hottest tenth 7)
+   kinetic T: concentration 4.023e-04, near 4.034e-04, far 4.038e-04 (control near 4.010e-04, far 4.005e-04)
+
+M = 40: concentration-population mean overlap 0.207
+   heat: concentration T_slow 3.302e-06 vs control population 4.641e-06 (H1 holds); near 1.012e-05 vs 4.675e-06 (H2 FAILS); far 1.582e-05 vs 4.540e-06 (H3 holds)
+   heat by tenths of natural-rate distance (with / control): 2.17, 2.19, 2.81, 2.88, 2.55, 2.21, 3.30, 3.50, 3.70, 3.31 -> HOT FAR (hottest tenth 9)
+   kinetic T: concentration 4.021e-04, near 4.078e-04, far 4.149e-04 (control near 4.010e-04, far 4.005e-04)
+
+M = 80: concentration-population mean overlap 0.461
+   heat: concentration T_slow 2.158e-06 vs control population 4.641e-06 (H1 holds); near 5.547e-06 vs 4.675e-06 (H2 FAILS); far 4.570e-05 vs 4.540e-06 (H3 holds)
+   heat by tenths of natural-rate distance (with / control): 0.74, 1.49, 3.33, 3.42, 3.08, 0.66, 5.27, 9.23, 9.05, 11.30 -> HOT FAR (hottest tenth 10)
+   kinetic T: concentration 4.033e-04, near 4.060e-04, far 4.524e-04 (control near 4.010e-04, far 4.005e-04)
+
+[exit 0]

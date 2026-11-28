@@ -658,6 +658,83 @@ observed to about one part in ten thousand. Deriving the strength would also fix
 **Tried.** A special acceleration scale for stars in galaxies; the field's own equation rules it out
 (see *Answered*).
 
+**V. Luna's reading (28 November 2026).** "I think length contraction is the same thing as time dilation, that's
+why I always grouped them together. The slowing of clocks is due to the same tick rate for shorter distances."
+- **The picture.** Space and time are made of cells, one minimum length by one tick, and light crosses one cell
+  per tick.
+- **Near a concentration of turning,** each cell is squeezed in space and stretched in time by the same factor.
+  Locally nothing changes. Seen from far away, rulers there are shorter and ticks longer, by that one factor.
+- **The record agrees,** provided the squeeze matches the dilation in each direction separately. That
+  condition gives light bending its full value, which the working notes record (`GIJ0`: f·h = 1, γ = 1). If the
+  dilation is equated with the shrinking of *volume* instead, light bends a third as much, which is ruled out.
+- **Why routes 2–4 never saw dilation.** "Length" in the cell is not the syncing distance. Syncing contraction
+  came with no slowing, because falling into step makes rates equal. The open question is the cell itself:
+  its size near a concentration.
+
+**Route 1, run 26 November 2026: does a concentration of turning slow the clocks around it?**
+([prereg](preregs/D4_prereg.md), [`code/d4_rate.py`](code/d4_rate.py)). **FAIL.**
+- **The question.** In this framework the clock is the field's local phase. So the route asked whether a
+  concentration of turning makes that phase turn more slowly nearby, with a profile falling as 1/r, from the
+  field's own equation with no profile inserted. It does not.
+- **The amplitude.** Its response is short-ranged: it dies off within about 9 ℓ₀, the range of the field's
+  massive amplitude.
+- **The rates.** The differences that remain are a slow sloshing whose sign keeps changing. Inside the
+  concentration it decays toward one shared rate, as syncing requires: two places turning at different rates
+  would wind their phase difference up without limit.
+- **Why.** The vacuum's massless modes are angles, and a static angle profile changes no rate. The field's own
+  static response to a concentration of turning therefore cannot dilate clocks at long range.
+- **Caveats.**
+  - The registered run was too short to show the locking directly; a longer post hoc run shows the trend.
+  - A small residue far out (r = 400) is unexplained.
+- **A different path is needed.**
+
+**Route 2, run 28 November 2026: gravity from syncing** ([prereg](preregs/D4_route2_prereg.md),
+[`code/d4_sync.py`](code/d4_sync.py)). **FAIL.**
+- **The question.** V. Luna's gravity is not quantum, so this route looked for it where D3 found space: in the
+  syncing of clocks. It used D3's arena (disc clocks, the frame variant's own coupling) with a cluster of
+  clocks added as a concentration of turning.
+- **Pull, not slowing.** The cluster *pulls* each clock's tick toward its own, by the same amount at every
+  syncing distance. A cluster turning at the population's own rate did not slow the clocks near it.
+- **Why it fails.** Syncing is symmetric. It draws rates together; it does not slow them toward a
+  concentration.
+- **Caveat.** The disc clocks hardly tick on average, because their axes wander relative to their spin. So
+  the test was weak.
+
+**Route 2b, run 28 November 2026: the same test on clocks that hold their tick, with heat tracked**
+([prereg](preregs/D4_route2b_prereg.md), [`code/d4_sync2.py`](code/d4_sync2.py)). **FAIL, as predicted.**
+- **The ticks.** Locked clocks share one tick, which moves to the weighted mean of everyone's. Partly locked
+  clocks are pulled toward the concentration's tick. In neither case are clocks near the concentration slowed.
+- **Contraction does appear.** The concentration draws the clocks' syncing separations in, and when they are
+  partly locked it draws them in more strongly near it.
+- **Heat** (a readout only, at V. Luna's request). When the clocks are partly locked, those near the
+  concentration and in it are cold, held in step. Those far out are hot, slipping, hotter even than without
+  the concentration. The heat sits outside the region the concentration holds together.
+- **Where D4 stands after three routes.** Syncing supplies gravity's **contraction** but not its
+  **dilation**. It draws clocks in, but it draws their rates together rather than slowing them toward a
+  concentration.
+- **Route 3 (coupling through settling) was not registered.** The arena's coupling already is a settling
+  step. The asymmetry it was meant to supply would need a lag, which "one present" rules out within a tick.
+
+**Route 4, run 28 November 2026: contraction toward a concentration, with the selection controlled**
+([prereg](preregs/D4_route4_prereg.md), [`code/d4_contraction_heat.py`](code/d4_contraction_heat.py)).
+**PARTIAL.**
+- **Universal.** Grouping clocks by their natural rate, fixed before the run, nearly every clock (96–100%) is
+  drawn toward the concentration.
+- **Graded only when weakly in step.** When the clocks are only weakly in step, nearer clocks are drawn in more
+  strongly. When they are already largely in step, the draw is nearly even.
+
+**The heat test, run 28 November 2026** ([prereg](preregs/heat_prereg.md), same runs). **Not general as
+registered.**
+- **The concentration itself is always cold.**
+- **Whether its surroundings cool or heat depends on how much it holds.**
+  - Holding few clocks, it heats everyone.
+  - Holding some, it is cold near and hot far.
+  - Holding nearly all, it cools everyone.
+- *Read after the run, not registered:* heat sits wherever clocks slip against the concentration, and the
+  boundary of what it holds moves outward as its hold strengthens. In the clearest case the heat rises with
+  distance rather than peaking at an edge.
+- This is a heat readout only; no interpretation in terms of electromagnetism is made.
+
 ### D5. Why the count is so large *(derivation)*
 
 **Question.** The universe's age is about N = 3.22 × 10⁶⁰ ticks (`age_count.py`). The cosmological

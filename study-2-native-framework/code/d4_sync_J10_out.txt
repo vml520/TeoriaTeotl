@@ -1,0 +1,26 @@
+D4 route 2, J = 0.1.  Prereg: preregs/D4_route2_prereg.md
+
+control (no cluster): population mean tick -0.000033 rad per tick, spread (sd) 1.19e-04; mean overlap 0.987
+
+arm A (same as the mean): cluster tick 0.000040; cluster-population mean overlap 0.993
+   distance from the cluster: near quarter 0.1095, far quarter 0.1291
+   change in tick, delta s: population mean +5.189e-05, sd across clocks 1.48e-04
+   near quarter: mean +6.770e-05 (SE 2.4e-05), 27% negative; |near| / |far| = 1.26
+   correlation of delta s with (cluster tick - own tick): +0.804; with distance: -0.070
+   -> not gravity-like
+
+arm B (faster): cluster tick 0.000028; cluster-population mean overlap 0.973
+   distance from the cluster: near quarter 0.1838, far quarter 0.2779
+   change in tick, delta s: population mean +7.775e-05, sd across clocks 1.46e-04
+   near quarter: mean +7.973e-05 (SE 3.1e-05), 27% negative; |near| / |far| = 1.14
+   correlation of delta s with (cluster tick - own tick): +0.758; with distance: +0.001
+   -> not gravity-like
+
+arm C (slower): cluster tick -0.000362; cluster-population mean overlap 0.972
+   distance from the cluster: near quarter 0.1874, far quarter 0.2809
+   change in tick, delta s: population mean -3.083e-04, sd across clocks 1.59e-04
+   near quarter: mean -3.330e-04 (SE 2.2e-05), 100% negative; |near| / |far| = 1.15
+   correlation of delta s with (cluster tick - own tick): +0.850; with distance: +0.084
+   -> not gravity-like
+
+[exit 0]

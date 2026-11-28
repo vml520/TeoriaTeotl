@@ -1,0 +1,20 @@
+D4 route 1.  Prereg: preregs/D4_prereg.md
+
+vacuum: x0 = 1.893974 (amplitude 1.376217), turning 0.02 rad per tick; static amplitude mass m_s = 0.10841, discrete decay rate k = 0.10829 per l0 (range 9.23 l0)
+
+C1 harness (static Poisson, log-log slope over r 40-400): -1.0000 (must be -1 +- 0.02) -> pass
+floor (no source): max |omega/omega0 - 1| over r 5-1000 = 1.827e-10
+
+U0 = 0.5:
+   G1 the clocks' rate: |omega/omega0 - 1| max over r 40-400 = 2.646e-06 (14482.3 x floor); inside the concentration -1.728e-06; points above 10 x floor: 240 of 240; log-log slope -0.740
+   G2 the amplitude: inside 1.45288 vs vacuum 1.37622; decay rate outside k = 0.10458 vs predicted 0.10829 (C2: pass); |amplitude change| at r = 60 / 120 / 240: 1.90e-04 / 2.12e-06 / 8.34e-07
+   -> FAIL
+
+U0 = 1.0:
+   G1 the clocks' rate: |omega/omega0 - 1| max over r 40-400 = 5.066e-06 (27730.3 x floor); inside the concentration -3.846e-06; points above 10 x floor: 240 of 240; log-log slope -0.770
+   G2 the amplitude: inside 1.52136 vs vacuum 1.37622; decay rate outside k = 0.10702 vs predicted 0.10829 (C2: pass); |amplitude change| at r = 60 / 120 / 240: 3.37e-04 / 9.35e-06 / 2.33e-06
+   -> FAIL
+
+CONTROLS: pass
+python3 d4_rate.py  3.72s user 0.07s system 98% cpu 3.836 total
+[exit 0]

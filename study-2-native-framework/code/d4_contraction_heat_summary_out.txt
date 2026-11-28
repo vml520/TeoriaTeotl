@@ -1,0 +1,19 @@
+SUMMARY
+
+ROUTE 4: J = 0.025: kappa<1 100%, rho +0.631; J = 0.04: kappa<1 96%, rho +0.267 -> PARTIAL
+
+   J 0.015, M 20: H1 holds, H2 FAILS, H3 holds; HOT FAR
+   J 0.015, M 40: H1 holds, H2 FAILS, H3 holds; HOT FAR
+   J 0.015, M 80: H1 holds, H2 FAILS, H3 holds; HOT FAR
+   J 0.025, M 20: H1 holds, H2 FAILS, H3 holds; HOT FAR
+   J 0.025, M 40: H1 holds, H2 holds, H3 holds; HOT FAR
+   J 0.025, M 80: H1 holds, H2 holds, H3 FAILS; HOT FAR
+   J 0.04, M 20: H1 holds, H2 holds, H3 FAILS; EDGE-PEAKED
+   J 0.04, M 40: H1 holds, H2 holds, H3 FAILS; EDGE-PEAKED
+   J 0.04, M 80: H1 holds, H2 holds, H3 FAILS; EDGE-PEAKED
+   J 0.1, M 20 (fully locked: reported, not in the verdict): H1 holds, H2 holds, H3 FAILS; HOT FAR
+   J 0.1, M 40 (fully locked: reported, not in the verdict): H1 holds, H2 holds, H3 FAILS; HOT FAR
+   J 0.1, M 80 (fully locked: reported, not in the verdict): H1 holds, H2 holds, H3 FAILS; HOT FAR
+
+HEAT TEST: NOT GENERAL -- fails: H2 at J 0.015, M 20; H2 at J 0.015, M 40; H2 at J 0.015, M 80; H2 at J 0.025, M 20; H3 at J 0.025, M 80; H3 at J 0.04, M 20; H3 at J 0.04, M 40; H3 at J 0.04, M 80
+[exit 0]

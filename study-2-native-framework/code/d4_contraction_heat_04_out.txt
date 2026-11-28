@@ -1,0 +1,21 @@
+J = 0.04.  Preregs: preregs/D4_route4_prereg.md, preregs/heat_prereg.md
+
+control: mean overlap 0.585 (partly locked); population T_slow 2.371e-06, T 4.053e-04
+
+M = 20: concentration-population mean overlap 0.808
+   heat: concentration T_slow 1.058e-06 vs control population 2.371e-06 (H1 holds); near 1.159e-06 vs 1.517e-06 (H2 holds); far 1.953e-06 vs 3.399e-06 (H3 FAILS)
+   heat by tenths of natural-rate distance (with / control): 0.76, 0.76, 0.70, 0.66, 0.74, 0.78, 0.60, 0.47, 0.70, 0.50 -> EDGE-PEAKED (hottest tenth 6)
+   kinetic T: concentration 4.088e-04, near 4.073e-04, far 4.064e-04 (control near 4.055e-04, far 4.053e-04)
+
+M = 40: concentration-population mean overlap 0.852
+   heat: concentration T_slow 8.955e-07 vs control population 2.371e-06 (H1 holds); near 9.486e-07 vs 1.517e-06 (H2 holds); far 1.326e-06 vs 3.399e-06 (H3 FAILS)
+   heat by tenths of natural-rate distance (with / control): 0.62, 0.63, 0.57, 0.53, 0.61, 0.62, 0.43, 0.31, 0.51, 0.31 -> EDGE-PEAKED (hottest tenth 2)
+   kinetic T: concentration 4.096e-04, near 4.091e-04, far 4.077e-04 (control near 4.055e-04, far 4.053e-04)
+   ROUTE 4: kappa < 1 for 96% of clocks; Spearman rho(kappa, r) = +0.267; kappa by quarters of r: 0.558, 0.665, 0.676, 0.671; distance to the rest by quarters: 0.752, 0.767, 0.783, 0.762
+
+M = 80: concentration-population mean overlap 0.919
+   heat: concentration T_slow 6.790e-07 vs control population 2.371e-06 (H1 holds); near 6.980e-07 vs 1.517e-06 (H2 holds); far 7.601e-07 vs 3.399e-06 (H3 FAILS)
+   heat by tenths of natural-rate distance (with / control): 0.46, 0.46, 0.41, 0.38, 0.44, 0.43, 0.32, 0.20, 0.30, 0.16 -> EDGE-PEAKED (hottest tenth 2)
+   kinetic T: concentration 4.128e-04, near 4.126e-04, far 4.111e-04 (control near 4.055e-04, far 4.053e-04)
+
+[exit 0]

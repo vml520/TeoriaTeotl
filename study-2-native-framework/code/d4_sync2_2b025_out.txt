@@ -1,0 +1,33 @@
+D4 route 2b, J = 0.025: the present form's clocks (f = 0.359), which hold their tick.  Prereg: preregs/D4_route2b_prereg.md
+
+control: mean tick 0.199998 rad per tick (sd 1.16e-02); mean overlap 0.027
+   heat, population: T 4.041e-04, T_slow 7.314e-06, direction 4.751e-04
+
+arm A (same as the mean): cluster tick 0.200474; cluster-population mean overlap 0.657
+   distance from the cluster: near quarter 0.4606, far quarter 1.1656
+   delta s: population mean -1.565e-04, sd across clocks 1.05e-02
+   near quarter: mean +7.380e-04 (SE 1.1e-03), 43% negative; |near| / |far| = 0.40
+   correlation of delta s with (cluster tick - own tick): +0.979; with distance: +0.087
+   contraction (distance to the rest of the population, with / without the cluster): near 0.6016, far 0.8700, all 0.7104
+   heat, near: T 4.047e-04, T_slow 1.716e-06, direction 4.073e-04; far: T 4.434e-04, T_slow 3.826e-05, direction 4.440e-04; cluster: T 4.051e-04, T_slow 1.633e-06, direction 4.012e-04
+   -> not gravity-like
+
+arm B (faster): cluster tick 0.204008; cluster-population mean overlap 0.609
+   distance from the cluster: near quarter 0.4629, far quarter 1.2765
+   delta s: population mean +1.999e-03, sd across clocks 9.27e-03
+   near quarter: mean -5.386e-03 (SE 9.6e-04), 80% negative; |near| / |far| = 0.59
+   correlation of delta s with (cluster tick - own tick): +0.916; with distance: +0.663
+   contraction (distance to the rest of the population, with / without the cluster): near 0.6317, far 0.8655, all 0.7166
+   heat, near: T 4.044e-04, T_slow 1.812e-06, direction 4.074e-04; far: T 4.698e-04, T_slow 5.631e-05, direction 4.706e-04; cluster: T 4.049e-04, T_slow 1.721e-06, direction 4.012e-04
+   -> not gravity-like
+
+arm C (slower): cluster tick 0.196071; cluster-population mean overlap 0.580
+   distance from the cluster: near quarter 0.4694, far quarter 1.3233
+   delta s: population mean -2.022e-03, sd across clocks 9.46e-03
+   near quarter: mean +5.024e-03 (SE 1.0e-03), 20% negative; |near| / |far| = 0.55
+   correlation of delta s with (cluster tick - own tick): +0.924; with distance: -0.638
+   contraction (distance to the rest of the population, with / without the cluster): near 0.6493, far 0.9001, all 0.7397
+   heat, near: T 4.039e-04, T_slow 1.898e-06, direction 4.079e-04; far: T 4.712e-04, T_slow 5.823e-05, direction 4.707e-04; cluster: T 4.047e-04, T_slow 1.789e-06, direction 4.010e-04
+   -> not gravity-like
+
+[exit 0]

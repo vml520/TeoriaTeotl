@@ -1,0 +1,14 @@
+Heat in route 2's disc arena, J = 0.1 (route 2's code path and random streams).  Prereg: preregs/D4_route2b_prereg.md
+
+control: disc kinetic temperature 1.583e-02; slow heat of the tick 2.065e-05
+
+arm A (same as the mean): reproduces route 2 (near-quarter mean delta s +6.770e-05 vs printed +6.770e-05): yes
+   disc kinetic temperature: near 1.591e-02, far 1.592e-02, cluster 1.589e-02; slow heat of the tick: near 1.259e-05, far 1.271e-05, cluster 1.240e-05
+
+arm B (faster): reproduces route 2 (near-quarter mean delta s +7.973e-05 vs printed +7.973e-05): yes
+   disc kinetic temperature: near 1.871e-02, far 1.871e-02, cluster 1.867e-02; slow heat of the tick: near 1.647e-05, far 1.674e-05, cluster 1.674e-05
+
+arm C (slower): reproduces route 2 (near-quarter mean delta s -3.330e-04 vs printed -3.330e-04): yes
+   disc kinetic temperature: near 1.278e-02, far 1.278e-02, cluster 1.272e-02; slow heat of the tick: near 1.554e-05, far 1.554e-05, cluster 1.648e-05
+
+[exit 0]
