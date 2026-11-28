@@ -782,6 +782,45 @@ registered.**
 - **Where it parts from the textbook geometry (post hoc).** In strong fields it has no horizon, and the shadow
   of its photon ring is 4.6% larger. Black-hole shadow measurements could test that.
 
+**Route 9, run 28 November 2026: temporal inertia** ([prereg](preregs/D4_route9_prereg.md),
+[`code/d4_inertia.py`](code/d4_inertia.py)). **FAIL as registered, but it is the first route in which a
+concentration slows the clocks.**
+- **The arena.** At V. Luna's suggestion, each clock carries its own turning and ticks at turning ÷ inertia.
+  Its inertia grows with the density of turning it is in step with, like a skater pulling her arms in.
+  Syncing passes turning between clocks.
+- **The slowing.** A concentration then slows the clocks universally: nearly every clock, whatever its own
+  rate, by about 1.5–3.5%.
+- **No profile.** The slowing is the same near and far, because in this arena every clock is in step with the
+  concentration alike.
+- **Inertia not tied to density gives none of this.**
+- **The form.** The slowing follows the skater's 1/(1 + κρ), not the compounding that route 8's posit needs.
+  (After the run, not counted: as a cell factor that form would put Mercury at about 36″.)
+- **Heat.** When syncing is weak, the concentration heats every clock about tenfold.
+- **What it points to.** A local arena, where the density in step falls with distance. Two questions follow:
+  whether the slowing then gains a profile, and whether the profile compounds from shell to shell.
+
+**Route 10, run 28 November 2026: temporal inertia on a local lattice** ([prereg](preregs/D4_route10_prereg.md),
+[`code/d4_inertia_local.py`](code/d4_inertia_local.py)). **FAIL: no profile at any setting.**
+- **The arena.** Route 9's mechanism on a 32 × 32 × 32 lattice, each clock in step only with its six
+  neighbours. The concentration is a central ball holding four times the turning per site.
+- **Weakly coupled, the lattice is out of step.** The concentration's effect reaches only a few sites, and its
+  sign depends on how strongly inertia grows with density. In the nearest miss the nearby clocks slow, and the
+  slowing falls off over about six sites. But it does not fall smoothly, it reverses sign farther out, and it
+  is exponential, not a power law.
+- **Coupled more strongly, the lattice locks and shares one rate.**
+  - At intermediate coupling the concentration slips against the lattice, and the whole lattice speeds up:
+    the opposite of gravity's sign.
+  - At strong coupling the whole lattice slows by about 1%, evenly: route 9's universal slowing again, now on a
+    local lattice.
+- **Form.** Where the readout can tell the two apart, it is the skater's 1/(1 + κρ) again, not compounding.
+- **Heat sits where clocks slip.** In the locked lattice the concentration slips and is hot. The heat falls off
+  with distance from it, still 2–3 times the control twelve sites out, although the tick does not change with
+  distance.
+- **What it shows (an inference, not a measurement).** A locked lattice shares one rate. So a slowing that falls
+  with distance means neighbouring clocks that are never in step, by a graded amount, and syncing erases exactly
+  that. The profile cannot come from syncing. It has to come from whatever sets each clock's inertia, and to
+  give the observed 1/r, that has to be a 1/r sum of the turning around the clock. That is what route 8 posits.
+
 ### D5. Why the count is so large *(derivation)*
 
 **Question.** The universe's age is about N = 3.22 × 10⁶⁰ ticks (`age_count.py`). The cosmological

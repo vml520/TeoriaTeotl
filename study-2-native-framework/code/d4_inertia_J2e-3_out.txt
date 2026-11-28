@@ -1,0 +1,23 @@
+D4 route 9, J = 0.002.  Prereg: preregs/D4_route9_prereg.md
+
+kappa = 0.0: control mean overlap 0.323, mean tick 0.199996; with the concentration: its tick 0.200657, concentration-population overlap 0.325
+   delta s: population mean -2.187e-04, sd 6.68e-03; near quarter -1.246e-03 (SE 7.7e-04), 60% negative; |near| / |far| = 1.15; correlation with (concentration tick - own tick) +0.431
+   syncing distance from the concentration: near 1.143, far 1.167; mean density in step: near 0.663, far 0.642 (control 0.474, 0.489)
+   heat T_slow: near 5.19e-04 (control 4.75e-04), far 5.43e-04 (control 4.04e-04), concentration 5.46e-04
+   -> NONE
+
+kappa = 0.5: control mean overlap 0.884, mean tick 0.139084; with the concentration: its tick 0.125775, concentration-population overlap 0.891
+   delta s: population mean -1.331e-02, sd 6.60e-06; near quarter -1.331e-02 (SE 1.1e-06), 100% negative; |near| / |far| = 1.00; correlation with (concentration tick - own tick) +0.652
+   syncing distance from the concentration: near 0.472, far 0.469; mean density in step: near 1.176, far 1.179 (control 0.875, 0.880)
+   heat T_slow: near 4.31e-05 (control 4.80e-05), far 4.15e-05 (control 4.39e-05), concentration 4.08e-05
+   form of the slowing: RMS residual of rate-per-turning against 1/(1 + kappa rho) 7.72e-05, against exp(-kappa rho) 7.46e-02
+   -> UNIFORM
+
+kappa = 2.0: control mean overlap 0.836, mean tick 0.074537; with the concentration: its tick 0.060586, concentration-population overlap 0.866
+   delta s: population mean -1.394e-02, sd 1.70e-03; near quarter -1.360e-02 (SE 6.0e-04), 97% negative; |near| / |far| = 0.98; correlation with (concentration tick - own tick) +0.997
+   syncing distance from the concentration: near 0.500, far 0.528; mean density in step: near 1.160, far 1.144 (control 0.843, 0.841)
+   heat T_slow: near 4.65e-05 (control 9.23e-05), far 5.75e-05 (control 6.94e-05), concentration 5.07e-05
+   form of the slowing: RMS residual of rate-per-turning against 1/(1 + kappa rho) 3.93e-04, against exp(-kappa rho) 2.03e-01
+   -> PULL
+
+[exit 0]
