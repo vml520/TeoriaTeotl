@@ -1,0 +1,5 @@
+V1 compounding, per direction: horizon none (A > 0 for every r > 0); photon ring at r = 2.000000 m, shadow impact parameter b = 5.436564 m
+C  textbook (Schwarzschild, isotropic): horizon r = 0.5 m (A = 0); photon ring at r = 1.866025 m, shadow impact parameter b = 5.196152 m
+
+ratio of shadow sizes, V1 / textbook: 1.04627  (textbook 3 sqrt 3 = 5.196152; V1 analytic 2e = 5.436564)
+[exit 0]

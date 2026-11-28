@@ -1,0 +1,46 @@
+/Users/luna/Desktop/TeoriaTeotl/study-2-native-framework/code/d4_posit.py:39: RuntimeWarning: divide by zero encountered in scalar divide
+  return (L / (B(m / r) * r * r)) * np.sqrt(B(m / r)) / np.sqrt(G)        # dphi/dr * dr/dchi, sqrt factors cancelled
+/Users/luna/Desktop/TeoriaTeotl/study-2-native-framework/code/d4_posit.py:40: IntegrationWarning: The integral is probably divergent, or slowly convergent.
+  val, _ = quad(integrand, 0, np.pi, epsabs=1e-14, epsrel=1e-14, limit=200)
+/Users/luna/Desktop/TeoriaTeotl/study-2-native-framework/code/d4_posit.py:39: RuntimeWarning: invalid value encountered in sqrt
+  return (L / (B(m / r) * r * r)) * np.sqrt(B(m / r)) / np.sqrt(G)        # dphi/dr * dr/dchi, sqrt factors cancelled
+/Users/luna/Desktop/TeoriaTeotl/study-2-native-framework/code/d4_posit.py:38: RuntimeWarning: divide by zero encountered in scalar divide
+  G = F / ((r - rp) * (ra - r))
+/Users/luna/Desktop/TeoriaTeotl/study-2-native-framework/code/d4_posit.py:40: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  val, _ = quad(integrand, 0, np.pi, epsabs=1e-14, epsrel=1e-14, limit=200)
+/Users/luna/Desktop/TeoriaTeotl/study-2-native-framework/code/d4_posit.py:38: RuntimeWarning: invalid value encountered in scalar divide
+  G = F / ((r - rp) * (ra - r))
+/Users/luna/Desktop/TeoriaTeotl/study-2-native-framework/code/d4_posit.py:40: IntegrationWarning: The maximum number of subdivisions (200) has been achieved.
+  If increasing the limit yields no improvement it is advised to analyze 
+  the integrand in order to determine the difficulties.  If the position of a 
+  local difficulty can be determined (singularity, discontinuity) one will 
+  probably gain from splitting up the interval and calling the integrator 
+  on the subranges.  Perhaps a special-purpose integrator should be used.
+  val, _ = quad(integrand, 0, np.pi, epsabs=1e-14, epsrel=1e-14, limit=200)
+D4 route 8: V. Luna's identity as a stated posit (ASSUMED).  Prereg: preregs/D4_route8_prereg.md
+
+HARNESS (geodesics integrated directly vs the parameter formulas, and the textbook control = 1): FAIL -- nothing below is read
+
+V1 compounding, per direction:
+   gamma = 1.000000, beta = 1.000000; redshift coefficient 1.000000; geodesic check: perihelion coefficient nan (formula 1.00000), deflection coefficient 1.00000 (formula 1.00000) -> DISAGREE
+   T0 redshift pass; T1 light bending 1.7505" (pass); T2 Cassini gamma - 1 = +6.67e-09 (pass); T3 Mercury 42.98"/century (pass)
+   -> PASSES
+
+V2 linear, per direction:
+   gamma = 1.000000, beta = 0.500000; redshift coefficient 1.000000; geodesic check: perihelion coefficient 1.16661 (formula 1.16667), deflection coefficient 1.00000 (formula 1.00000) -> agree
+   T0 redshift pass; T1 light bending 1.7505" (pass); T2 Cassini gamma - 1 = +2.00e-08 (pass); T3 Mercury 50.14"/century (FAIL)
+   -> FAILS
+
+V3 per volume (known-wrong control):
+   gamma = 0.333333, beta = 1.000000; redshift coefficient 1.000000; geodesic check: perihelion coefficient 0.55575 (formula 0.55556), deflection coefficient 0.66667 (formula 0.66667) -> agree
+   T0 redshift pass; T1 light bending 1.1670" (FAIL); T2 Cassini gamma - 1 = -6.67e-01 (FAIL); T3 Mercury 23.88"/century (FAIL)
+   -> FAILS
+
+C  Schwarzschild, isotropic (known-right control):
+   gamma = 1.000000, beta = 1.000000; redshift coefficient 1.000000; geodesic check: perihelion coefficient 0.99990 (formula 1.00000), deflection coefficient 1.00000 (formula 1.00000) -> agree
+   T0 redshift pass; T1 light bending 1.7505" (pass); T2 Cassini gamma - 1 = +2.50e-09 (pass); T3 Mercury 42.98"/century (pass)
+   -> PASSES
+
+[exit 0]

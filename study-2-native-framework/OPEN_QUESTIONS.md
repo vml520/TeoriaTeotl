@@ -765,6 +765,23 @@ registered.**
   identically: commutators 3 × 10⁻¹⁵, against 4.4 for a control ([`code/d4_e4_check.py`](code/d4_e4_check.py)).
   So route 7 was not registered.
 
+**Route 8, run 28 November 2026: V. Luna's identity as a stated posit** ([prereg](preregs/D4_route8_prereg.md),
+[`code/d4_posit.py`](code/d4_posit.py)). **The posit stands, as ASSUMED, in one reading.**
+- **The posit.** Near a concentration of turning, each cell is squeezed in space and stretched in time by one
+  factor, in each direction separately. The factor's profile is the turning's Newtonian potential, and its
+  strength is matched (D9's κ).
+- **It survives only if the squeeze compounds,** each bit of nearby turning squeezing the cell by the same
+  fraction. That reading reproduces light bending at the Sun (1.7505″), Cassini's radar-delay bound, Mercury's
+  perihelion (42.98″ per century) and the clock redshift.
+- **The other readings fail.**
+  - A simple linear factor gives Mercury 50.1″ per century.
+  - A factor shared across the three directions bends light only two-thirds as much.
+- **Its pass is not a derivation.** The compounding form gives these results by its own algebra, so what the
+  test settles is which reading of the identity measurement allows.
+- **What remains open.** Deriving the factor from the turning.
+- **Where it parts from the textbook geometry (post hoc).** In strong fields it has no horizon, and the shadow
+  of its photon ring is 4.6% larger. Black-hole shadow measurements could test that.
+
 ### D5. Why the count is so large *(derivation)*
 
 **Question.** The universe's age is about N = 3.22 × 10⁶⁰ ticks (`age_count.py`). The cosmological
